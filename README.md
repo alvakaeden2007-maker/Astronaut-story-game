@@ -28,7 +28,7 @@ procedurally in **Blender** (Python scripts) and brought into Unreal with one-cl
 
 ### 2. Get the repo and create the Unreal project
 1. Clone this repo, e.g. with GitHub Desktop -> File -> Clone repository -> `astronaut-story-game` into `C:\Dev`.
-2. Open Unreal -> **Games** -> **Third Person** -> **C++**.
+2. Open Unreal -> **Games** -> **First Person** -> **C++**.
    - **Project Location** = the repo folder (e.g. `C:\Dev\astronaut-story-game`)
    - **Project Name** = `StoryGame`
 
@@ -52,7 +52,7 @@ procedurally in **Blender** (Python scripts) and brought into Unreal with one-cl
 3. Press **Play**. You spawn on the plaza in front of the dome.
 
 ### 4. Make it playable
-- Open the player Blueprint (`BP_ThirdPersonCharacter`) -> **Add -> Interaction** -> Compile. Press **E** on doors.
+- Open the player Blueprint (`BP_FirstPersonCharacter`) -> **Add -> Interaction** -> Compile. Press **E** on doors.
 - Dialogue: import `Examples/Dialogue_Example.json` as a Data Table (row type **DialogueRow**). Add a **Talk** component to an NPC and pick the table.
 - Characters: build them in **MetaHuman Creator**.
 - Materials: **Window -> Fab** for photoreal materials and props. Every mesh has 1 m box UVs, so tiling materials fit.

@@ -1,4 +1,4 @@
-# One-time setup after you have created the Unreal project (Third Person, C++, named StoryGame)
+# One-time setup after you have created the Unreal project (First Person, C++, named StoryGame)
 # inside this repository folder. From the repo folder in PowerShell:
 #
 #   powershell -ExecutionPolicy Bypass -File Tools\setup_project.ps1
@@ -19,7 +19,7 @@ $ProjDir = Join-Path $Repo $Project
 $UProject = Join-Path $ProjDir "$Project.uproject"
 
 if (-not (Test-Path $UProject)) {
-    Write-Error "Couldn't find $UProject. Create the Unreal project first: Games > Third Person > C++, location = $Repo, name = $Project."
+    Write-Error "Couldn't find $UProject. Create the Unreal project first: Games > First Person > C++, location = $Repo, name = $Project."
 }
 
 # 1. gameplay code

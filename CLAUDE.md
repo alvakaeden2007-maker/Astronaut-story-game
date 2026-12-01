@@ -1,6 +1,6 @@
 # Notes for Claude
 
-Story game for Steam in Unreal Engine 5. Owner works on a Windows PC; cloud sessions can't run
+First-person story game for Steam in Unreal Engine 5 (project from the First Person C++ template). Owner works on a Windows PC; cloud sessions can't run
 Unreal, so changes to levels happen in Blender here and are imported on the PC.
 
 - **Blender generators** (`Blender/`) are the source of truth for levels: edit the Python, re-run
