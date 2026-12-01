@@ -1,0 +1,9 @@
+# Unreal assets are binary. If you install Git LFS (https://git-lfs.com, then `git lfs install`),
+# these go to LFS storage instead of bloating the repo; without it Git still stores them normally.
+*.uasset filter=lfs diff=lfs merge=lfs -text
+*.umap filter=lfs diff=lfs merge=lfs -text
+
+*.blend binary
+*.fbx binary
+*.glb binary
+*.png binary

@@ -1,0 +1,55 @@
+[
+	{
+		"Name": "Start",
+		"Speaker": "Neighbour",
+		"Line": "You're the one who moved into the old Miller place? Nobody's lived there in years.",
+		"NextRow": "Start2",
+		"SetsFlag": "MetNeighbour",
+		"Choices": []
+	},
+	{
+		"Name": "Start2",
+		"Speaker": "Neighbour",
+		"Line": "Funny thing. The lights in that house came on last night. Before you got here.",
+		"NextRow": "",
+		"SetsFlag": "",
+		"Choices": [
+			{ "Text": "That's impossible. The power was off.", "NextRow": "Power", "RequiresFlag": "", "SetsFlag": "" },
+			{ "Text": "Did you see anyone?", "NextRow": "Someone", "RequiresFlag": "", "SetsFlag": "AskedAboutLights" },
+			{ "Text": "I found a key in the cellar. Is it yours?", "NextRow": "Key", "RequiresFlag": "HasCellarKey", "SetsFlag": "" },
+			{ "Text": "I have to go.", "NextRow": "", "RequiresFlag": "", "SetsFlag": "" }
+		]
+	},
+	{
+		"Name": "Power",
+		"Speaker": "Neighbour",
+		"Line": "That's what I thought too.",
+		"NextRow": "",
+		"SetsFlag": "",
+		"Choices": []
+	},
+	{
+		"Name": "Someone",
+		"Speaker": "Neighbour",
+		"Line": "Just a shadow at the upstairs window. Then the lights went out. Keep your doors locked.",
+		"NextRow": "",
+		"SetsFlag": "UpstairsUnlocked",
+		"Choices": []
+	},
+	{
+		"Name": "Key",
+		"Speaker": "Neighbour",
+		"Line": "...Where did you get that? Put it back. Please.",
+		"NextRow": "",
+		"SetsFlag": "Chapter2",
+		"Choices": []
+	},
+	{
+		"Name": "Again",
+		"Speaker": "Neighbour",
+		"Line": "Back again? Did you see the lights?",
+		"NextRow": "Start2",
+		"SetsFlag": "",
+		"Choices": []
+	}
+]

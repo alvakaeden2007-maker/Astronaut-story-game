@@ -1,0 +1,6335 @@
+{
+ "metres_per_stud": 0.28,
+ "objects": [
+  {
+   "name": "HOUSE_Ground_Shell",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    0.0,
+    -0.6125,
+    1.904
+   ],
+   "size": [
+    13.692,
+    13.713,
+    3.808
+   ]
+  },
+  {
+   "name": "HOUSE_Upper_Shell",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    0.0,
+    0.0,
+    4.872
+   ],
+   "size": [
+    13.552,
+    9.6292,
+    3.248
+   ]
+  },
+  {
+   "name": "HOUSE_Roof_Shell",
+   "layer": "Roof",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    -0.329,
+    0.0,
+    5.264
+   ],
+   "size": [
+    15.134,
+    10.766,
+    10.528
+   ]
+  },
+  {
+   "name": "HOUSE_Garage_Shell",
+   "layer": "Garage",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    10.0765,
+    -1.4,
+    2.5095
+   ],
+   "size": [
+    6.853,
+    7.756,
+    5.019
+   ]
+  },
+  {
+   "name": "Window",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -5.18,
+    -4.6738,
+    2.0594
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_2",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -2.66,
+    -4.6738,
+    2.0594
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_3",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    3.08,
+    -4.6738,
+    2.0594
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_4",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    5.32,
+    -4.6738,
+    2.0594
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_5",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -5.18,
+    -4.6738,
+    5.1394
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_6",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -2.66,
+    -4.6738,
+    5.1394
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_7",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    0.28,
+    -4.6738,
+    5.1394
+   ],
+   "size": [
+    2.4976,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_8",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    3.08,
+    -4.6738,
+    5.1394
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_9",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    5.32,
+    -4.6738,
+    5.1394
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_10",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -5.18,
+    4.6738,
+    2.0594
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_11",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -2.66,
+    4.6738,
+    2.0594
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_12",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    4.2,
+    4.6738,
+    2.2694
+   ],
+   "size": [
+    2.548,
+    0.6087,
+    1.7668
+   ]
+  },
+  {
+   "name": "Window_13",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -5.18,
+    4.6738,
+    5.2234
+   ],
+   "size": [
+    1.708,
+    0.6087,
+    1.6268
+   ]
+  },
+  {
+   "name": "Window_14",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -2.24,
+    4.6738,
+    5.2234
+   ],
+   "size": [
+    1.428,
+    0.6087,
+    1.6268
+   ]
+  },
+  {
+   "name": "Window_15",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    0.28,
+    4.6738,
+    5.1394
+   ],
+   "size": [
+    2.4976,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_16",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    3.08,
+    4.6738,
+    5.1394
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_17",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    5.32,
+    4.6738,
+    5.1394
+   ],
+   "size": [
+    2.6376,
+    0.6087,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_18",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -6.6338,
+    -3.64,
+    2.0594
+   ],
+   "size": [
+    0.6087,
+    1.848,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_19",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -6.6338,
+    -0.28,
+    2.0594
+   ],
+   "size": [
+    0.6087,
+    1.848,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_20",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -6.6338,
+    2.8,
+    2.0594
+   ],
+   "size": [
+    0.6087,
+    1.848,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_21",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -6.6338,
+    -3.64,
+    5.1394
+   ],
+   "size": [
+    0.6087,
+    1.848,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_22",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -6.6338,
+    -0.28,
+    5.1394
+   ],
+   "size": [
+    0.6087,
+    1.848,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_23",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    -6.6338,
+    2.8,
+    5.2234
+   ],
+   "size": [
+    0.6087,
+    1.708,
+    1.6268
+   ]
+  },
+  {
+   "name": "Window_24",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    6.6338,
+    3.36,
+    2.1994
+   ],
+   "size": [
+    0.6087,
+    1.708,
+    1.6268
+   ]
+  },
+  {
+   "name": "Window_25",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    6.6338,
+    -3.36,
+    5.1394
+   ],
+   "size": [
+    0.6087,
+    1.848,
+    2.1868
+   ]
+  },
+  {
+   "name": "Window_26",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "center": [
+    6.6338,
+    2.38,
+    5.1394
+   ],
+   "size": [
+    0.6087,
+    1.848,
+    2.1868
+   ]
+  },
+  {
+   "name": "DOOR_Front",
+   "layer": "Ground",
+   "kind": "Door",
+   "room": "Hall",
+   "center": [
+    0.2702,
+    -4.5668,
+    1.484
+   ],
+   "size": [
+    1.1172,
+    0.268,
+    2.24
+   ]
+  },
+  {
+   "name": "LIGHT_Lantern",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Porch",
+   "center": [
+    -1.26,
+    -4.9524,
+    2.1966
+   ],
+   "size": [
+    0.2376,
+    0.3848,
+    0.6468
+   ]
+  },
+  {
+   "name": "LIGHT_Lantern_2",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Porch",
+   "center": [
+    1.82,
+    -4.9524,
+    2.1966
+   ],
+   "size": [
+    0.2376,
+    0.3848,
+    0.6468
+   ]
+  },
+  {
+   "name": "DOOR_Back",
+   "layer": "Ground",
+   "kind": "Door",
+   "room": "Hall",
+   "center": [
+    0.2702,
+    4.5668,
+    1.47
+   ],
+   "size": [
+    1.2012,
+    0.268,
+    2.212
+   ]
+  },
+  {
+   "name": "Wall_F0",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    0.0,
+    -4.6172,
+    1.876
+   ],
+   "size": [
+    13.44,
+    0.2856,
+    3.08
+   ]
+  },
+  {
+   "name": "Wall_F1",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    0.0,
+    -4.6172,
+    4.956
+   ],
+   "size": [
+    13.44,
+    0.2856,
+    3.08
+   ]
+  },
+  {
+   "name": "Wall_B0",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    0.0,
+    4.6172,
+    1.876
+   ],
+   "size": [
+    13.44,
+    0.2856,
+    3.08
+   ]
+  },
+  {
+   "name": "Wall_B1",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    0.0,
+    4.6172,
+    4.956
+   ],
+   "size": [
+    13.44,
+    0.2856,
+    3.08
+   ]
+  },
+  {
+   "name": "Wall_L0",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    -6.5772,
+    0.0,
+    1.876
+   ],
+   "size": [
+    0.2856,
+    9.072,
+    3.08
+   ]
+  },
+  {
+   "name": "Wall_L1",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    -6.5772,
+    0.0,
+    4.956
+   ],
+   "size": [
+    0.2856,
+    9.072,
+    3.08
+   ]
+  },
+  {
+   "name": "Wall_R0",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    6.5772,
+    0.0,
+    1.876
+   ],
+   "size": [
+    0.2856,
+    9.072,
+    3.08
+   ]
+  },
+  {
+   "name": "Wall_R1",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    6.5772,
+    0.0,
+    4.956
+   ],
+   "size": [
+    0.2856,
+    9.072,
+    3.08
+   ]
+  },
+  {
+   "name": "LIGHT_Lantern_3",
+   "layer": "Garage",
+   "kind": "Fixture",
+   "room": "Garage",
+   "center": [
+    7.112,
+    -4.9524,
+    2.1966
+   ],
+   "size": [
+    0.2376,
+    0.3848,
+    0.6468
+   ]
+  },
+  {
+   "name": "LIGHT_Lantern_4",
+   "layer": "Garage",
+   "kind": "Fixture",
+   "room": "Garage",
+   "center": [
+    12.488,
+    -4.9524,
+    2.1966
+   ],
+   "size": [
+    0.2376,
+    0.3848,
+    0.6468
+   ]
+  },
+  {
+   "name": "LIGHT_Flush",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Porch",
+   "center": [
+    0.28,
+    -5.74,
+    3.1794
+   ],
+   "size": [
+    0.504,
+    0.504,
+    0.238
+   ]
+  },
+  {
+   "name": "Floors",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    0.0,
+    0.0,
+    0.35
+   ],
+   "size": [
+    12.992,
+    9.072,
+    0.028
+   ]
+  },
+  {
+   "name": "Floors_2",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    0.0,
+    0.0,
+    3.43
+   ],
+   "size": [
+    12.992,
+    9.072,
+    0.028
+   ]
+  },
+  {
+   "name": "Partition",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    -1.12,
+    0.0,
+    1.792
+   ],
+   "size": [
+    0.2632,
+    9.072,
+    2.912
+   ]
+  },
+  {
+   "name": "Partition_2",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    1.68,
+    0.0,
+    1.792
+   ],
+   "size": [
+    0.2632,
+    9.072,
+    2.912
+   ]
+  },
+  {
+   "name": "DOOR_Office",
+   "layer": "Ground",
+   "kind": "Door",
+   "room": "Office",
+   "center": [
+    1.7192,
+    -3.5378,
+    1.47
+   ],
+   "size": [
+    0.268,
+    1.1172,
+    2.212
+   ]
+  },
+  {
+   "name": "Partition_3",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    -3.843,
+    0.84,
+    1.792
+   ],
+   "size": [
+    5.306,
+    0.2632,
+    2.912
+   ]
+  },
+  {
+   "name": "Partition_4",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    4.123,
+    -0.28,
+    1.792
+   ],
+   "size": [
+    4.746,
+    0.2632,
+    2.912
+   ]
+  },
+  {
+   "name": "DOOR_OfficeKitchen",
+   "layer": "Ground",
+   "kind": "Door",
+   "room": "Kitchen",
+   "center": [
+    4.1342,
+    -0.2408,
+    1.47
+   ],
+   "size": [
+    1.1172,
+    0.268,
+    2.212
+   ]
+  },
+  {
+   "name": "Partition_5",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    -1.12,
+    0.0,
+    4.9
+   ],
+   "size": [
+    0.2632,
+    9.072,
+    2.968
+   ]
+  },
+  {
+   "name": "DOOR_Master",
+   "layer": "Upper",
+   "kind": "Door",
+   "room": "Master",
+   "center": [
+    -1.1592,
+    -1.2222,
+    4.55
+   ],
+   "size": [
+    0.268,
+    1.1172,
+    2.212
+   ]
+  },
+  {
+   "name": "DOOR_HallBath",
+   "layer": "Upper",
+   "kind": "Door",
+   "room": "HallBath",
+   "center": [
+    -1.12,
+    1.7934,
+    4.55
+   ],
+   "size": [
+    0.268,
+    1.1172,
+    2.212
+   ]
+  },
+  {
+   "name": "Partition_6",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    1.68,
+    0.0,
+    4.9
+   ],
+   "size": [
+    0.2632,
+    9.072,
+    2.968
+   ]
+  },
+  {
+   "name": "DOOR_KidsRoom",
+   "layer": "Upper",
+   "kind": "Door",
+   "room": "KidsRoom",
+   "center": [
+    1.7192,
+    -3.5378,
+    4.55
+   ],
+   "size": [
+    0.268,
+    1.1172,
+    2.212
+   ]
+  },
+  {
+   "name": "DOOR_GuestRoom",
+   "layer": "Upper",
+   "kind": "Door",
+   "room": "GuestRoom",
+   "center": [
+    1.7192,
+    3.6302,
+    4.55
+   ],
+   "size": [
+    0.268,
+    1.1172,
+    2.212
+   ]
+  },
+  {
+   "name": "Partition_7",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    -3.843,
+    1.12,
+    4.9
+   ],
+   "size": [
+    5.306,
+    0.2632,
+    2.968
+   ]
+  },
+  {
+   "name": "DOOR_MasterBath",
+   "layer": "Upper",
+   "kind": "Door",
+   "room": "MasterBath",
+   "center": [
+    -4.6634,
+    1.12,
+    4.55
+   ],
+   "size": [
+    1.1172,
+    0.268,
+    2.212
+   ]
+  },
+  {
+   "name": "Partition_8",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    -3.36,
+    2.863,
+    4.9
+   ],
+   "size": [
+    0.2632,
+    3.346,
+    2.968
+   ]
+  },
+  {
+   "name": "Partition_9",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    4.123,
+    -0.28,
+    4.9
+   ],
+   "size": [
+    4.746,
+    0.2632,
+    2.968
+   ]
+  },
+  {
+   "name": "Stairs",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    1.099,
+    0.5425,
+    2.3435
+   ],
+   "size": [
+    1.064,
+    4.795,
+    4.0177
+   ]
+  },
+  {
+   "name": "Balustrade",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "center": [
+    1.1095,
+    0.5915,
+    3.976
+   ],
+   "size": [
+    1.085,
+    4.697,
+    1.428
+   ]
+  },
+  {
+   "name": "Fireplace",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -5.859,
+    -1.96,
+    1.806
+   ],
+   "size": [
+    1.274,
+    2.296,
+    2.884
+   ]
+  },
+  {
+   "name": "TV",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -5.8394,
+    -1.96,
+    2.492
+   ],
+   "size": [
+    0.0812,
+    1.68,
+    0.945
+   ]
+  },
+  {
+   "name": "Rug",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -4.34,
+    -1.96,
+    0.3724
+   ],
+   "size": [
+    3.36,
+    3.8332,
+    0.0168
+   ]
+  },
+  {
+   "name": "Sofa",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -2.604,
+    -1.96,
+    0.9224
+   ],
+   "size": [
+    1.008,
+    2.422,
+    1.1168
+   ]
+  },
+  {
+   "name": "CoffeeTable",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -4.312,
+    -1.96,
+    0.7322
+   ],
+   "size": [
+    0.7,
+    1.4,
+    0.7364
+   ]
+  },
+  {
+   "name": "Armchair",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -4.76,
+    -3.64,
+    0.9224
+   ],
+   "size": [
+    1.302,
+    1.064,
+    1.1168
+   ]
+  },
+  {
+   "name": "Armchair_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -4.76,
+    -0.308,
+    0.9224
+   ],
+   "size": [
+    1.302,
+    1.064,
+    1.1168
+   ]
+  },
+  {
+   "name": "SideTable",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -2.604,
+    -3.5,
+    0.686
+   ],
+   "size": [
+    0.476,
+    0.476,
+    0.644
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Living",
+   "center": [
+    -2.604,
+    -3.5,
+    1.4916
+   ],
+   "size": [
+    0.532,
+    0.532,
+    0.9671
+   ]
+  },
+  {
+   "name": "LIGHT_FloorLamp",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Living",
+   "center": [
+    -6.104,
+    -4.256,
+    1.288
+   ],
+   "size": [
+    0.644,
+    0.644,
+    1.848
+   ]
+  },
+  {
+   "name": "Plant",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -1.5442,
+    -4.1709,
+    1.13
+   ],
+   "size": [
+    0.586,
+    0.6771,
+    1.5321
+   ]
+  },
+  {
+   "name": "Plant_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -6.1398,
+    0.5178,
+    1.0513
+   ],
+   "size": [
+    0.4637,
+    0.6663,
+    1.3747
+   ]
+  },
+  {
+   "name": "Bookshelf",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "center": [
+    -1.82,
+    0.5824,
+    1.484
+   ],
+   "size": [
+    1.05,
+    0.392,
+    2.24
+   ]
+  },
+  {
+   "name": "LIGHT_Can",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Living",
+   "center": [
+    -4.9,
+    -3.36,
+    3.2466
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.0308
+   ]
+  },
+  {
+   "name": "LIGHT_Can_2",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Living",
+   "center": [
+    -4.9,
+    -0.56,
+    3.2466
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.0308
+   ]
+  },
+  {
+   "name": "LIGHT_Can_3",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Living",
+   "center": [
+    -2.66,
+    -3.36,
+    3.2466
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.0308
+   ]
+  },
+  {
+   "name": "LIGHT_Can_4",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Living",
+   "center": [
+    -2.66,
+    -0.56,
+    3.2466
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.0308
+   ]
+  },
+  {
+   "name": "Rug_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -3.78,
+    2.576,
+    0.3724
+   ],
+   "size": [
+    3.36,
+    2.4332,
+    0.0168
+   ]
+  },
+  {
+   "name": "DiningTable",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -3.78,
+    2.576,
+    0.9282
+   ],
+   "size": [
+    2.24,
+    1.12,
+    1.1284
+   ]
+  },
+  {
+   "name": "Chair",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -4.508,
+    1.846,
+    0.9517
+   ],
+   "size": [
+    0.504,
+    0.536,
+    1.1755
+   ]
+  },
+  {
+   "name": "Chair_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -4.508,
+    3.306,
+    0.9517
+   ],
+   "size": [
+    0.504,
+    0.536,
+    1.1755
+   ]
+  },
+  {
+   "name": "Chair_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -3.78,
+    1.846,
+    0.9517
+   ],
+   "size": [
+    0.504,
+    0.536,
+    1.1755
+   ]
+  },
+  {
+   "name": "Chair_4",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -3.78,
+    3.306,
+    0.9517
+   ],
+   "size": [
+    0.504,
+    0.536,
+    1.1755
+   ]
+  },
+  {
+   "name": "Chair_5",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -3.052,
+    1.846,
+    0.9517
+   ],
+   "size": [
+    0.504,
+    0.536,
+    1.1755
+   ]
+  },
+  {
+   "name": "Chair_6",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -3.052,
+    3.306,
+    0.9517
+   ],
+   "size": [
+    0.504,
+    0.536,
+    1.1755
+   ]
+  },
+  {
+   "name": "Chair_7",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -2.406,
+    2.576,
+    0.9517
+   ],
+   "size": [
+    0.536,
+    0.504,
+    1.1755
+   ]
+  },
+  {
+   "name": "LIGHT_Chandelier",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Dining",
+   "center": [
+    -3.78,
+    2.576,
+    2.66
+   ],
+   "size": [
+    1.1592,
+    1.0173,
+    1.176
+   ]
+  },
+  {
+   "name": "Buffet",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -6.1894,
+    2.576,
+    1.1012
+   ],
+   "size": [
+    0.5852,
+    1.96,
+    1.4743
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_2",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Dining",
+   "center": [
+    -6.258,
+    1.848,
+    1.5179
+   ],
+   "size": [
+    0.42,
+    0.42,
+    0.7958
+   ]
+  },
+  {
+   "name": "Art",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "center": [
+    -1.848,
+    0.9324,
+    1.932
+   ],
+   "size": [
+    0.8848,
+    0.0448,
+    1.1088
+   ]
+  },
+  {
+   "name": "Art_2",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "center": [
+    -1.2124,
+    3.976,
+    1.932
+   ],
+   "size": [
+    0.0448,
+    0.8288,
+    1.0528
+   ]
+  },
+  {
+   "name": "Plant_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "center": [
+    -1.5272,
+    4.2885,
+    0.7178
+   ],
+   "size": [
+    0.9532,
+    0.9538,
+    0.7076
+   ]
+  },
+  {
+   "name": "Console",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "center": [
+    -0.8274,
+    0.28,
+    1.0573
+   ],
+   "size": [
+    0.4452,
+    1.4,
+    1.3867
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_3",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Hall",
+   "center": [
+    -0.882,
+    -0.14,
+    1.6024
+   ],
+   "size": [
+    0.448,
+    0.448,
+    0.8529
+   ]
+  },
+  {
+   "name": "Mirror",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Hall",
+   "center": [
+    -1.022,
+    0.28,
+    2.1
+   ],
+   "size": [
+    0.056,
+    0.924,
+    1.1088
+   ]
+  },
+  {
+   "name": "Runner",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "center": [
+    -0.224,
+    -1.4,
+    0.3724
+   ],
+   "size": [
+    0.896,
+    4.1132,
+    0.0168
+   ]
+  },
+  {
+   "name": "DoorMat",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "center": [
+    0.28,
+    -4.088,
+    0.3724
+   ],
+   "size": [
+    1.288,
+    0.9212,
+    0.0168
+   ]
+  },
+  {
+   "name": "Bench",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "center": [
+    -0.84,
+    4.004,
+    0.6335
+   ],
+   "size": [
+    0.42,
+    0.952,
+    0.539
+   ]
+  },
+  {
+   "name": "CoatHooks",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "center": [
+    -0.9531,
+    3.9978,
+    1.7189
+   ],
+   "size": [
+    0.1967,
+    0.9645,
+    0.7985
+   ]
+  },
+  {
+   "name": "Plant_4",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "center": [
+    -0.7902,
+    -4.2421,
+    1.0348
+   ],
+   "size": [
+    0.527,
+    0.4311,
+    1.3416
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_2",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Hall",
+   "center": [
+    0.28,
+    -3.08,
+    3.129
+   ],
+   "size": [
+    0.728,
+    0.728,
+    0.238
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_3",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Hall",
+   "center": [
+    -0.28,
+    3.78,
+    3.129
+   ],
+   "size": [
+    0.504,
+    0.504,
+    0.238
+   ]
+  },
+  {
+   "name": "LIGHT_Pendant",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "Hall",
+   "center": [
+    1.12,
+    0.56,
+    5.39
+   ],
+   "size": [
+    0.42,
+    0.42,
+    1.988
+   ]
+  },
+  {
+   "name": "Desk",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "center": [
+    4.5688,
+    -2.52,
+    1.0955
+   ],
+   "size": [
+    0.8496,
+    1.82,
+    1.463
+   ]
+  },
+  {
+   "name": "LIGHT_DeskLamp",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Office",
+   "center": [
+    4.424,
+    -3.22,
+    1.4347
+   ],
+   "size": [
+    0.42,
+    0.252,
+    0.5454
+   ]
+  },
+  {
+   "name": "OfficeChair",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "center": [
+    5.2801,
+    -2.5211,
+    1.0278
+   ],
+   "size": [
+    0.6698,
+    0.6603,
+    1.3277
+   ]
+  },
+  {
+   "name": "FileCabinet",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "center": [
+    6.1132,
+    -4.032,
+    0.728
+   ],
+   "size": [
+    0.7096,
+    0.504,
+    0.728
+   ]
+  },
+  {
+   "name": "Bookshelf_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "center": [
+    2.352,
+    -0.5376,
+    1.54
+   ],
+   "size": [
+    1.05,
+    0.392,
+    2.352
+   ]
+  },
+  {
+   "name": "Bookshelf_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "center": [
+    5.6,
+    -0.5376,
+    1.54
+   ],
+   "size": [
+    1.05,
+    0.392,
+    2.352
+   ]
+  },
+  {
+   "name": "Rug_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "center": [
+    3.22,
+    -2.408,
+    0.3724
+   ],
+   "size": [
+    1.96,
+    1.8732,
+    0.0168
+   ]
+  },
+  {
+   "name": "ReadingChair",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "center": [
+    2.961,
+    -2.408,
+    0.889
+   ],
+   "size": [
+    1.078,
+    1.26,
+    1.05
+   ]
+  },
+  {
+   "name": "SideTable_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "center": [
+    3.752,
+    -1.96,
+    0.658
+   ],
+   "size": [
+    0.448,
+    0.448,
+    0.588
+   ]
+  },
+  {
+   "name": "LIGHT_FloorLamp_2",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Office",
+   "center": [
+    2.24,
+    -1.848,
+    1.288
+   ],
+   "size": [
+    0.644,
+    0.644,
+    1.848
+   ]
+  },
+  {
+   "name": "Art_3",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "center": [
+    1.7724,
+    -1.68,
+    2.1
+   ],
+   "size": [
+    0.0448,
+    1.5008,
+    0.9408
+   ]
+  },
+  {
+   "name": "Plant_5",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "center": [
+    6.1881,
+    -0.674,
+    1.0398
+   ],
+   "size": [
+    0.5039,
+    0.6038,
+    1.3515
+   ]
+  },
+  {
+   "name": "Clock",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "center": [
+    6.4652,
+    -1.12,
+    2.464
+   ],
+   "size": [
+    0.0616,
+    0.448,
+    0.448
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_4",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Office",
+   "center": [
+    4.06,
+    -2.436,
+    3.129
+   ],
+   "size": [
+    0.728,
+    0.728,
+    0.238
+   ]
+  },
+  {
+   "name": "Fridge",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.0676,
+    0.28,
+    1.33
+   ],
+   "size": [
+    0.8287,
+    0.952,
+    1.932
+   ]
+  },
+  {
+   "name": "Cabinets",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.1279,
+    1.176,
+    0.9016
+   ],
+   "size": [
+    0.739,
+    0.784,
+    1.0752
+   ]
+  },
+  {
+   "name": "Range",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.111,
+    1.988,
+    0.966
+   ],
+   "size": [
+    0.7699,
+    0.84,
+    1.176
+   ]
+  },
+  {
+   "name": "Cabinets_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.1279,
+    3.472,
+    0.9016
+   ],
+   "size": [
+    0.739,
+    2.128,
+    1.0752
+   ]
+  },
+  {
+   "name": "Cabinets_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    3.15,
+    4.1679,
+    0.9016
+   ],
+   "size": [
+    0.98,
+    0.739,
+    1.0752
+   ]
+  },
+  {
+   "name": "SinkCabinet",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    4.2,
+    4.1944,
+    1.1668
+   ],
+   "size": [
+    1.008,
+    0.686,
+    1.6057
+   ]
+  },
+  {
+   "name": "Dishwasher",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    5.012,
+    3.8724,
+    0.9107
+   ],
+   "size": [
+    0.602,
+    0.0951,
+    0.8414
+   ]
+  },
+  {
+   "name": "Cabinets_4",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    5.586,
+    4.1679,
+    0.9016
+   ],
+   "size": [
+    0.532,
+    0.739,
+    1.0752
+   ]
+  },
+  {
+   "name": "CoffeeMaker",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.188,
+    4.2613,
+    1.6079
+   ],
+   "size": [
+    0.252,
+    0.3254,
+    0.4046
+   ]
+  },
+  {
+   "name": "KnifeBlock",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    2.912,
+    4.312,
+    1.5608
+   ],
+   "size": [
+    0.14,
+    0.2891,
+    0.3643
+   ]
+  },
+  {
+   "name": "Uppers",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    5.922,
+    4.3142,
+    2.3303
+   ],
+   "size": [
+    1.176,
+    0.4716,
+    0.9646
+   ]
+  },
+  {
+   "name": "Uppers_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.2742,
+    0.28,
+    2.7363
+   ],
+   "size": [
+    0.4716,
+    0.98,
+    0.7126
+   ]
+  },
+  {
+   "name": "Uppers_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.2742,
+    1.176,
+    2.3303
+   ],
+   "size": [
+    0.4716,
+    0.812,
+    0.9646
+   ]
+  },
+  {
+   "name": "Hood",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.216,
+    1.988,
+    2.7272
+   ],
+   "size": [
+    0.5576,
+    0.9439,
+    1.0416
+   ]
+  },
+  {
+   "name": "Backsplash",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    4.578,
+    4.5248,
+    1.4924
+   ],
+   "size": [
+    3.836,
+    0.0224,
+    0.1736
+   ]
+  },
+  {
+   "name": "Backsplash_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    5.922,
+    4.5248,
+    1.7192
+   ],
+   "size": [
+    1.148,
+    0.0224,
+    0.28
+   ]
+  },
+  {
+   "name": "Backsplash_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.4848,
+    1.68,
+    1.6296
+   ],
+   "size": [
+    0.0224,
+    1.792,
+    0.448
+   ]
+  },
+  {
+   "name": "Backsplash_4",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.4848,
+    1.988,
+    2.0356
+   ],
+   "size": [
+    0.0224,
+    0.84,
+    0.364
+   ]
+  },
+  {
+   "name": "Backsplash_5",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    6.4848,
+    3.234,
+    1.4924
+   ],
+   "size": [
+    0.0224,
+    1.316,
+    0.1736
+   ]
+  },
+  {
+   "name": "LIGHT_Strip",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "center": [
+    5.922,
+    4.256,
+    1.8396
+   ],
+   "size": [
+    1.092,
+    0.056,
+    0.014
+   ]
+  },
+  {
+   "name": "LIGHT_Strip_2",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "center": [
+    6.216,
+    1.176,
+    1.8396
+   ],
+   "size": [
+    0.056,
+    0.756,
+    0.014
+   ]
+  },
+  {
+   "name": "Island",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    3.808,
+    2.156,
+    1.1903
+   ],
+   "size": [
+    2.072,
+    1.232,
+    1.6527
+   ]
+  },
+  {
+   "name": "Stool",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    3.192,
+    1.372,
+    0.769
+   ],
+   "size": [
+    0.364,
+    0.364,
+    0.814
+   ]
+  },
+  {
+   "name": "LIGHT_Pendant_2",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "center": [
+    3.192,
+    2.296,
+    2.779
+   ],
+   "size": [
+    0.588,
+    0.588,
+    0.938
+   ]
+  },
+  {
+   "name": "Stool_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    3.808,
+    1.372,
+    0.769
+   ],
+   "size": [
+    0.364,
+    0.364,
+    0.814
+   ]
+  },
+  {
+   "name": "LIGHT_Pendant_3",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "center": [
+    3.808,
+    2.296,
+    2.779
+   ],
+   "size": [
+    0.588,
+    0.588,
+    0.938
+   ]
+  },
+  {
+   "name": "Stool_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    4.424,
+    1.372,
+    0.769
+   ],
+   "size": [
+    0.364,
+    0.364,
+    0.814
+   ]
+  },
+  {
+   "name": "LIGHT_Pendant_4",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "center": [
+    4.424,
+    2.296,
+    2.779
+   ],
+   "size": [
+    0.588,
+    0.588,
+    0.938
+   ]
+  },
+  {
+   "name": "SinkRug",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "center": [
+    4.2,
+    3.528,
+    0.3724
+   ],
+   "size": [
+    1.54,
+    0.7532,
+    0.0168
+   ]
+  },
+  {
+   "name": "Art_4",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Kitchen",
+   "center": [
+    1.7724,
+    1.68,
+    1.988
+   ],
+   "size": [
+    0.0448,
+    0.9408,
+    1.1088
+   ]
+  },
+  {
+   "name": "LIGHT_Can_5",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "center": [
+    2.688,
+    0.7,
+    3.2466
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.0308
+   ]
+  },
+  {
+   "name": "LIGHT_Can_6",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "center": [
+    2.688,
+    3.36,
+    3.2466
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.0308
+   ]
+  },
+  {
+   "name": "LIGHT_Can_7",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "center": [
+    5.18,
+    0.7,
+    3.2466
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.0308
+   ]
+  },
+  {
+   "name": "LIGHT_Can_8",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "center": [
+    5.04,
+    3.08,
+    3.2466
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.0308
+   ]
+  },
+  {
+   "name": "Rug_4",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -4.872,
+    -1.96,
+    3.4524
+   ],
+   "size": [
+    2.8532,
+    3.08,
+    0.0168
+   ]
+  },
+  {
+   "name": "Bed",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -5.243,
+    -1.96,
+    4.242
+   ],
+   "size": [
+    2.478,
+    1.988,
+    1.596
+   ]
+  },
+  {
+   "name": "Bed_Duvet",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -4.7755,
+    -1.96,
+    4.02
+   ],
+   "size": [
+    1.7132,
+    2.0743,
+    0.3657
+   ]
+  },
+  {
+   "name": "Bed_Throw",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -4.452,
+    -1.96,
+    4.0943
+   ],
+   "size": [
+    0.557,
+    2.0411,
+    0.2785
+   ]
+  },
+  {
+   "name": "Nightstand",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -6.1894,
+    -3.444,
+    3.766
+   ],
+   "size": [
+    0.5572,
+    0.56,
+    0.644
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_4",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "Master",
+   "center": [
+    -6.23,
+    -3.444,
+    4.5716
+   ],
+   "size": [
+    0.532,
+    0.532,
+    0.9671
+   ]
+  },
+  {
+   "name": "Nightstand_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -6.1894,
+    -0.476,
+    3.766
+   ],
+   "size": [
+    0.5572,
+    0.56,
+    0.644
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_5",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "Master",
+   "center": [
+    -6.23,
+    -0.476,
+    4.5716
+   ],
+   "size": [
+    0.532,
+    0.532,
+    0.9671
+   ]
+  },
+  {
+   "name": "Bench_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -3.542,
+    -1.96,
+    3.7135
+   ],
+   "size": [
+    0.42,
+    1.12,
+    0.539
+   ]
+  },
+  {
+   "name": "Art_5",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "center": [
+    -6.4736,
+    -1.96,
+    5.516
+   ],
+   "size": [
+    0.0448,
+    1.5008,
+    0.7728
+   ]
+  },
+  {
+   "name": "Wardrobe",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -2.52,
+    0.7022,
+    4.662
+   ],
+   "size": [
+    1.484,
+    0.7236,
+    2.436
+   ]
+  },
+  {
+   "name": "Dresser",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -1.5098,
+    -2.856,
+    4.102
+   ],
+   "size": [
+    0.6396,
+    1.68,
+    1.316
+   ]
+  },
+  {
+   "name": "TV_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -1.2306,
+    -2.856,
+    5.264
+   ],
+   "size": [
+    0.0812,
+    1.4,
+    0.7875
+   ]
+  },
+  {
+   "name": "ReadingChair_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -2.464,
+    -3.843,
+    3.969
+   ],
+   "size": [
+    1.26,
+    1.078,
+    1.05
+   ]
+  },
+  {
+   "name": "LIGHT_FloorLamp_3",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "Master",
+   "center": [
+    -3.36,
+    -4.2,
+    4.368
+   ],
+   "size": [
+    0.644,
+    0.644,
+    1.848
+   ]
+  },
+  {
+   "name": "LIGHT_Fan",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "Master",
+   "center": [
+    -3.7756,
+    -1.7283,
+    6.0088
+   ],
+   "size": [
+    2.6817,
+    2.5635,
+    0.7504
+   ]
+  },
+  {
+   "name": "Plant_6",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "center": [
+    -5.7143,
+    -4.1809,
+    4.168
+   ],
+   "size": [
+    0.6827,
+    0.7028,
+    1.4481
+   ]
+  },
+  {
+   "name": "Tub",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "center": [
+    -5.1149,
+    3.892,
+    3.96
+   ],
+   "size": [
+    1.9698,
+    1.0192,
+    1.0319
+   ]
+  },
+  {
+   "name": "BathMat",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "center": [
+    -5.208,
+    3.08,
+    3.4524
+   ],
+   "size": [
+    0.952,
+    0.7532,
+    0.0168
+   ]
+  },
+  {
+   "name": "Vanity",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "center": [
+    -3.7632,
+    2.52,
+    4.0749
+   ],
+   "size": [
+    0.7,
+    1.848,
+    1.2618
+   ]
+  },
+  {
+   "name": "Mirror_2",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "MasterBath",
+   "center": [
+    -3.4524,
+    2.52,
+    5.292
+   ],
+   "size": [
+    0.0448,
+    1.6688,
+    1.0248
+   ]
+  },
+  {
+   "name": "LIGHT_Vanity",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "MasterBath",
+   "center": [
+    -3.5595,
+    2.52,
+    6.0452
+   ],
+   "size": [
+    0.2618,
+    1.288,
+    0.3304
+   ]
+  },
+  {
+   "name": "BathMat_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "center": [
+    -4.368,
+    2.52,
+    3.4524
+   ],
+   "size": [
+    0.6972,
+    0.84,
+    0.0168
+   ]
+  },
+  {
+   "name": "Toilet",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "center": [
+    -6.14,
+    2.604,
+    3.8908
+   ],
+   "size": [
+    0.697,
+    0.5578,
+    0.8936
+   ]
+  },
+  {
+   "name": "TP",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "center": [
+    -6.4302,
+    2.1847,
+    4.116
+   ],
+   "size": [
+    0.1316,
+    0.1666,
+    0.1232
+   ]
+  },
+  {
+   "name": "TowelBar",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "center": [
+    -4.312,
+    1.2634,
+    4.5529
+   ],
+   "size": [
+    0.8373,
+    0.1469,
+    0.6461
+   ]
+  },
+  {
+   "name": "Plant_7",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "center": [
+    -3.7087,
+    4.276,
+    3.672
+   ],
+   "size": [
+    0.6213,
+    0.634,
+    0.456
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_5",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "MasterBath",
+   "center": [
+    -4.956,
+    2.8,
+    6.265
+   ],
+   "size": [
+    0.728,
+    0.728,
+    0.238
+   ]
+  },
+  {
+   "name": "Tub_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "center": [
+    -2.24,
+    4.13,
+    4.5724
+   ],
+   "size": [
+    2.156,
+    0.868,
+    2.2568
+   ]
+  },
+  {
+   "name": "ShowerCurtain",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "HallBath",
+   "center": [
+    -2.6845,
+    3.766,
+    4.872
+   ],
+   "size": [
+    1.1654,
+    0.116,
+    1.5681
+   ]
+  },
+  {
+   "name": "Toilet_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "center": [
+    -2.934,
+    2.912,
+    3.8908
+   ],
+   "size": [
+    0.697,
+    0.5578,
+    0.8936
+   ]
+  },
+  {
+   "name": "TP_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "center": [
+    -3.2242,
+    3.4447,
+    4.116
+   ],
+   "size": [
+    0.1316,
+    0.1666,
+    0.1232
+   ]
+  },
+  {
+   "name": "Vanity_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "center": [
+    -2.24,
+    1.5232,
+    4.0749
+   ],
+   "size": [
+    1.036,
+    0.7,
+    1.2618
+   ]
+  },
+  {
+   "name": "Mirror_3",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "HallBath",
+   "center": [
+    -2.24,
+    1.218,
+    5.236
+   ],
+   "size": [
+    0.812,
+    0.056,
+    0.9994
+   ]
+  },
+  {
+   "name": "LIGHT_Vanity_2",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "HallBath",
+   "center": [
+    -2.24,
+    1.3195,
+    5.9892
+   ],
+   "size": [
+    0.672,
+    0.2618,
+    0.3304
+   ]
+  },
+  {
+   "name": "TowelBar_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "center": [
+    -1.2634,
+    1.68,
+    4.5529
+   ],
+   "size": [
+    0.1469,
+    0.7253,
+    0.6461
+   ]
+  },
+  {
+   "name": "BathMat_3",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "center": [
+    -2.24,
+    3.332,
+    3.4524
+   ],
+   "size": [
+    0.84,
+    0.6972,
+    0.0168
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_6",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "HallBath",
+   "center": [
+    -2.24,
+    2.52,
+    6.265
+   ],
+   "size": [
+    0.504,
+    0.504,
+    0.238
+   ]
+  },
+  {
+   "name": "Runner_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Landing",
+   "center": [
+    -0.224,
+    0.56,
+    3.4524
+   ],
+   "size": [
+    0.84,
+    4.1132,
+    0.0168
+   ]
+  },
+  {
+   "name": "Bookshelf_4",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Landing",
+   "center": [
+    -0.8624,
+    1.26,
+    4.494
+   ],
+   "size": [
+    0.392,
+    1.162,
+    2.1
+   ]
+  },
+  {
+   "name": "Art_6",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Landing",
+   "center": [
+    -1.0276,
+    -2.576,
+    5.068
+   ],
+   "size": [
+    0.0448,
+    0.9408,
+    1.2208
+   ]
+  },
+  {
+   "name": "Plant_8",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Landing",
+   "center": [
+    -0.7637,
+    -4.2621,
+    4.0253
+   ],
+   "size": [
+    0.4438,
+    0.4706,
+    1.1627
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_7",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "Landing",
+   "center": [
+    -0.28,
+    -3.08,
+    6.265
+   ],
+   "size": [
+    0.504,
+    0.504,
+    0.238
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_8",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "Landing",
+   "center": [
+    -0.28,
+    3.64,
+    6.265
+   ],
+   "size": [
+    0.504,
+    0.504,
+    0.238
+   ]
+  },
+  {
+   "name": "Rug_5",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "center": [
+    3.78,
+    -2.52,
+    3.4524
+   ],
+   "size": [
+    1.82,
+    1.82,
+    0.0168
+   ]
+  },
+  {
+   "name": "Bed_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "center": [
+    5.488,
+    -1.533,
+    4.242
+   ],
+   "size": [
+    1.316,
+    2.338,
+    1.596
+   ]
+  },
+  {
+   "name": "Bed_Duvet_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "center": [
+    5.488,
+    -1.9993,
+    4.0185
+   ],
+   "size": [
+    1.4022,
+    1.5751,
+    0.3671
+   ]
+  },
+  {
+   "name": "Teddy",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "center": [
+    5.488,
+    -0.8467,
+    4.3365
+   ],
+   "size": [
+    0.3381,
+    0.2583,
+    0.441
+   ]
+  },
+  {
+   "name": "Desk_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "center": [
+    2.8476,
+    -0.7468,
+    4.1405
+   ],
+   "size": [
+    1.4169,
+    0.7936,
+    1.393
+   ]
+  },
+  {
+   "name": "LIGHT_DeskLamp_2",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "KidsRoom",
+   "center": [
+    2.352,
+    -0.658,
+    4.4447
+   ],
+   "size": [
+    0.252,
+    0.42,
+    0.5454
+   ]
+  },
+  {
+   "name": "Chair_8",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "center": [
+    2.856,
+    -1.276,
+    4.0317
+   ],
+   "size": [
+    0.504,
+    0.536,
+    1.1755
+   ]
+  },
+  {
+   "name": "Bookshelf_5",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "center": [
+    1.9376,
+    -1.848,
+    4.284
+   ],
+   "size": [
+    0.392,
+    0.938,
+    1.68
+   ]
+  },
+  {
+   "name": "ToyBox",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "center": [
+    4.172,
+    -0.5812,
+    3.827
+   ],
+   "size": [
+    0.868,
+    0.6015,
+    0.766
+   ]
+  },
+  {
+   "name": "Beanbag",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "center": [
+    3.4087,
+    -3.3189,
+    3.7964
+   ],
+   "size": [
+    0.9211,
+    0.8984,
+    0.7028
+   ]
+  },
+  {
+   "name": "Art_7",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    5.488,
+    -0.3724,
+    5.572
+   ],
+   "size": [
+    1.0528,
+    0.0448,
+    0.6608
+   ]
+  },
+  {
+   "name": "Art_8",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    1.7724,
+    -2.52,
+    5.292
+   ],
+   "size": [
+    0.0448,
+    0.6048,
+    0.7728
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_9",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "KidsRoom",
+   "center": [
+    4.116,
+    -2.436,
+    6.265
+   ],
+   "size": [
+    0.728,
+    0.728,
+    0.238
+   ]
+  },
+  {
+   "name": "Rug_6",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "center": [
+    4.368,
+    1.54,
+    3.4524
+   ],
+   "size": [
+    2.8,
+    2.5732,
+    0.0168
+   ]
+  },
+  {
+   "name": "Bed_3",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "center": [
+    4.368,
+    1.043,
+    4.242
+   ],
+   "size": [
+    1.82,
+    2.478,
+    1.596
+   ]
+  },
+  {
+   "name": "Bed_Duvet_3",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "center": [
+    4.368,
+    1.5093,
+    4.0209
+   ],
+   "size": [
+    1.9062,
+    1.7153,
+    0.3657
+   ]
+  },
+  {
+   "name": "Bed_Throw_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "center": [
+    4.368,
+    1.834,
+    4.0991
+   ],
+   "size": [
+    1.8731,
+    0.5584,
+    0.2691
+   ]
+  },
+  {
+   "name": "Nightstand_3",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "center": [
+    2.94,
+    0.0686,
+    3.766
+   ],
+   "size": [
+    0.532,
+    0.5334,
+    0.644
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_6",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "GuestRoom",
+   "center": [
+    2.94,
+    0.028,
+    4.5716
+   ],
+   "size": [
+    0.532,
+    0.532,
+    0.9671
+   ]
+  },
+  {
+   "name": "Nightstand_4",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "center": [
+    5.796,
+    0.0686,
+    3.766
+   ],
+   "size": [
+    0.532,
+    0.5334,
+    0.644
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_7",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "GuestRoom",
+   "center": [
+    5.796,
+    0.028,
+    4.5716
+   ],
+   "size": [
+    0.532,
+    0.532,
+    0.9671
+   ]
+  },
+  {
+   "name": "Bench_3",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "center": [
+    4.368,
+    2.884,
+    3.7135
+   ],
+   "size": [
+    1.232,
+    0.42,
+    0.539
+   ]
+  },
+  {
+   "name": "Dresser_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "center": [
+    6.1762,
+    3.78,
+    4.2353
+   ],
+   "size": [
+    0.6396,
+    1.288,
+    1.5827
+   ]
+  },
+  {
+   "name": "Mirror_4",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "center": [
+    6.468,
+    3.78,
+    5.236
+   ],
+   "size": [
+    0.056,
+    0.924,
+    1.1088
+   ]
+  },
+  {
+   "name": "Bookshelf_6",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "center": [
+    1.9376,
+    1.4,
+    4.494
+   ],
+   "size": [
+    0.392,
+    1.05,
+    2.1
+   ]
+  },
+  {
+   "name": "LIGHT_FloorLamp_4",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "GuestRoom",
+   "center": [
+    2.044,
+    0.28,
+    4.368
+   ],
+   "size": [
+    0.644,
+    0.644,
+    1.848
+   ]
+  },
+  {
+   "name": "Art_9",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "center": [
+    4.368,
+    -0.1876,
+    5.488
+   ],
+   "size": [
+    1.3888,
+    0.0448,
+    0.8288
+   ]
+  },
+  {
+   "name": "LIGHT_Fan_2",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "GuestRoom",
+   "center": [
+    4.3724,
+    2.1917,
+    6.0088
+   ],
+   "size": [
+    2.6817,
+    2.5635,
+    0.7504
+   ]
+  },
+  {
+   "name": "CurtainRod",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -5.18,
+    -4.4506,
+    3.052
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -6.034,
+    -4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "Curtain_2",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -4.326,
+    -4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "CurtainRod_2",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -2.66,
+    -4.4506,
+    3.052
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_3",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -3.514,
+    -4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "Curtain_4",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -1.806,
+    -4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "CurtainRod_3",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "center": [
+    3.08,
+    -4.4506,
+    3.052
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_5",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "center": [
+    2.226,
+    -4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "Curtain_6",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "center": [
+    3.934,
+    -4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "CurtainRod_4",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "center": [
+    5.32,
+    -4.4506,
+    3.052
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_7",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "center": [
+    4.466,
+    -4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "Curtain_8",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "center": [
+    6.174,
+    -4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "CurtainRod_5",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "center": [
+    -5.18,
+    -4.4506,
+    6.188
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_9",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "center": [
+    -6.034,
+    -4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "Curtain_10",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "center": [
+    -4.326,
+    -4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "CurtainRod_6",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "center": [
+    -2.66,
+    -4.4506,
+    6.188
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_11",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "center": [
+    -3.514,
+    -4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "Curtain_12",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "center": [
+    -1.806,
+    -4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "CurtainRod_7",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    3.08,
+    -4.4506,
+    6.188
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_13",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    2.226,
+    -4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "Curtain_14",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    3.934,
+    -4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "CurtainRod_8",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    5.32,
+    -4.4506,
+    6.188
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_15",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    4.466,
+    -4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "Curtain_16",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    6.174,
+    -4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "CurtainRod_9",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "center": [
+    -5.18,
+    4.4506,
+    3.052
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_17",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "center": [
+    -6.034,
+    4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "Curtain_18",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "center": [
+    -4.326,
+    4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "CurtainRod_10",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "center": [
+    -2.66,
+    4.4506,
+    3.052
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_19",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "center": [
+    -3.514,
+    4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "Curtain_20",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "center": [
+    -1.806,
+    4.4144,
+    1.738
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7203
+   ]
+  },
+  {
+   "name": "CurtainRod_11",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "center": [
+    3.08,
+    4.4506,
+    6.188
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_21",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "center": [
+    2.226,
+    4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "Curtain_22",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "center": [
+    3.934,
+    4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "CurtainRod_12",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "center": [
+    5.32,
+    4.4506,
+    6.188
+   ],
+   "size": [
+    2.4808,
+    0.1708,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_23",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "center": [
+    4.466,
+    4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "Curtain_24",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "center": [
+    6.174,
+    4.4144,
+    4.846
+   ],
+   "size": [
+    0.5824,
+    0.1554,
+    2.7763
+   ]
+  },
+  {
+   "name": "CurtainRod_13",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -6.4106,
+    -3.64,
+    3.052
+   ],
+   "size": [
+    0.1708,
+    2.4808,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_25",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -6.3744,
+    -4.494,
+    1.738
+   ],
+   "size": [
+    0.1554,
+    0.5824,
+    2.7203
+   ]
+  },
+  {
+   "name": "Curtain_26",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -6.3744,
+    -2.786,
+    1.738
+   ],
+   "size": [
+    0.1554,
+    0.5824,
+    2.7203
+   ]
+  },
+  {
+   "name": "CurtainRod_14",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -6.4106,
+    -0.28,
+    3.052
+   ],
+   "size": [
+    0.1708,
+    2.4808,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_27",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -6.3744,
+    -1.134,
+    1.738
+   ],
+   "size": [
+    0.1554,
+    0.5824,
+    2.7203
+   ]
+  },
+  {
+   "name": "Curtain_28",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "center": [
+    -6.3744,
+    0.574,
+    1.738
+   ],
+   "size": [
+    0.1554,
+    0.5824,
+    2.7203
+   ]
+  },
+  {
+   "name": "CurtainRod_15",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    6.4106,
+    -3.36,
+    6.188
+   ],
+   "size": [
+    0.1708,
+    2.4808,
+    0.0896
+   ]
+  },
+  {
+   "name": "Curtain_29",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    6.3744,
+    -4.214,
+    4.846
+   ],
+   "size": [
+    0.1554,
+    0.5824,
+    2.7763
+   ]
+  },
+  {
+   "name": "Curtain_30",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "center": [
+    6.3744,
+    -2.506,
+    4.846
+   ],
+   "size": [
+    0.1554,
+    0.5824,
+    2.7763
+   ]
+  },
+  {
+   "name": "Yard_Beds",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -0.56,
+    -0.8722,
+    0.0476
+   ],
+   "size": [
+    14.56,
+    10.1444,
+    0.098
+   ]
+  },
+  {
+   "name": "Bush",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -6.2875,
+    -5.3339,
+    0.2936
+   ],
+   "size": [
+    0.6117,
+    0.6492,
+    0.4747
+   ]
+  },
+  {
+   "name": "Bush_2",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -5.2473,
+    -5.285,
+    0.3545
+   ],
+   "size": [
+    0.8955,
+    0.7526,
+    0.591
+   ]
+  },
+  {
+   "name": "Bush_3",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -4.2883,
+    -5.3031,
+    0.2954
+   ],
+   "size": [
+    0.6044,
+    0.6346,
+    0.5034
+   ]
+  },
+  {
+   "name": "Bush_4",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -3.3102,
+    -5.3192,
+    0.3456
+   ],
+   "size": [
+    0.9103,
+    0.7806,
+    0.5878
+   ]
+  },
+  {
+   "name": "Bush_5",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -2.2941,
+    -5.3405,
+    0.3166
+   ],
+   "size": [
+    0.6308,
+    0.7331,
+    0.5455
+   ]
+  },
+  {
+   "name": "Bush_6",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    2.9964,
+    -5.2862,
+    0.2975
+   ],
+   "size": [
+    0.5919,
+    0.5907,
+    0.4542
+   ]
+  },
+  {
+   "name": "Bush_7",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    3.9882,
+    -5.289,
+    0.3543
+   ],
+   "size": [
+    0.8169,
+    0.859,
+    0.582
+   ]
+  },
+  {
+   "name": "Bush_8",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    5.0947,
+    -5.2785,
+    0.3162
+   ],
+   "size": [
+    0.6246,
+    0.5917,
+    0.5581
+   ]
+  },
+  {
+   "name": "Bush_9",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    6.2217,
+    -5.3671,
+    0.3572
+   ],
+   "size": [
+    0.8265,
+    0.7945,
+    0.5998
+   ]
+  },
+  {
+   "name": "Bush_10",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -7.3422,
+    -3.857,
+    0.3172
+   ],
+   "size": [
+    0.6305,
+    0.6101,
+    0.4921
+   ]
+  },
+  {
+   "name": "Bush_11",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -7.3702,
+    -0.859,
+    0.3262
+   ],
+   "size": [
+    0.6344,
+    0.6323,
+    0.4843
+   ]
+  },
+  {
+   "name": "Bush_12",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -7.3437,
+    0.7917,
+    0.3491
+   ],
+   "size": [
+    0.8159,
+    0.8377,
+    0.5969
+   ]
+  },
+  {
+   "name": "Bush_13",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -7.2978,
+    2.3588,
+    0.3035
+   ],
+   "size": [
+    0.7588,
+    0.5832,
+    0.5355
+   ]
+  },
+  {
+   "name": "Bush_14",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -7.3795,
+    3.9558,
+    0.3636
+   ],
+   "size": [
+    0.7523,
+    0.777,
+    0.5658
+   ]
+  },
+  {
+   "name": "Yard_Walk",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    0.28,
+    -9.324,
+    0.0224
+   ],
+   "size": [
+    1.26,
+    3.752,
+    0.042
+   ]
+  },
+  {
+   "name": "LIGHT_PathLight",
+   "layer": "Yard",
+   "kind": "Fixture",
+   "room": "Yard",
+   "center": [
+    -0.56,
+    -8.4,
+    0.329
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.602
+   ]
+  },
+  {
+   "name": "LIGHT_PathLight_2",
+   "layer": "Yard",
+   "kind": "Fixture",
+   "room": "Yard",
+   "center": [
+    1.12,
+    -8.4,
+    0.329
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.602
+   ]
+  },
+  {
+   "name": "LIGHT_PathLight_3",
+   "layer": "Yard",
+   "kind": "Fixture",
+   "room": "Yard",
+   "center": [
+    -0.56,
+    -10.08,
+    0.329
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.602
+   ]
+  },
+  {
+   "name": "LIGHT_PathLight_4",
+   "layer": "Yard",
+   "kind": "Fixture",
+   "room": "Yard",
+   "center": [
+    1.12,
+    -10.08,
+    0.329
+   ],
+   "size": [
+    0.308,
+    0.308,
+    0.602
+   ]
+  },
+  {
+   "name": "Yard_Driveway",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    9.8,
+    -8.54,
+    0.0168
+   ],
+   "size": [
+    5.04,
+    7.56,
+    0.0336
+   ]
+  },
+  {
+   "name": "Mailbox",
+   "layer": "Yard",
+   "kind": "Furniture",
+   "room": null,
+   "center": [
+    6.7312,
+    -11.592,
+    0.735
+   ],
+   "size": [
+    0.3304,
+    0.56,
+    1.47
+   ]
+  },
+  {
+   "name": "Tree",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -13.6126,
+    -3.2273,
+    4.055
+   ],
+   "size": [
+    5.6219,
+    5.7869,
+    8.1099
+   ]
+  },
+  {
+   "name": "Tree_2",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    -10.5594,
+    11.4127,
+    4.3408
+   ],
+   "size": [
+    5.6675,
+    5.8413,
+    8.6815
+   ]
+  },
+  {
+   "name": "Yard_Patio",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "center": [
+    0.84,
+    6.72,
+    0.0336
+   ],
+   "size": [
+    6.72,
+    3.92,
+    0.07
+   ]
+  },
+  {
+   "name": "PatioSet",
+   "layer": "Yard",
+   "kind": "Furniture",
+   "room": null,
+   "center": [
+    1.68,
+    7.14,
+    1.3473
+   ],
+   "size": [
+    2.5872,
+    2.5872,
+    2.5694
+   ]
+  },
+  {
+   "name": "Grill",
+   "layer": "Yard",
+   "kind": "Furniture",
+   "room": null,
+   "center": [
+    3.64,
+    5.7049,
+    0.644
+   ],
+   "size": [
+    1.596,
+    0.6578,
+    1.148
+   ]
+  },
+  {
+   "name": "Planter",
+   "layer": "Yard",
+   "kind": "Furniture",
+   "room": null,
+   "center": [
+    -2.1013,
+    5.3068,
+    0.4941
+   ],
+   "size": [
+    1.0174,
+    1.0682,
+    0.8483
+   ]
+  },
+  {
+   "name": "Planter_2",
+   "layer": "Yard",
+   "kind": "Furniture",
+   "room": null,
+   "center": [
+    -2.0686,
+    8.2966,
+    0.4746
+   ],
+   "size": [
+    0.9833,
+    1.0338,
+    0.8091
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "name": "DOOR_Front",
+   "hinge": [
+    -0.2688,
+    -4.5668,
+    0.364
+   ],
+   "closed_point": [
+    0.2702,
+    -4.5668,
+    0.364
+   ],
+   "open_point": [
+    -0.2688,
+    -4.0278,
+    0.364
+   ],
+   "pocket": false,
+   "room": "Hall"
+  },
+  {
+   "name": "DOOR_Back",
+   "hinge": [
+    -0.3108,
+    4.5668,
+    0.364
+   ],
+   "closed_point": [
+    0.2702,
+    4.5668,
+    0.364
+   ],
+   "open_point": [
+    -0.3108,
+    3.9858,
+    0.364
+   ],
+   "pocket": false,
+   "room": "Hall"
+  },
+  {
+   "name": "DOOR_Office",
+   "hinge": [
+    1.7192,
+    -4.0768,
+    0.364
+   ],
+   "closed_point": [
+    1.7192,
+    -3.5378,
+    0.364
+   ],
+   "open_point": [
+    2.2582,
+    -4.0768,
+    0.364
+   ],
+   "pocket": false,
+   "room": "Office"
+  },
+  {
+   "name": "DOOR_OfficeKitchen",
+   "hinge": [
+    3.5952,
+    -0.2408,
+    0.364
+   ],
+   "closed_point": [
+    4.1342,
+    -0.2408,
+    0.364
+   ],
+   "open_point": [
+    3.5952,
+    0.2982,
+    0.364
+   ],
+   "pocket": false,
+   "room": "Kitchen"
+  },
+  {
+   "name": "DOOR_Master",
+   "hinge": [
+    -1.1592,
+    -0.6832,
+    3.444
+   ],
+   "closed_point": [
+    -1.1592,
+    -1.2222,
+    3.444
+   ],
+   "open_point": [
+    -1.6982,
+    -0.6832,
+    3.444
+   ],
+   "pocket": false,
+   "room": "Master"
+  },
+  {
+   "name": "DOOR_HallBath",
+   "hinge": [
+    -1.12,
+    1.2544,
+    3.444
+   ],
+   "closed_point": [
+    -1.12,
+    1.7934,
+    3.444
+   ],
+   "open_point": [
+    -1.12,
+    1.7934,
+    3.444
+   ],
+   "pocket": true,
+   "room": "HallBath"
+  },
+  {
+   "name": "DOOR_KidsRoom",
+   "hinge": [
+    1.7192,
+    -4.0768,
+    3.444
+   ],
+   "closed_point": [
+    1.7192,
+    -3.5378,
+    3.444
+   ],
+   "open_point": [
+    2.2582,
+    -4.0768,
+    3.444
+   ],
+   "pocket": false,
+   "room": "KidsRoom"
+  },
+  {
+   "name": "DOOR_GuestRoom",
+   "hinge": [
+    1.7192,
+    3.0912,
+    3.444
+   ],
+   "closed_point": [
+    1.7192,
+    3.6302,
+    3.444
+   ],
+   "open_point": [
+    2.2582,
+    3.0912,
+    3.444
+   ],
+   "pocket": false,
+   "room": "GuestRoom"
+  },
+  {
+   "name": "DOOR_MasterBath",
+   "hinge": [
+    -5.2024,
+    1.12,
+    3.444
+   ],
+   "closed_point": [
+    -4.6634,
+    1.12,
+    3.444
+   ],
+   "open_point": [
+    -4.6634,
+    1.12,
+    3.444
+   ],
+   "pocket": true,
+   "room": "MasterBath"
+  }
+ ],
+ "lights": [
+  {
+   "type": "POINT",
+   "room": "Porch",
+   "owner": "LIGHT_Lantern",
+   "position": [
+    -1.26,
+    -5.026,
+    2.044
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 60,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Porch",
+   "owner": "LIGHT_Lantern_2",
+   "position": [
+    1.82,
+    -5.026,
+    2.044
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 60,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Garage",
+   "owner": "LIGHT_Lantern_3",
+   "position": [
+    7.112,
+    -5.026,
+    2.044
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 60,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Garage",
+   "owner": "LIGHT_Lantern_4",
+   "position": [
+    12.488,
+    -5.026,
+    2.044
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 60,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Porch",
+   "owner": "LIGHT_Flush",
+   "position": [
+    0.28,
+    -5.74,
+    3.0464
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 120,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Living",
+   "owner": "Fireplace",
+   "position": [
+    -6.0704,
+    -1.96,
+    0.812
+   ],
+   "color": [
+    1.0,
+    0.45,
+    0.12
+   ],
+   "blender_watts": 260,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Living",
+   "owner": "Fireplace",
+   "position": [
+    -5.7904,
+    -1.96,
+    0.644
+   ],
+   "color": [
+    1.0,
+    0.5,
+    0.15
+   ],
+   "blender_watts": 90,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Living",
+   "owner": "LIGHT_TableLamp",
+   "position": [
+    -2.604,
+    -3.5,
+    1.6335
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 75,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Living",
+   "owner": "LIGHT_FloorLamp",
+   "position": [
+    -6.104,
+    -4.256,
+    1.96
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 110,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Living",
+   "owner": "LIGHT_Can",
+   "position": [
+    -4.9,
+    -3.36,
+    3.206
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 180,
+   "spot_deg": 115.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Living",
+   "owner": "LIGHT_Can_2",
+   "position": [
+    -4.9,
+    -0.56,
+    3.206
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 180,
+   "spot_deg": 115.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Living",
+   "owner": "LIGHT_Can_3",
+   "position": [
+    -2.66,
+    -3.36,
+    3.206
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 180,
+   "spot_deg": 115.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Living",
+   "owner": "LIGHT_Can_4",
+   "position": [
+    -2.66,
+    -0.56,
+    3.206
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 180,
+   "spot_deg": 115.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Dining",
+   "owner": "LIGHT_Chandelier",
+   "position": [
+    -3.262,
+    2.576,
+    2.618
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 60,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Dining",
+   "owner": "LIGHT_Chandelier",
+   "position": [
+    -3.521,
+    3.0246,
+    2.618
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 60,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Dining",
+   "owner": "LIGHT_Chandelier",
+   "position": [
+    -4.039,
+    3.0246,
+    2.618
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 60,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Dining",
+   "owner": "LIGHT_Chandelier",
+   "position": [
+    -4.298,
+    2.576,
+    2.618
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 60,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Dining",
+   "owner": "LIGHT_Chandelier",
+   "position": [
+    -4.039,
+    2.1274,
+    2.618
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 60,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Dining",
+   "owner": "LIGHT_Chandelier",
+   "position": [
+    -3.521,
+    2.1274,
+    2.618
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 60,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Dining",
+   "owner": "LIGHT_TableLamp_2",
+   "position": [
+    -6.258,
+    1.848,
+    1.6414
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 50,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Hall",
+   "owner": "LIGHT_TableLamp_3",
+   "position": [
+    -0.882,
+    -0.14,
+    1.7321
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 55,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Hall",
+   "owner": "LIGHT_Flush_2",
+   "position": [
+    0.28,
+    -3.08,
+    2.996
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 260,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Hall",
+   "owner": "LIGHT_Flush_3",
+   "position": [
+    -0.28,
+    3.78,
+    2.996
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 120,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Hall",
+   "owner": "LIGHT_Pendant",
+   "position": [
+    1.12,
+    0.56,
+    4.606
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 160,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Office",
+   "owner": "LIGHT_DeskLamp",
+   "position": [
+    4.606,
+    -3.22,
+    1.624
+   ],
+   "color": [
+    1.0,
+    0.93,
+    0.85
+   ],
+   "blender_watts": 70,
+   "spot_deg": 80.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Office",
+   "owner": "LIGHT_FloorLamp_2",
+   "position": [
+    2.24,
+    -1.848,
+    1.96
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 110,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Office",
+   "owner": "LIGHT_Flush_4",
+   "position": [
+    4.06,
+    -2.436,
+    2.996
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 260,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Kitchen",
+   "owner": "LIGHT_Strip",
+   "position": [
+    5.922,
+    4.256,
+    1.8256
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 25,
+   "spot_deg": 0.0,
+   "size_m": [
+    1.092,
+    0.056
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Kitchen",
+   "owner": "LIGHT_Strip_2",
+   "position": [
+    6.216,
+    1.176,
+    1.8256
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 25,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.056,
+    0.756
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Kitchen",
+   "owner": "LIGHT_Pendant_2",
+   "position": [
+    3.192,
+    2.296,
+    2.422
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 90,
+   "spot_deg": 120.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Kitchen",
+   "owner": "LIGHT_Pendant_2",
+   "position": [
+    3.192,
+    2.296,
+    2.52
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 22.5,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Kitchen",
+   "owner": "LIGHT_Pendant_3",
+   "position": [
+    3.808,
+    2.296,
+    2.422
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 90,
+   "spot_deg": 120.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Kitchen",
+   "owner": "LIGHT_Pendant_3",
+   "position": [
+    3.808,
+    2.296,
+    2.52
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 22.5,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Kitchen",
+   "owner": "LIGHT_Pendant_4",
+   "position": [
+    4.424,
+    2.296,
+    2.422
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 90,
+   "spot_deg": 120.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Kitchen",
+   "owner": "LIGHT_Pendant_4",
+   "position": [
+    4.424,
+    2.296,
+    2.52
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 22.5,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Kitchen",
+   "owner": "LIGHT_Can_5",
+   "position": [
+    2.688,
+    0.7,
+    3.206
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 180,
+   "spot_deg": 115.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Kitchen",
+   "owner": "LIGHT_Can_6",
+   "position": [
+    2.688,
+    3.36,
+    3.206
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 180,
+   "spot_deg": 115.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Kitchen",
+   "owner": "LIGHT_Can_7",
+   "position": [
+    5.18,
+    0.7,
+    3.206
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 180,
+   "spot_deg": 115.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "Kitchen",
+   "owner": "LIGHT_Can_8",
+   "position": [
+    5.04,
+    3.08,
+    3.206
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 180,
+   "spot_deg": 115.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Master",
+   "owner": "LIGHT_TableLamp_4",
+   "position": [
+    -6.23,
+    -3.444,
+    4.7135
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 55,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Master",
+   "owner": "LIGHT_TableLamp_5",
+   "position": [
+    -6.23,
+    -0.476,
+    4.7135
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 55,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Master",
+   "owner": "LIGHT_FloorLamp_3",
+   "position": [
+    -3.36,
+    -4.2,
+    5.04
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 110,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Master",
+   "owner": "LIGHT_Fan",
+   "position": [
+    -3.78,
+    -1.82,
+    5.614
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 220,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "MasterBath",
+   "owner": "LIGHT_Vanity",
+   "position": [
+    -3.584,
+    2.9493,
+    6.104
+   ],
+   "color": [
+    1.0,
+    0.93,
+    0.85
+   ],
+   "blender_watts": 55,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "MasterBath",
+   "owner": "LIGHT_Vanity",
+   "position": [
+    -3.584,
+    2.52,
+    6.104
+   ],
+   "color": [
+    1.0,
+    0.93,
+    0.85
+   ],
+   "blender_watts": 55,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "MasterBath",
+   "owner": "LIGHT_Vanity",
+   "position": [
+    -3.584,
+    2.0907,
+    6.104
+   ],
+   "color": [
+    1.0,
+    0.93,
+    0.85
+   ],
+   "blender_watts": 55,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "MasterBath",
+   "owner": "LIGHT_Flush_5",
+   "position": [
+    -4.956,
+    2.8,
+    6.132
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 260,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "HallBath",
+   "owner": "LIGHT_Vanity_2",
+   "position": [
+    -2.072,
+    1.344,
+    6.048
+   ],
+   "color": [
+    1.0,
+    0.93,
+    0.85
+   ],
+   "blender_watts": 55,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "HallBath",
+   "owner": "LIGHT_Vanity_2",
+   "position": [
+    -2.408,
+    1.344,
+    6.048
+   ],
+   "color": [
+    1.0,
+    0.93,
+    0.85
+   ],
+   "blender_watts": 55,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "HallBath",
+   "owner": "LIGHT_Flush_6",
+   "position": [
+    -2.24,
+    2.52,
+    6.132
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 120,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Landing",
+   "owner": "LIGHT_Flush_7",
+   "position": [
+    -0.28,
+    -3.08,
+    6.132
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 120,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Landing",
+   "owner": "LIGHT_Flush_8",
+   "position": [
+    -0.28,
+    3.64,
+    6.132
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 120,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "SPOT",
+   "room": "KidsRoom",
+   "owner": "LIGHT_DeskLamp_2",
+   "position": [
+    2.352,
+    -0.84,
+    4.634
+   ],
+   "color": [
+    1.0,
+    0.93,
+    0.85
+   ],
+   "blender_watts": 70,
+   "spot_deg": 80.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "KidsRoom",
+   "owner": "LIGHT_Flush_9",
+   "position": [
+    4.116,
+    -2.436,
+    6.132
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 260,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "GuestRoom",
+   "owner": "LIGHT_TableLamp_6",
+   "position": [
+    2.94,
+    0.028,
+    4.7135
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 50,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "GuestRoom",
+   "owner": "LIGHT_TableLamp_7",
+   "position": [
+    5.796,
+    0.028,
+    4.7135
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 50,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "GuestRoom",
+   "owner": "LIGHT_FloorLamp_4",
+   "position": [
+    2.044,
+    0.28,
+    5.04
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 110,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "GuestRoom",
+   "owner": "LIGHT_Fan_2",
+   "position": [
+    4.368,
+    2.1,
+    5.614
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.66
+   ],
+   "blender_watts": 220,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Yard",
+   "owner": "LIGHT_PathLight",
+   "position": [
+    -0.56,
+    -8.4,
+    0.504
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 12,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Yard",
+   "owner": "LIGHT_PathLight_2",
+   "position": [
+    1.12,
+    -8.4,
+    0.504
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 12,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Yard",
+   "owner": "LIGHT_PathLight_3",
+   "position": [
+    -0.56,
+    -10.08,
+    0.504
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 12,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "type": "POINT",
+   "room": "Yard",
+   "owner": "LIGHT_PathLight_4",
+   "position": [
+    1.12,
+    -10.08,
+    0.504
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.55
+   ],
+   "blender_watts": 12,
+   "spot_deg": 0.0,
+   "size_m": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "player_start": {
+  "position": [
+   0.28,
+   -9.52,
+   0.084
+  ],
+  "look_at": [
+   0.0,
+   0.0,
+   1.6
+  ]
+ }
+}

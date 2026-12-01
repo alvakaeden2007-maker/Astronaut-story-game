@@ -1,0 +1,7835 @@
+{
+ "units": "studs (1 Blender unit = 1 stud); house faces -Y; pivot = main block centre at grade",
+ "objects": [
+  {
+   "name": "HOUSE_Ground_Shell",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 11072,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Stone",
+    "Brick",
+    "Wood_Deck",
+    "Shingle_X",
+    "Paint_White",
+    "Gutter"
+   ]
+  },
+  {
+   "name": "Window",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_2",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_3",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_4",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_10",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_11",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_12",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2244,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Window_18",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2244,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Window_19",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2244,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Window_20",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2244,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Window_24",
+   "layer": "Ground",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2244,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "DOOR_Front",
+   "layer": "Ground",
+   "kind": "Door",
+   "room": "Hall",
+   "position": [
+    -0.96,
+    -16.31,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1800,
+   "materials": [
+    "Door_Front",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_Lantern",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Porch",
+   "position": [
+    -4.5,
+    -17.0,
+    7.5
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 528,
+   "materials": [
+    "Metal_Black",
+    "Glass",
+    "Trim",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "LIGHT_Lantern_2",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Porch",
+   "position": [
+    6.5,
+    -17.0,
+    7.5
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 528,
+   "materials": [
+    "Metal_Black",
+    "Glass",
+    "Trim",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "DOOR_Back",
+   "layer": "Ground",
+   "kind": "Door",
+   "room": "Hall",
+   "position": [
+    -1.11,
+    16.31,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1660,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Wall_F0",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4908,
+   "materials": [
+    "Siding",
+    "Paint_White",
+    "Trim",
+    "Paint_Greige",
+    "Paint_Navy"
+   ]
+  },
+  {
+   "name": "Wall_B0",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4320,
+   "materials": [
+    "Siding",
+    "Paint_White",
+    "Trim",
+    "Paint_Sage",
+    "Paint_Greige"
+   ]
+  },
+  {
+   "name": "Wall_L0",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2880,
+   "materials": [
+    "Siding",
+    "Paint_Greige",
+    "Trim",
+    "Paint_Sage"
+   ]
+  },
+  {
+   "name": "Wall_R0",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1440,
+   "materials": [
+    "Siding",
+    "Paint_Navy",
+    "Trim",
+    "Paint_White"
+   ]
+  },
+  {
+   "name": "LIGHT_Flush",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Porch",
+   "position": [
+    1.0,
+    -20.5,
+    11.78
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 404,
+   "materials": [
+    "Metal_Black",
+    "Frosted_Globe",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Floors",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 60,
+   "materials": [
+    "Wood_Oak",
+    "Tile_Floor"
+   ]
+  },
+  {
+   "name": "Partition",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3264,
+   "materials": [
+    "Paint_Greige",
+    "Trim",
+    "Paint_Sage"
+   ]
+  },
+  {
+   "name": "Partition_2",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3264,
+   "materials": [
+    "Paint_Navy",
+    "Trim",
+    "Paint_White",
+    "Paint_Greige"
+   ]
+  },
+  {
+   "name": "DOOR_Office",
+   "layer": "Ground",
+   "kind": "Door",
+   "room": "Office",
+   "position": [
+    6.14,
+    -14.56,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2032,
+   "materials": [
+    "Trim",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Partition_3",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1800,
+   "materials": [
+    "Paint_Sage",
+    "Trim",
+    "Paint_Greige"
+   ]
+  },
+  {
+   "name": "Partition_4",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1800,
+   "materials": [
+    "Paint_White",
+    "Trim",
+    "Paint_Navy"
+   ]
+  },
+  {
+   "name": "DOOR_OfficeKitchen",
+   "layer": "Ground",
+   "kind": "Door",
+   "room": "Kitchen",
+   "position": [
+    12.84,
+    -0.86,
+    1.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 2032,
+   "materials": [
+    "Trim",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Stairs",
+   "layer": "Ground",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 9012,
+   "materials": [
+    "Paint_Greige",
+    "Trim",
+    "Wood_Stair",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_Can",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Living",
+   "position": [
+    -17.5,
+    -12.0,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 196,
+   "materials": [
+    "Trim",
+    "Bulb_Cool"
+   ]
+  },
+  {
+   "name": "LIGHT_Can_2",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Living",
+   "position": [
+    -17.5,
+    -2.0,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 196,
+   "materials": [
+    "Trim",
+    "Bulb_Cool"
+   ]
+  },
+  {
+   "name": "LIGHT_Can_3",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Living",
+   "position": [
+    -9.5,
+    -12.0,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 196,
+   "materials": [
+    "Trim",
+    "Bulb_Cool"
+   ]
+  },
+  {
+   "name": "LIGHT_Can_4",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Living",
+   "position": [
+    -9.5,
+    -2.0,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 196,
+   "materials": [
+    "Trim",
+    "Bulb_Cool"
+   ]
+  },
+  {
+   "name": "LIGHT_Chandelier",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Dining",
+   "position": [
+    -13.5,
+    9.2,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2178,
+   "materials": [
+    "Brass",
+    "Paint_White",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_2",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Hall",
+   "position": [
+    1.0,
+    -11.0,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 404,
+   "materials": [
+    "Brass",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_3",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Hall",
+   "position": [
+    -1.0,
+    13.5,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 404,
+   "materials": [
+    "Metal_Black",
+    "Frosted_Globe",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_4",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Office",
+   "position": [
+    14.5,
+    -8.7,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 404,
+   "materials": [
+    "Brass",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "LIGHT_Strip",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "position": [
+    21.15,
+    15.2,
+    6.57
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 12,
+   "materials": [
+    "Glow_Strip"
+   ]
+  },
+  {
+   "name": "LIGHT_Strip_2",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "position": [
+    22.2,
+    4.2,
+    6.57
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 12,
+   "materials": [
+    "Glow_Strip"
+   ]
+  },
+  {
+   "name": "LIGHT_Pendant_2",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "position": [
+    11.4,
+    8.2,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 812,
+   "materials": [
+    "Metal_Black",
+    "Black_Plastic",
+    "Paint_White",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "LIGHT_Pendant_3",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "position": [
+    13.6,
+    8.2,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 812,
+   "materials": [
+    "Metal_Black",
+    "Black_Plastic",
+    "Paint_White",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "LIGHT_Pendant_4",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "position": [
+    15.8,
+    8.2,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 812,
+   "materials": [
+    "Metal_Black",
+    "Black_Plastic",
+    "Paint_White",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "LIGHT_Can_5",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "position": [
+    9.6,
+    2.5,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 196,
+   "materials": [
+    "Trim",
+    "Bulb_Cool"
+   ]
+  },
+  {
+   "name": "LIGHT_Can_6",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "position": [
+    9.6,
+    12.0,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 196,
+   "materials": [
+    "Trim",
+    "Bulb_Cool"
+   ]
+  },
+  {
+   "name": "LIGHT_Can_7",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "position": [
+    18.5,
+    2.5,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 196,
+   "materials": [
+    "Trim",
+    "Bulb_Cool"
+   ]
+  },
+  {
+   "name": "LIGHT_Can_8",
+   "layer": "Ground",
+   "kind": "Fixture",
+   "room": "Kitchen",
+   "position": [
+    18.0,
+    11.0,
+    11.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 196,
+   "materials": [
+    "Trim",
+    "Bulb_Cool"
+   ]
+  },
+  {
+   "name": "Fireplace",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -23.2,
+    -7.0,
+    1.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 2308,
+   "materials": [
+    "Paint_Greige",
+    "Firebrick",
+    "Soot",
+    "Marble",
+    "Trim",
+    "Metal_Black",
+    "Bark",
+    "Log_End",
+    "Ember",
+    "Flame"
+   ]
+  },
+  {
+   "name": "TV",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -21.0,
+    -7.0,
+    8.9
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 132,
+   "materials": [
+    "Black_Plastic",
+    "Screen"
+   ]
+  },
+  {
+   "name": "Rug",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -15.5,
+    -7.0,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2508,
+   "materials": [
+    "Rug_Persian",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Sofa",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -9.3,
+    -7.0,
+    1.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 6128,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Linen",
+    "Fabric_Mustard",
+    "Fabric_Navy"
+   ]
+  },
+  {
+   "name": "CoffeeTable",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -15.4,
+    -7.0,
+    1.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 900,
+   "materials": [
+    "Wood_Walnut",
+    "Wood_Light",
+    "Pot_Ceramic",
+    "Paper",
+    "Book_2",
+    "Book_5",
+    "Book_1",
+    "Book_6"
+   ]
+  },
+  {
+   "name": "Armchair",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -17.0,
+    -13.0,
+    1.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 3224,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Mustard",
+    "Fabric_Navy"
+   ]
+  },
+  {
+   "name": "Armchair_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -17.0,
+    -1.1,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3224,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Mustard",
+    "Fabric_Navy"
+   ]
+  },
+  {
+   "name": "SideTable",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -9.3,
+    -12.5,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 284,
+   "materials": [
+    "Wood_Walnut"
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Living",
+   "position": [
+    -9.3,
+    -12.5,
+    3.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 704,
+   "materials": [
+    "Pot_Ceramic",
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "LIGHT_FloorLamp",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Living",
+   "position": [
+    -21.8,
+    -15.2,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 560,
+   "materials": [
+    "Metal_Black",
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Plant",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -5.6,
+    -15.0,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 908,
+   "materials": [
+    "Pot_Ceramic",
+    "Soil",
+    "Bark",
+    "Leaf_Plant"
+   ]
+  },
+  {
+   "name": "Plant_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -21.9,
+    1.9,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 792,
+   "materials": [
+    "Pot_Ceramic",
+    "Soil",
+    "Leaf_Light",
+    "Leaf_Plant"
+   ]
+  },
+  {
+   "name": "Bookshelf",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Living",
+   "position": [
+    -6.5,
+    2.1,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2620,
+   "materials": [
+    "Wood_Walnut",
+    "Book_4",
+    "Book_1",
+    "Book_5",
+    "Book_3",
+    "Book_6",
+    "Book_2",
+    "Pot_Ceramic",
+    "Brass",
+    "Paper",
+    "Art_Sea"
+   ]
+  },
+  {
+   "name": "Rug_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -13.5,
+    9.2,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2508,
+   "materials": [
+    "Rug_Blue",
+    "Paper"
+   ]
+  },
+  {
+   "name": "DiningTable",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -13.5,
+    9.2,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3884,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream",
+    "Pot_Ceramic",
+    "Fruit_Yellow",
+    "Fruit_Red",
+    "Fruit_Green",
+    "Brass",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Chair",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -16.1,
+    6.65,
+    1.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream"
+   ]
+  },
+  {
+   "name": "Chair_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -16.1,
+    11.75,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream"
+   ]
+  },
+  {
+   "name": "Chair_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -13.5,
+    6.65,
+    1.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream"
+   ]
+  },
+  {
+   "name": "Chair_4",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -13.5,
+    11.75,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream"
+   ]
+  },
+  {
+   "name": "Chair_5",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -10.9,
+    6.65,
+    1.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream"
+   ]
+  },
+  {
+   "name": "Chair_6",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -10.9,
+    11.75,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream"
+   ]
+  },
+  {
+   "name": "Chair_7",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -8.65,
+    9.2,
+    1.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream"
+   ]
+  },
+  {
+   "name": "Buffet",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -22.25,
+    9.2,
+    1.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 3324,
+   "materials": [
+    "Wood_Walnut",
+    "Brass",
+    "Glass",
+    "Water",
+    "Leaf_Light",
+    "Paper",
+    "Flower_Pink",
+    "Hydrangea"
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_2",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Dining",
+   "position": [
+    -22.35,
+    6.6,
+    4.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 704,
+   "materials": [
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Art",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "position": [
+    -6.6,
+    3.25,
+    6.9
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 456,
+   "materials": [
+    "Wood_Walnut",
+    "Paper",
+    "Art_Abstract"
+   ]
+  },
+  {
+   "name": "Art_2",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "position": [
+    -4.25,
+    14.2,
+    6.9
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 456,
+   "materials": [
+    "Wood_Walnut",
+    "Paper",
+    "Art_Warm"
+   ]
+  },
+  {
+   "name": "Plant_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Dining",
+   "position": [
+    -5.4,
+    15.2,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1432,
+   "materials": [
+    "Pot_Ceramic",
+    "Soil",
+    "Leaf_Light",
+    "Leaf_Plant"
+   ]
+  },
+  {
+   "name": "Console",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "position": [
+    -3.05,
+    1.0,
+    1.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 2492,
+   "materials": [
+    "Wood_Walnut",
+    "Brass",
+    "Rug_Jute",
+    "Glass",
+    "Water",
+    "Leaf_Light",
+    "Paper",
+    "Flower_Pink",
+    "Hydrangea"
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_3",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Hall",
+   "position": [
+    -3.15,
+    -0.5,
+    4.2
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 704,
+   "materials": [
+    "Pot_Ceramic",
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Mirror",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Hall",
+   "position": [
+    -3.75,
+    1.0,
+    7.5
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 472,
+   "materials": [
+    "Brass",
+    "Mirror"
+   ]
+  },
+  {
+   "name": "Runner",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "position": [
+    -0.8,
+    -5.0,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 732,
+   "materials": [
+    "Rug_Persian",
+    "Paper"
+   ]
+  },
+  {
+   "name": "DoorMat",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "position": [
+    1.0,
+    -14.6,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1020,
+   "materials": [
+    "Rug_Jute",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Bench",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "position": [
+    -3.0,
+    14.3,
+    1.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 716,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Navy"
+   ]
+  },
+  {
+   "name": "CoatHooks",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "position": [
+    -3.75,
+    14.3,
+    7.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 836,
+   "materials": [
+    "Wood_Walnut",
+    "Brass",
+    "Fabric_Rust",
+    "Fabric_Navy"
+   ]
+  },
+  {
+   "name": "Plant_4",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Hall",
+   "position": [
+    -2.9,
+    -15.2,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 908,
+   "materials": [
+    "Pot_Ceramic",
+    "Soil",
+    "Bark",
+    "Leaf_Plant"
+   ]
+  },
+  {
+   "name": "Desk",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "position": [
+    16.2,
+    -9.0,
+    1.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 2068,
+   "materials": [
+    "Wood_Walnut",
+    "Brass",
+    "Metal_Black",
+    "Black_Plastic",
+    "Screen",
+    "Pot_Ceramic",
+    "Paper"
+   ]
+  },
+  {
+   "name": "LIGHT_DeskLamp",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Office",
+   "position": [
+    15.5,
+    -11.5,
+    4.15
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 426,
+   "materials": [
+    "Metal_Black",
+    "Brass",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "OfficeChair",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "position": [
+    18.8,
+    -9.0,
+    1.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 2620,
+   "materials": [
+    "Black_Plastic",
+    "Chrome",
+    "Fabric_Navy"
+   ]
+  },
+  {
+   "name": "FileCabinet",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "position": [
+    22.0,
+    -14.4,
+    1.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 796,
+   "materials": [
+    "Wood_Walnut",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Bookshelf_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "position": [
+    8.4,
+    -1.9,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2488,
+   "materials": [
+    "Wood_Walnut",
+    "Book_1",
+    "Book_2",
+    "Book_5",
+    "Book_6",
+    "Book_4",
+    "Pot_Ceramic",
+    "Book_3",
+    "Brass",
+    "Paper",
+    "Art_Sea"
+   ]
+  },
+  {
+   "name": "Bookshelf_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "position": [
+    20.0,
+    -1.9,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2620,
+   "materials": [
+    "Wood_Walnut",
+    "Book_2",
+    "Book_1",
+    "Book_4",
+    "Book_5",
+    "Book_3",
+    "Pot_Ceramic",
+    "Book_6",
+    "Brass",
+    "Paper",
+    "Art_Sea"
+   ]
+  },
+  {
+   "name": "Rug_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "position": [
+    11.5,
+    -8.6,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1500,
+   "materials": [
+    "Rug_Grey",
+    "Paper"
+   ]
+  },
+  {
+   "name": "ReadingChair",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "position": [
+    10.6,
+    -8.6,
+    1.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 2336,
+   "materials": [
+    "Wood_Walnut",
+    "Leather"
+   ]
+  },
+  {
+   "name": "SideTable_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "position": [
+    13.4,
+    -7.0,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 284,
+   "materials": [
+    "Wood_Walnut"
+   ]
+  },
+  {
+   "name": "LIGHT_FloorLamp_2",
+   "layer": "GroundFurniture",
+   "kind": "Fixture",
+   "room": "Office",
+   "position": [
+    8.0,
+    -6.6,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 560,
+   "materials": [
+    "Metal_Black",
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Art_3",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "position": [
+    6.25,
+    -6.0,
+    7.5
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 456,
+   "materials": [
+    "Wood_Walnut",
+    "Paper",
+    "Art_Landscape"
+   ]
+  },
+  {
+   "name": "Plant_5",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "position": [
+    22.2,
+    -2.3,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 792,
+   "materials": [
+    "Pot_Ceramic",
+    "Soil",
+    "Leaf_Light",
+    "Leaf_Plant"
+   ]
+  },
+  {
+   "name": "Clock",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Office",
+   "position": [
+    23.2,
+    -4.0,
+    8.8
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 448,
+   "materials": [
+    "Wood_Walnut",
+    "Paper",
+    "Black_Plastic"
+   ]
+  },
+  {
+   "name": "Fridge",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    21.85,
+    1.0,
+    1.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 696,
+   "materials": [
+    "Stainless",
+    "Black_Plastic"
+   ]
+  },
+  {
+   "name": "Cabinets",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    22.05,
+    4.2,
+    1.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 820,
+   "materials": [
+    "Black_Plastic",
+    "Cabinet",
+    "Brass",
+    "Marble"
+   ]
+  },
+  {
+   "name": "Range",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    22.0,
+    7.1,
+    1.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 1312,
+   "materials": [
+    "Stainless",
+    "Black_Plastic",
+    "Metal_Black",
+    "Screen"
+   ]
+  },
+  {
+   "name": "Cabinets_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    22.05,
+    12.4,
+    1.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 2196,
+   "materials": [
+    "Black_Plastic",
+    "Cabinet",
+    "Brass",
+    "Marble"
+   ]
+  },
+  {
+   "name": "Cabinets_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    11.25,
+    15.05,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1508,
+   "materials": [
+    "Black_Plastic",
+    "Cabinet",
+    "Brass",
+    "Marble"
+   ]
+  },
+  {
+   "name": "SinkCabinet",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    15.0,
+    15.05,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 702,
+   "materials": [
+    "Black_Plastic",
+    "Cabinet",
+    "Marble",
+    "Porcelain",
+    "Chrome"
+   ]
+  },
+  {
+   "name": "Dishwasher",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    17.9,
+    15.05,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 180,
+   "materials": [
+    "Stainless",
+    "Black_Plastic"
+   ]
+  },
+  {
+   "name": "Cabinets_4",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    19.95,
+    15.05,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 820,
+   "materials": [
+    "Black_Plastic",
+    "Cabinet",
+    "Brass",
+    "Marble"
+   ]
+  },
+  {
+   "name": "CoffeeMaker",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    22.1,
+    15.3,
+    5.02
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 324,
+   "materials": [
+    "Black_Plastic",
+    "Glass",
+    "Chrome"
+   ]
+  },
+  {
+   "name": "KnifeBlock",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    10.4,
+    15.4,
+    5.02
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 156,
+   "materials": [
+    "Wood_Light",
+    "Black_Plastic"
+   ]
+  },
+  {
+   "name": "Uppers",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    21.15,
+    16.2,
+    6.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 808,
+   "materials": [
+    "Cabinet",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Uppers_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    23.2,
+    1.0,
+    8.5
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 808,
+   "materials": [
+    "Cabinet",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Uppers_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    23.2,
+    4.2,
+    6.6
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 808,
+   "materials": [
+    "Cabinet",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Hood",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    22.05,
+    7.1,
+    1.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 68,
+   "materials": [
+    "Stainless",
+    "Black_Plastic"
+   ]
+  },
+  {
+   "name": "Backsplash",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    16.35,
+    16.2,
+    5.02
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 12,
+   "materials": [
+    "Tile_Subway"
+   ]
+  },
+  {
+   "name": "Backsplash_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    21.15,
+    16.2,
+    5.64
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 12,
+   "materials": [
+    "Tile_Subway"
+   ]
+  },
+  {
+   "name": "Backsplash_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    23.2,
+    6.0,
+    5.02
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 12,
+   "materials": [
+    "Tile_Subway"
+   ]
+  },
+  {
+   "name": "Backsplash_4",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    23.2,
+    7.1,
+    6.62
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 12,
+   "materials": [
+    "Tile_Subway"
+   ]
+  },
+  {
+   "name": "Backsplash_5",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    23.2,
+    11.55,
+    5.02
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 12,
+   "materials": [
+    "Tile_Subway"
+   ]
+  },
+  {
+   "name": "Island",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    13.6,
+    8.0,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3936,
+   "materials": [
+    "Black_Plastic",
+    "Cabinet",
+    "Brass",
+    "Marble",
+    "Wood_Light",
+    "Pot_Ceramic",
+    "Fruit_Yellow",
+    "Fruit_Red",
+    "Fruit_Green",
+    "Glass",
+    "Water",
+    "Leaf_Light",
+    "Paper",
+    "Flower_Pink",
+    "Hydrangea"
+   ]
+  },
+  {
+   "name": "Stool",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    11.4,
+    4.9,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 876,
+   "materials": [
+    "Metal_Black",
+    "Wood_Walnut",
+    "Leather"
+   ]
+  },
+  {
+   "name": "Stool_2",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    13.6,
+    4.9,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 876,
+   "materials": [
+    "Metal_Black",
+    "Wood_Walnut",
+    "Leather"
+   ]
+  },
+  {
+   "name": "Stool_3",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    15.8,
+    4.9,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 876,
+   "materials": [
+    "Metal_Black",
+    "Wood_Walnut",
+    "Leather"
+   ]
+  },
+  {
+   "name": "SinkRug",
+   "layer": "GroundFurniture",
+   "kind": "Furniture",
+   "room": "Kitchen",
+   "position": [
+    15.0,
+    12.6,
+    1.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1188,
+   "materials": [
+    "Rug_Jute",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Art_4",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Kitchen",
+   "position": [
+    6.25,
+    6.0,
+    7.1
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 456,
+   "materials": [
+    "Wood_Walnut",
+    "Paper",
+    "Art_Warm"
+   ]
+  },
+  {
+   "name": "CurtainRod",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_2",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_2",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_3",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_4",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_3",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_5",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_6",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_4",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_7",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_8",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Office",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_9",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_17",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_18",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_10",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_19",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_20",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Dining",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_13",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_25",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_26",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_14",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_27",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_28",
+   "layer": "GroundFurniture",
+   "kind": "Decor",
+   "room": "Living",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "HOUSE_Upper_Shell",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4368,
+   "materials": [
+    "Trim",
+    "Paint_White"
+   ]
+  },
+  {
+   "name": "Window_5",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_6",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_7",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_8",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_9",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_13",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2172,
+   "materials": [
+    "Trim",
+    "Glass_Frosted",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Window_14",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2172,
+   "materials": [
+    "Trim",
+    "Glass_Frosted",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Window_15",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_16",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_17",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3492,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass",
+    "Shutter",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Window_21",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2244,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Window_22",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2244,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Window_23",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2172,
+   "materials": [
+    "Trim",
+    "Glass_Frosted",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Window_25",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2244,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Window_26",
+   "layer": "Upper",
+   "kind": "Window",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2244,
+   "materials": [
+    "Trim",
+    "Glass",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Wall_F1",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 5400,
+   "materials": [
+    "Siding",
+    "Paint_White",
+    "Trim",
+    "Paint_Mist",
+    "Paint_Greige",
+    "Paint_Sky"
+   ]
+  },
+  {
+   "name": "Wall_B1",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 5400,
+   "materials": [
+    "Siding",
+    "Paint_White",
+    "Trim",
+    "Paint_Aqua",
+    "Paint_Greige",
+    "Paint_Blush"
+   ]
+  },
+  {
+   "name": "Wall_L1",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2880,
+   "materials": [
+    "Siding",
+    "Paint_Mist",
+    "Trim",
+    "Paint_White"
+   ]
+  },
+  {
+   "name": "Wall_R1",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2160,
+   "materials": [
+    "Siding",
+    "Paint_Sky",
+    "Trim",
+    "Paint_Blush"
+   ]
+  },
+  {
+   "name": "Floors_2",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 108,
+   "materials": [
+    "Carpet_Grey",
+    "Tile_Bath",
+    "Wood_Oak",
+    "Carpet_Beige"
+   ]
+  },
+  {
+   "name": "Partition_5",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3264,
+   "materials": [
+    "Paint_Greige",
+    "Trim",
+    "Paint_Mist",
+    "Paint_Aqua"
+   ]
+  },
+  {
+   "name": "DOOR_Master",
+   "layer": "Upper",
+   "kind": "Door",
+   "room": "Master",
+   "position": [
+    -4.14,
+    -2.44,
+    12.3
+   ],
+   "rotation_z_deg": -180.0,
+   "tris": 2032,
+   "materials": [
+    "Trim",
+    "Brass"
+   ]
+  },
+  {
+   "name": "DOOR_HallBath",
+   "layer": "Upper",
+   "kind": "Door",
+   "room": "HallBath",
+   "position": [
+    -4.0,
+    4.48,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 2032,
+   "materials": [
+    "Trim",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Partition_6",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3264,
+   "materials": [
+    "Paint_Sky",
+    "Trim",
+    "Paint_Blush",
+    "Paint_Greige"
+   ]
+  },
+  {
+   "name": "DOOR_KidsRoom",
+   "layer": "Upper",
+   "kind": "Door",
+   "room": "KidsRoom",
+   "position": [
+    6.14,
+    -14.56,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2032,
+   "materials": [
+    "Trim",
+    "Brass"
+   ]
+  },
+  {
+   "name": "DOOR_GuestRoom",
+   "layer": "Upper",
+   "kind": "Door",
+   "room": "GuestRoom",
+   "position": [
+    6.14,
+    11.04,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2032,
+   "materials": [
+    "Trim",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Partition_7",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2136,
+   "materials": [
+    "Paint_White",
+    "Trim",
+    "Paint_Aqua",
+    "Paint_Mist"
+   ]
+  },
+  {
+   "name": "DOOR_MasterBath",
+   "layer": "Upper",
+   "kind": "Door",
+   "room": "MasterBath",
+   "position": [
+    -18.58,
+    4.0,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2032,
+   "materials": [
+    "Trim",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Partition_8",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 672,
+   "materials": [
+    "Paint_Aqua",
+    "Trim",
+    "Paint_White"
+   ]
+  },
+  {
+   "name": "Partition_9",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 672,
+   "materials": [
+    "Paint_Blush",
+    "Trim",
+    "Paint_Sky"
+   ]
+  },
+  {
+   "name": "Balustrade",
+   "layer": "Upper",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 6356,
+   "materials": [
+    "Wood_Stair",
+    "Trim"
+   ]
+  },
+  {
+   "name": "LIGHT_Pendant",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "Hall",
+   "position": [
+    4.0,
+    2.0,
+    22.8
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 988,
+   "materials": [
+    "Metal_Black",
+    "Black_Plastic",
+    "Brass",
+    "Glass",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "LIGHT_Fan",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "Master",
+   "position": [
+    -13.5,
+    -6.5,
+    22.8
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1248,
+   "materials": [
+    "Brass",
+    "Wood_Walnut",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "LIGHT_Vanity",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "MasterBath",
+   "position": [
+    -12.25,
+    9.0,
+    21.2
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 1448,
+   "materials": [
+    "Chrome",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_5",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "MasterBath",
+   "position": [
+    -17.7,
+    10.0,
+    22.8
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 404,
+   "materials": [
+    "Brass",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "LIGHT_Vanity_2",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "HallBath",
+   "position": [
+    -8.0,
+    4.25,
+    21.0
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 1028,
+   "materials": [
+    "Chrome",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_6",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "HallBath",
+   "position": [
+    -8.0,
+    9.0,
+    22.8
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 404,
+   "materials": [
+    "Metal_Black",
+    "Frosted_Globe",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_7",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "Landing",
+   "position": [
+    -1.0,
+    -11.0,
+    22.8
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 404,
+   "materials": [
+    "Metal_Black",
+    "Frosted_Globe",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_8",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "Landing",
+   "position": [
+    -1.0,
+    13.0,
+    22.8
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 404,
+   "materials": [
+    "Metal_Black",
+    "Frosted_Globe",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_Flush_9",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "KidsRoom",
+   "position": [
+    14.7,
+    -8.7,
+    22.8
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 404,
+   "materials": [
+    "Brass",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "LIGHT_Fan_2",
+   "layer": "Upper",
+   "kind": "Fixture",
+   "room": "GuestRoom",
+   "position": [
+    15.6,
+    7.5,
+    22.8
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1248,
+   "materials": [
+    "Brass",
+    "Wood_Light",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "Rug_4",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -17.4,
+    -7.0,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 2292,
+   "materials": [
+    "Rug_Grey",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Bed",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -18.4,
+    -7.0,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 7344,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Navy",
+    "Linen_White",
+    "Duvet_Grey"
+   ]
+  },
+  {
+   "name": "Bed_Duvet",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -18.4,
+    -7.0,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 6296,
+   "materials": [
+    "Duvet_Grey"
+   ]
+  },
+  {
+   "name": "Bed_Throw",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -18.4,
+    -7.0,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 864,
+   "materials": [
+    "Knit"
+   ]
+  },
+  {
+   "name": "Nightstand",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -22.25,
+    -12.3,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_4",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "Master",
+   "position": [
+    -22.25,
+    -12.3,
+    14.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 704,
+   "materials": [
+    "Pot_Ceramic",
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Nightstand_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -22.25,
+    -1.7,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_5",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "Master",
+   "position": [
+    -22.25,
+    -1.7,
+    14.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 704,
+   "materials": [
+    "Pot_Ceramic",
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Bench_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -12.65,
+    -7.0,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 716,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream"
+   ]
+  },
+  {
+   "name": "Art_5",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "position": [
+    -23.2,
+    -7.0,
+    19.7
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 456,
+   "materials": [
+    "Wood_Walnut",
+    "Paper",
+    "Art_Sea"
+   ]
+  },
+  {
+   "name": "Wardrobe",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -9.0,
+    2.65,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 984,
+   "materials": [
+    "Wood_Walnut",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Dresser",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -5.25,
+    -10.2,
+    12.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 2768,
+   "materials": [
+    "Wood_Walnut",
+    "Brass",
+    "Paper"
+   ]
+  },
+  {
+   "name": "TV_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -4.25,
+    -10.2,
+    18.8
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 132,
+   "materials": [
+    "Black_Plastic",
+    "Screen"
+   ]
+  },
+  {
+   "name": "ReadingChair_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -8.8,
+    -13.7,
+    12.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 2336,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream"
+   ]
+  },
+  {
+   "name": "LIGHT_FloorLamp_3",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "Master",
+   "position": [
+    -12.0,
+    -15.0,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 560,
+   "materials": [
+    "Metal_Black",
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Plant_6",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Master",
+   "position": [
+    -20.4,
+    -15.0,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 908,
+   "materials": [
+    "Pot_Ceramic",
+    "Soil",
+    "Bark",
+    "Leaf_Plant"
+   ]
+  },
+  {
+   "name": "Tub",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "position": [
+    -18.6,
+    13.9,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 934,
+   "materials": [
+    "Porcelain",
+    "Water",
+    "Chrome"
+   ]
+  },
+  {
+   "name": "BathMat",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "position": [
+    -18.6,
+    11.0,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 780,
+   "materials": [
+    "Towel_White",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Vanity",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "position": [
+    -13.3,
+    9.0,
+    12.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 3124,
+   "materials": [
+    "Black_Plastic",
+    "Cabinet_White",
+    "Chrome",
+    "Marble",
+    "Porcelain",
+    "Towel_White",
+    "Glass"
+   ]
+  },
+  {
+   "name": "Mirror_2",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "MasterBath",
+   "position": [
+    -12.25,
+    9.0,
+    18.9
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 444,
+   "materials": [
+    "Chrome",
+    "Mirror"
+   ]
+  },
+  {
+   "name": "BathMat_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "position": [
+    -15.6,
+    9.0,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 708,
+   "materials": [
+    "Towel_Blue",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Toilet",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "position": [
+    -22.0,
+    9.3,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 1610,
+   "materials": [
+    "Porcelain",
+    "Chrome"
+   ]
+  },
+  {
+   "name": "TP",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "position": [
+    -23.2,
+    7.6,
+    14.7
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 116,
+   "materials": [
+    "Chrome",
+    "Paper"
+   ]
+  },
+  {
+   "name": "TowelBar",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "position": [
+    -15.4,
+    4.25,
+    17.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 736,
+   "materials": [
+    "Chrome",
+    "Towel_White"
+   ]
+  },
+  {
+   "name": "Plant_7",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "MasterBath",
+   "position": [
+    -13.3,
+    15.3,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1432,
+   "materials": [
+    "Pot_Ceramic",
+    "Soil",
+    "Leaf_Plant",
+    "Leaf_Light"
+   ]
+  },
+  {
+   "name": "Tub_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "position": [
+    -8.0,
+    14.7,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 582,
+   "materials": [
+    "Porcelain",
+    "Water",
+    "Tile_Shower",
+    "Chrome"
+   ]
+  },
+  {
+   "name": "ShowerCurtain",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "HallBath",
+   "position": [
+    -8.0,
+    14.7,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3736,
+   "materials": [
+    "Shower_Curtain"
+   ]
+  },
+  {
+   "name": "Toilet_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "position": [
+    -10.55,
+    10.4,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 1610,
+   "materials": [
+    "Porcelain",
+    "Chrome"
+   ]
+  },
+  {
+   "name": "TP_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "position": [
+    -11.75,
+    12.1,
+    14.7
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 116,
+   "materials": [
+    "Chrome",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Vanity_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "position": [
+    -8.0,
+    5.3,
+    12.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 1782,
+   "materials": [
+    "Black_Plastic",
+    "Cabinet",
+    "Chrome",
+    "Marble",
+    "Porcelain",
+    "Towel_White",
+    "Glass"
+   ]
+  },
+  {
+   "name": "Mirror_3",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "HallBath",
+   "position": [
+    -8.0,
+    4.25,
+    18.7
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 472,
+   "materials": [
+    "Brass",
+    "Mirror"
+   ]
+  },
+  {
+   "name": "TowelBar_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "position": [
+    -4.25,
+    6.0,
+    17.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 736,
+   "materials": [
+    "Chrome",
+    "Towel_Blue"
+   ]
+  },
+  {
+   "name": "BathMat_3",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "HallBath",
+   "position": [
+    -8.0,
+    11.9,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 708,
+   "materials": [
+    "Towel_White",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Runner_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Landing",
+   "position": [
+    -0.8,
+    2.0,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 708,
+   "materials": [
+    "Rug_Blue",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Bookshelf_4",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Landing",
+   "position": [
+    -3.1,
+    4.5,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 2752,
+   "materials": [
+    "Wood_Walnut",
+    "Book_1",
+    "Book_5",
+    "Book_3",
+    "Book_6",
+    "Book_2",
+    "Book_4",
+    "Pot_Ceramic",
+    "Brass",
+    "Paper",
+    "Art_Sea"
+   ]
+  },
+  {
+   "name": "Art_6",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Landing",
+   "position": [
+    -3.75,
+    -9.2,
+    18.1
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 456,
+   "materials": [
+    "Wood_Walnut",
+    "Paper",
+    "Art_Landscape"
+   ]
+  },
+  {
+   "name": "Plant_8",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "Landing",
+   "position": [
+    -2.8,
+    -15.2,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 792,
+   "materials": [
+    "Pot_Ceramic",
+    "Soil",
+    "Leaf_Plant",
+    "Leaf_Light"
+   ]
+  },
+  {
+   "name": "Rug_5",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "position": [
+    13.5,
+    -9.0,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 188,
+   "materials": [
+    "Rug_Kid"
+   ]
+  },
+  {
+   "name": "Bed_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "position": [
+    19.6,
+    -5.8,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4680,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Cream",
+    "Linen_White",
+    "Toy_Yellow",
+    "Duvet_Kid"
+   ]
+  },
+  {
+   "name": "Bed_Duvet_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "position": [
+    19.6,
+    -5.8,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 6296,
+   "materials": [
+    "Duvet_Kid"
+   ]
+  },
+  {
+   "name": "Teddy",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "position": [
+    19.6,
+    -2.9,
+    14.7
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3020,
+   "materials": [
+    "Plush",
+    "Black_Plastic",
+    "Fabric_Cream"
+   ]
+  },
+  {
+   "name": "Desk_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "position": [
+    10.2,
+    -2.55,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2068,
+   "materials": [
+    "Wood_Light",
+    "Brass",
+    "Metal_Black",
+    "Black_Plastic",
+    "Screen",
+    "Pot_Ceramic",
+    "Paper"
+   ]
+  },
+  {
+   "name": "LIGHT_DeskLamp_2",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "KidsRoom",
+   "position": [
+    8.4,
+    -2.05,
+    14.9
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 426,
+   "materials": [
+    "Metal_Black",
+    "Brass",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Chair_8",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "position": [
+    10.2,
+    -4.5,
+    12.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Light",
+    "Toy_Red"
+   ]
+  },
+  {
+   "name": "Bookshelf_5",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "position": [
+    6.9,
+    -6.6,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 2180,
+   "materials": [
+    "Wood_Light",
+    "Book_1",
+    "Book_5",
+    "Book_4",
+    "Book_2",
+    "Book_6",
+    "Book_3",
+    "Pot_Ceramic",
+    "Brass",
+    "Paper",
+    "Art_Sea"
+   ]
+  },
+  {
+   "name": "ToyBox",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "position": [
+    14.9,
+    -2.25,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1124,
+   "materials": [
+    "Toy_Blue",
+    "Wood_Light",
+    "Toy_Yellow",
+    "Toy_Red"
+   ]
+  },
+  {
+   "name": "Beanbag",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "KidsRoom",
+   "position": [
+    12.2,
+    -11.8,
+    12.3
+   ],
+   "rotation_z_deg": 45.0,
+   "tris": 640,
+   "materials": [
+    "Fabric_Mustard"
+   ]
+  },
+  {
+   "name": "Art_7",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    19.6,
+    -1.25,
+    19.9
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 444,
+   "materials": [
+    "Toy_Blue",
+    "Art_Abstract"
+   ]
+  },
+  {
+   "name": "Art_8",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    6.25,
+    -9.0,
+    18.9
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 456,
+   "materials": [
+    "Wood_Light",
+    "Paper",
+    "Art_Sea"
+   ]
+  },
+  {
+   "name": "Rug_6",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "position": [
+    15.6,
+    5.5,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2100,
+   "materials": [
+    "Rug_Persian",
+    "Paper"
+   ]
+  },
+  {
+   "name": "Bed_3",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "position": [
+    15.6,
+    4.05,
+    12.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 7044,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Linen",
+    "Linen_White",
+    "Fabric_Mustard",
+    "Duvet_Blue"
+   ]
+  },
+  {
+   "name": "Bed_Duvet_3",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "position": [
+    15.6,
+    4.05,
+    12.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 6296,
+   "materials": [
+    "Duvet_Blue"
+   ]
+  },
+  {
+   "name": "Bed_Throw_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "position": [
+    15.6,
+    4.05,
+    12.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 864,
+   "materials": [
+    "Knit"
+   ]
+  },
+  {
+   "name": "Nightstand_3",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "position": [
+    10.5,
+    0.1,
+    12.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_6",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "GuestRoom",
+   "position": [
+    10.5,
+    0.1,
+    14.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 704,
+   "materials": [
+    "Pot_Ceramic",
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Nightstand_4",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "position": [
+    20.7,
+    0.1,
+    12.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 1120,
+   "materials": [
+    "Wood_Walnut",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_TableLamp_7",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "GuestRoom",
+   "position": [
+    20.7,
+    0.1,
+    14.6
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 704,
+   "materials": [
+    "Pot_Ceramic",
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Bench_3",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "position": [
+    15.6,
+    10.3,
+    12.3
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 716,
+   "materials": [
+    "Wood_Walnut",
+    "Fabric_Navy"
+   ]
+  },
+  {
+   "name": "Dresser_2",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "position": [
+    22.2,
+    13.5,
+    12.3
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 3740,
+   "materials": [
+    "Wood_Walnut",
+    "Brass",
+    "Glass",
+    "Water",
+    "Leaf_Light",
+    "Paper",
+    "Flower_Pink",
+    "Hydrangea"
+   ]
+  },
+  {
+   "name": "Mirror_4",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "position": [
+    23.2,
+    13.5,
+    18.7
+   ],
+   "rotation_z_deg": 270.0,
+   "tris": 472,
+   "materials": [
+    "Brass",
+    "Mirror"
+   ]
+  },
+  {
+   "name": "Bookshelf_6",
+   "layer": "UpperFurniture",
+   "kind": "Furniture",
+   "room": "GuestRoom",
+   "position": [
+    6.9,
+    5.0,
+    12.3
+   ],
+   "rotation_z_deg": 90.0,
+   "tris": 2840,
+   "materials": [
+    "Wood_Walnut",
+    "Book_5",
+    "Book_3",
+    "Book_2",
+    "Book_1",
+    "Book_6",
+    "Book_4",
+    "Pot_Ceramic",
+    "Brass",
+    "Paper",
+    "Art_Sea"
+   ]
+  },
+  {
+   "name": "LIGHT_FloorLamp_4",
+   "layer": "UpperFurniture",
+   "kind": "Fixture",
+   "room": "GuestRoom",
+   "position": [
+    7.3,
+    1.0,
+    12.3
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 560,
+   "materials": [
+    "Metal_Black",
+    "Brass",
+    "Lampshade",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Art_9",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "position": [
+    15.6,
+    -0.75,
+    19.6
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 456,
+   "materials": [
+    "Wood_Walnut",
+    "Paper",
+    "Art_Landscape"
+   ]
+  },
+  {
+   "name": "CurtainRod_5",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_9",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Navy",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_10",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Navy",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_6",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_11",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Navy",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_12",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "Master",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Navy",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_7",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_13",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Sage",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_14",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Sage",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_8",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_15",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Sage",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_16",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Sage",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_11",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_21",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_22",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_12",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_23",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_24",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "GuestRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Linen",
+    "Brass"
+   ]
+  },
+  {
+   "name": "CurtainRod_15",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 412,
+   "materials": [
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_29",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Sage",
+    "Brass"
+   ]
+  },
+  {
+   "name": "Curtain_30",
+   "layer": "UpperFurniture",
+   "kind": "Decor",
+   "room": "KidsRoom",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 4464,
+   "materials": [
+    "Curtain_Sage",
+    "Brass"
+   ]
+  },
+  {
+   "name": "HOUSE_Roof_Shell",
+   "layer": "Roof",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 2040,
+   "materials": [
+    "Paint_White",
+    "Siding",
+    "Shingle_X",
+    "Trim",
+    "Gutter",
+    "Shutter",
+    "Brick",
+    "Stone",
+    "Pot_Terracotta",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "HOUSE_Garage_Shell",
+   "layer": "Garage",
+   "kind": "Shell",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 5640,
+   "materials": [
+    "Concrete_Plain",
+    "Brick",
+    "Siding",
+    "Trim",
+    "Shingle_Y",
+    "Gutter",
+    "Glass",
+    "Metal_Black",
+    "Brass"
+   ]
+  },
+  {
+   "name": "LIGHT_Lantern_3",
+   "layer": "Garage",
+   "kind": "Fixture",
+   "room": "Garage",
+   "position": [
+    25.4,
+    -17.0,
+    7.5
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 528,
+   "materials": [
+    "Metal_Black",
+    "Glass",
+    "Trim",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "LIGHT_Lantern_4",
+   "layer": "Garage",
+   "kind": "Fixture",
+   "room": "Garage",
+   "position": [
+    44.6,
+    -17.0,
+    7.5
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 528,
+   "materials": [
+    "Metal_Black",
+    "Glass",
+    "Trim",
+    "Bulb"
+   ]
+  },
+  {
+   "name": "Yard_Beds",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 60,
+   "materials": [
+    "Mulch",
+    "Metal_Black"
+   ]
+  },
+  {
+   "name": "Bush",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1920,
+   "materials": [
+    "Bush"
+   ]
+  },
+  {
+   "name": "Bush_2",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3040,
+   "materials": [
+    "Bush_Light",
+    "Hydrangea"
+   ]
+  },
+  {
+   "name": "Bush_3",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1920,
+   "materials": [
+    "Bush"
+   ]
+  },
+  {
+   "name": "Bush_4",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3040,
+   "materials": [
+    "Bush_Light",
+    "Hydrangea"
+   ]
+  },
+  {
+   "name": "Bush_5",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1920,
+   "materials": [
+    "Bush"
+   ]
+  },
+  {
+   "name": "Bush_6",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1920,
+   "materials": [
+    "Bush"
+   ]
+  },
+  {
+   "name": "Bush_7",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3040,
+   "materials": [
+    "Bush_Light",
+    "Hydrangea"
+   ]
+  },
+  {
+   "name": "Bush_8",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1920,
+   "materials": [
+    "Bush"
+   ]
+  },
+  {
+   "name": "Bush_9",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3040,
+   "materials": [
+    "Bush_Light",
+    "Hydrangea"
+   ]
+  },
+  {
+   "name": "Bush_10",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1920,
+   "materials": [
+    "Bush"
+   ]
+  },
+  {
+   "name": "Bush_11",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1920,
+   "materials": [
+    "Bush"
+   ]
+  },
+  {
+   "name": "Bush_12",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3040,
+   "materials": [
+    "Bush",
+    "Flower_Pink"
+   ]
+  },
+  {
+   "name": "Bush_13",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1920,
+   "materials": [
+    "Bush"
+   ]
+  },
+  {
+   "name": "Bush_14",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3040,
+   "materials": [
+    "Bush",
+    "Flower_Pink"
+   ]
+  },
+  {
+   "name": "Yard_Walk",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 12,
+   "materials": [
+    "Pavers"
+   ]
+  },
+  {
+   "name": "LIGHT_PathLight",
+   "layer": "Yard",
+   "kind": "Fixture",
+   "room": "Yard",
+   "position": [
+    -2.0,
+    -30.0,
+    0.1
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 208,
+   "materials": [
+    "Metal_Black",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "LIGHT_PathLight_2",
+   "layer": "Yard",
+   "kind": "Fixture",
+   "room": "Yard",
+   "position": [
+    4.0,
+    -30.0,
+    0.1
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 208,
+   "materials": [
+    "Metal_Black",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "LIGHT_PathLight_3",
+   "layer": "Yard",
+   "kind": "Fixture",
+   "room": "Yard",
+   "position": [
+    -2.0,
+    -36.0,
+    0.1
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 208,
+   "materials": [
+    "Metal_Black",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "LIGHT_PathLight_4",
+   "layer": "Yard",
+   "kind": "Fixture",
+   "room": "Yard",
+   "position": [
+    4.0,
+    -36.0,
+    0.1
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 208,
+   "materials": [
+    "Metal_Black",
+    "Frosted_Globe"
+   ]
+  },
+  {
+   "name": "Yard_Driveway",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 12,
+   "materials": [
+    "Concrete"
+   ]
+  },
+  {
+   "name": "Mailbox",
+   "layer": "Yard",
+   "kind": "Furniture",
+   "room": null,
+   "position": [
+    24.0,
+    -41.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 564,
+   "materials": [
+    "Wood_Walnut",
+    "Metal_Black",
+    "Toy_Red"
+   ]
+  },
+  {
+   "name": "Tree",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3964,
+   "materials": [
+    "Bark",
+    "Tree_Leaf"
+   ]
+  },
+  {
+   "name": "Tree_2",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 3964,
+   "materials": [
+    "Bark",
+    "Tree_Leaf"
+   ]
+  },
+  {
+   "name": "Yard_Patio",
+   "layer": "Yard",
+   "kind": "Yard",
+   "room": null,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 12,
+   "materials": [
+    "Pavers"
+   ]
+  },
+  {
+   "name": "PatioSet",
+   "layer": "Yard",
+   "kind": "Furniture",
+   "room": null,
+   "position": [
+    6.0,
+    25.5,
+    0.25
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 5034,
+   "materials": [
+    "Metal_Black",
+    "Glass",
+    "Fabric_Cream",
+    "Fabric_Navy"
+   ]
+  },
+  {
+   "name": "Grill",
+   "layer": "Yard",
+   "kind": "Furniture",
+   "room": null,
+   "position": [
+    13.0,
+    20.2,
+    0.25
+   ],
+   "rotation_z_deg": 180.0,
+   "tris": 1172,
+   "materials": [
+    "Metal_Black",
+    "Stainless",
+    "Black_Plastic",
+    "Rubber"
+   ]
+  },
+  {
+   "name": "Planter",
+   "layer": "Yard",
+   "kind": "Furniture",
+   "room": null,
+   "position": [
+    -7.5,
+    19.0,
+    0.25
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1432,
+   "materials": [
+    "Pot_Terracotta",
+    "Soil",
+    "Leaf_Light",
+    "Leaf_Plant"
+   ]
+  },
+  {
+   "name": "Planter_2",
+   "layer": "Yard",
+   "kind": "Furniture",
+   "room": null,
+   "position": [
+    -7.5,
+    29.5,
+    0.25
+   ],
+   "rotation_z_deg": 0.0,
+   "tris": 1432,
+   "materials": [
+    "Pot_Terracotta",
+    "Soil",
+    "Leaf_Light",
+    "Leaf_Plant"
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "name": "DOOR_Front",
+   "hinge": [
+    -0.96,
+    -16.31,
+    1.3
+   ],
+   "closed_rot_deg": 0.0,
+   "open_dir": 1,
+   "angle": 0,
+   "width": 3.92,
+   "height": 8.0,
+   "room": "Hall"
+  },
+  {
+   "name": "DOOR_Back",
+   "hinge": [
+    -1.11,
+    16.31,
+    1.3
+   ],
+   "closed_rot_deg": 0.0,
+   "open_dir": -1,
+   "angle": 0,
+   "width": 4.22,
+   "height": 7.9,
+   "room": "Hall"
+  },
+  {
+   "name": "DOOR_Office",
+   "hinge": [
+    6.14,
+    -14.56,
+    1.3
+   ],
+   "closed_rot_deg": 90.0,
+   "open_dir": -1,
+   "angle": 90,
+   "width": 3.92,
+   "height": 7.9,
+   "room": "Office"
+  },
+  {
+   "name": "DOOR_OfficeKitchen",
+   "hinge": [
+    12.84,
+    -0.86,
+    1.3
+   ],
+   "closed_rot_deg": 0.0,
+   "open_dir": 1,
+   "angle": 90,
+   "width": 3.92,
+   "height": 7.9,
+   "room": "Kitchen"
+  },
+  {
+   "name": "DOOR_Master",
+   "hinge": [
+    -4.14,
+    -2.44,
+    12.3
+   ],
+   "closed_rot_deg": -90.0,
+   "open_dir": -1,
+   "angle": 90,
+   "width": 3.92,
+   "height": 7.9,
+   "room": "Master"
+  },
+  {
+   "name": "DOOR_HallBath",
+   "hinge": [
+    -4.0,
+    4.48,
+    12.3
+   ],
+   "closed_rot_deg": 90.0,
+   "open_dir": -1,
+   "angle": 0.0,
+   "width": 3.92,
+   "height": 7.9,
+   "room": "HallBath"
+  },
+  {
+   "name": "DOOR_KidsRoom",
+   "hinge": [
+    6.14,
+    -14.56,
+    12.3
+   ],
+   "closed_rot_deg": 90.0,
+   "open_dir": -1,
+   "angle": 90,
+   "width": 3.92,
+   "height": 7.9,
+   "room": "KidsRoom"
+  },
+  {
+   "name": "DOOR_GuestRoom",
+   "hinge": [
+    6.14,
+    11.04,
+    12.3
+   ],
+   "closed_rot_deg": 90.0,
+   "open_dir": -1,
+   "angle": 90,
+   "width": 3.92,
+   "height": 7.9,
+   "room": "GuestRoom"
+  },
+  {
+   "name": "DOOR_MasterBath",
+   "hinge": [
+    -18.58,
+    4.0,
+    12.3
+   ],
+   "closed_rot_deg": 0.0,
+   "open_dir": 1,
+   "angle": 0.0,
+   "width": 3.92,
+   "height": 7.9,
+   "room": "MasterBath"
+  }
+ ],
+ "lights": [
+  {
+   "name": "Lantern",
+   "owner": "LIGHT_Lantern",
+   "room": "Porch",
+   "type": "POINT",
+   "position": [
+    -4.5,
+    -17.95,
+    7.3
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 60,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.1,
+    "range": 20.4
+   }
+  },
+  {
+   "name": "Lantern",
+   "owner": "LIGHT_Lantern_2",
+   "room": "Porch",
+   "type": "POINT",
+   "position": [
+    6.5,
+    -17.95,
+    7.3
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 60,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.1,
+    "range": 20.4
+   }
+  },
+  {
+   "name": "Lantern",
+   "owner": "LIGHT_Lantern_3",
+   "room": "Garage",
+   "type": "POINT",
+   "position": [
+    25.4,
+    -17.95,
+    7.3
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 60,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.1,
+    "range": 20.4
+   }
+  },
+  {
+   "name": "Lantern",
+   "owner": "LIGHT_Lantern_4",
+   "room": "Garage",
+   "type": "POINT",
+   "position": [
+    44.6,
+    -17.95,
+    7.3
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 60,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.1,
+    "range": 20.4
+   }
+  },
+  {
+   "name": "Flush",
+   "owner": "LIGHT_Flush",
+   "room": "Porch",
+   "type": "POINT",
+   "position": [
+    1.0,
+    -20.5,
+    10.88
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 120,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.6,
+    "range": 25.5
+   }
+  },
+  {
+   "name": "Fire",
+   "owner": "Fireplace",
+   "room": "Living",
+   "type": "POINT",
+   "position": [
+    -21.68,
+    -7.0,
+    2.9
+   ],
+   "color": [
+    255,
+    115,
+    31
+   ],
+   "blender_watts": 260,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 2.77,
+    "range": 33.8
+   }
+  },
+  {
+   "name": "FireGlow",
+   "owner": "Fireplace",
+   "room": "Living",
+   "type": "POINT",
+   "position": [
+    -20.68,
+    -7.0,
+    2.3
+   ],
+   "color": [
+    255,
+    128,
+    38
+   ],
+   "blender_watts": 90,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.35,
+    "range": 23.2
+   }
+  },
+  {
+   "name": "Lamp",
+   "owner": "LIGHT_TableLamp",
+   "room": "Living",
+   "type": "POINT",
+   "position": [
+    -9.3,
+    -12.5,
+    5.834
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 75,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.23,
+    "range": 21.9
+   }
+  },
+  {
+   "name": "FloorLamp",
+   "owner": "LIGHT_FloorLamp",
+   "room": "Living",
+   "type": "POINT",
+   "position": [
+    -21.8,
+    -15.2,
+    7.0
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 110,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.52,
+    "range": 24.8
+   }
+  },
+  {
+   "name": "Can",
+   "owner": "LIGHT_Can",
+   "room": "Living",
+   "type": "SPOT",
+   "position": [
+    -17.5,
+    -12.0,
+    11.45
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 180,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 2.1,
+    "range": 29.5
+   }
+  },
+  {
+   "name": "Can",
+   "owner": "LIGHT_Can_2",
+   "room": "Living",
+   "type": "SPOT",
+   "position": [
+    -17.5,
+    -2.0,
+    11.45
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 180,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 2.1,
+    "range": 29.5
+   }
+  },
+  {
+   "name": "Can",
+   "owner": "LIGHT_Can_3",
+   "room": "Living",
+   "type": "SPOT",
+   "position": [
+    -9.5,
+    -12.0,
+    11.45
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 180,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 2.1,
+    "range": 29.5
+   }
+  },
+  {
+   "name": "Can",
+   "owner": "LIGHT_Can_4",
+   "room": "Living",
+   "type": "SPOT",
+   "position": [
+    -9.5,
+    -2.0,
+    11.45
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 180,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 2.1,
+    "range": 29.5
+   }
+  },
+  {
+   "name": "Candle0",
+   "owner": "LIGHT_Chandelier",
+   "room": "Dining",
+   "type": "POINT",
+   "position": [
+    -11.65,
+    9.2,
+    9.35
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 60,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.1,
+    "range": 20.4
+   }
+  },
+  {
+   "name": "Candle1",
+   "owner": "LIGHT_Chandelier",
+   "room": "Dining",
+   "type": "POINT",
+   "position": [
+    -12.575,
+    10.802,
+    9.35
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 60,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.1,
+    "range": 20.4
+   }
+  },
+  {
+   "name": "Candle2",
+   "owner": "LIGHT_Chandelier",
+   "room": "Dining",
+   "type": "POINT",
+   "position": [
+    -14.425,
+    10.802,
+    9.35
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 60,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.1,
+    "range": 20.4
+   }
+  },
+  {
+   "name": "Candle3",
+   "owner": "LIGHT_Chandelier",
+   "room": "Dining",
+   "type": "POINT",
+   "position": [
+    -15.35,
+    9.2,
+    9.35
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 60,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.1,
+    "range": 20.4
+   }
+  },
+  {
+   "name": "Candle4",
+   "owner": "LIGHT_Chandelier",
+   "room": "Dining",
+   "type": "POINT",
+   "position": [
+    -14.425,
+    7.598,
+    9.35
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 60,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.1,
+    "range": 20.4
+   }
+  },
+  {
+   "name": "Candle5",
+   "owner": "LIGHT_Chandelier",
+   "room": "Dining",
+   "type": "POINT",
+   "position": [
+    -12.575,
+    7.598,
+    9.35
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 60,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.1,
+    "range": 20.4
+   }
+  },
+  {
+   "name": "Lamp",
+   "owner": "LIGHT_TableLamp_2",
+   "room": "Dining",
+   "type": "POINT",
+   "position": [
+    -22.35,
+    6.6,
+    5.862
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 50,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.02,
+    "range": 19.3
+   }
+  },
+  {
+   "name": "Lamp",
+   "owner": "LIGHT_TableLamp_3",
+   "room": "Hall",
+   "type": "POINT",
+   "position": [
+    -3.15,
+    -0.5,
+    6.186
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 55,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.06,
+    "range": 19.9
+   }
+  },
+  {
+   "name": "Flush",
+   "owner": "LIGHT_Flush_2",
+   "room": "Hall",
+   "type": "POINT",
+   "position": [
+    1.0,
+    -11.0,
+    10.7
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 260,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 2.77,
+    "range": 33.8
+   }
+  },
+  {
+   "name": "Flush",
+   "owner": "LIGHT_Flush_3",
+   "room": "Hall",
+   "type": "POINT",
+   "position": [
+    -1.0,
+    13.5,
+    10.7
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 120,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.6,
+    "range": 25.5
+   }
+  },
+  {
+   "name": "Globe",
+   "owner": "LIGHT_Pendant",
+   "room": "Hall",
+   "type": "POINT",
+   "position": [
+    4.0,
+    2.0,
+    16.45
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 160,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.93,
+    "range": 28.2
+   }
+  },
+  {
+   "name": "DeskLamp",
+   "owner": "LIGHT_DeskLamp",
+   "room": "Office",
+   "type": "SPOT",
+   "position": [
+    16.45,
+    -11.5,
+    5.8
+   ],
+   "color": [
+    255,
+    237,
+    217
+   ],
+   "blender_watts": 70,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 1.18,
+    "range": 21.4
+   }
+  },
+  {
+   "name": "FloorLamp",
+   "owner": "LIGHT_FloorLamp_2",
+   "room": "Office",
+   "type": "POINT",
+   "position": [
+    8.0,
+    -6.6,
+    7.0
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 110,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.52,
+    "range": 24.8
+   }
+  },
+  {
+   "name": "Flush",
+   "owner": "LIGHT_Flush_4",
+   "room": "Office",
+   "type": "POINT",
+   "position": [
+    14.5,
+    -8.7,
+    10.7
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 260,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 2.77,
+    "range": 33.8
+   }
+  },
+  {
+   "name": "Strip",
+   "owner": "LIGHT_Strip",
+   "room": "Kitchen",
+   "type": "AREA",
+   "position": [
+    21.15,
+    15.2,
+    6.52
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 25,
+   "roblox": {
+    "class": "SurfaceLight",
+    "brightness": 0.81,
+    "range": 16.0
+   }
+  },
+  {
+   "name": "Strip",
+   "owner": "LIGHT_Strip_2",
+   "room": "Kitchen",
+   "type": "AREA",
+   "position": [
+    22.2,
+    4.2,
+    6.52
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 25,
+   "roblox": {
+    "class": "SurfaceLight",
+    "brightness": 0.81,
+    "range": 16.0
+   }
+  },
+  {
+   "name": "Pendant",
+   "owner": "LIGHT_Pendant_2",
+   "room": "Kitchen",
+   "type": "SPOT",
+   "position": [
+    11.4,
+    8.2,
+    8.65
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 90,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 1.35,
+    "range": 23.2
+   }
+  },
+  {
+   "name": "PendantFill",
+   "owner": "LIGHT_Pendant_2",
+   "room": "Kitchen",
+   "type": "POINT",
+   "position": [
+    11.4,
+    8.2,
+    9.0
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 22.5,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 0.79,
+    "range": 15.6
+   }
+  },
+  {
+   "name": "Pendant",
+   "owner": "LIGHT_Pendant_3",
+   "room": "Kitchen",
+   "type": "SPOT",
+   "position": [
+    13.6,
+    8.2,
+    8.65
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 90,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 1.35,
+    "range": 23.2
+   }
+  },
+  {
+   "name": "PendantFill",
+   "owner": "LIGHT_Pendant_3",
+   "room": "Kitchen",
+   "type": "POINT",
+   "position": [
+    13.6,
+    8.2,
+    9.0
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 22.5,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 0.79,
+    "range": 15.6
+   }
+  },
+  {
+   "name": "Pendant",
+   "owner": "LIGHT_Pendant_4",
+   "room": "Kitchen",
+   "type": "SPOT",
+   "position": [
+    15.8,
+    8.2,
+    8.65
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 90,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 1.35,
+    "range": 23.2
+   }
+  },
+  {
+   "name": "PendantFill",
+   "owner": "LIGHT_Pendant_4",
+   "room": "Kitchen",
+   "type": "POINT",
+   "position": [
+    15.8,
+    8.2,
+    9.0
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 22.5,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 0.79,
+    "range": 15.6
+   }
+  },
+  {
+   "name": "Can",
+   "owner": "LIGHT_Can_5",
+   "room": "Kitchen",
+   "type": "SPOT",
+   "position": [
+    9.6,
+    2.5,
+    11.45
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 180,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 2.1,
+    "range": 29.5
+   }
+  },
+  {
+   "name": "Can",
+   "owner": "LIGHT_Can_6",
+   "room": "Kitchen",
+   "type": "SPOT",
+   "position": [
+    9.6,
+    12.0,
+    11.45
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 180,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 2.1,
+    "range": 29.5
+   }
+  },
+  {
+   "name": "Can",
+   "owner": "LIGHT_Can_7",
+   "room": "Kitchen",
+   "type": "SPOT",
+   "position": [
+    18.5,
+    2.5,
+    11.45
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 180,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 2.1,
+    "range": 29.5
+   }
+  },
+  {
+   "name": "Can",
+   "owner": "LIGHT_Can_8",
+   "room": "Kitchen",
+   "type": "SPOT",
+   "position": [
+    18.0,
+    11.0,
+    11.45
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 180,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 2.1,
+    "range": 29.5
+   }
+  },
+  {
+   "name": "Lamp",
+   "owner": "LIGHT_TableLamp_4",
+   "room": "Master",
+   "type": "POINT",
+   "position": [
+    -22.25,
+    -12.3,
+    16.834
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 55,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.06,
+    "range": 19.9
+   }
+  },
+  {
+   "name": "Lamp",
+   "owner": "LIGHT_TableLamp_5",
+   "room": "Master",
+   "type": "POINT",
+   "position": [
+    -22.25,
+    -1.7,
+    16.834
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 55,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.06,
+    "range": 19.9
+   }
+  },
+  {
+   "name": "FloorLamp",
+   "owner": "LIGHT_FloorLamp_3",
+   "room": "Master",
+   "type": "POINT",
+   "position": [
+    -12.0,
+    -15.0,
+    18.0
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 110,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.52,
+    "range": 24.8
+   }
+  },
+  {
+   "name": "Fan",
+   "owner": "LIGHT_Fan",
+   "room": "Master",
+   "type": "POINT",
+   "position": [
+    -13.5,
+    -6.5,
+    20.05
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 220,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 2.43,
+    "range": 31.7
+   }
+  },
+  {
+   "name": "Vanity0",
+   "owner": "LIGHT_Vanity",
+   "room": "MasterBath",
+   "type": "POINT",
+   "position": [
+    -12.8,
+    10.533,
+    21.8
+   ],
+   "color": [
+    255,
+    237,
+    217
+   ],
+   "blender_watts": 55,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.06,
+    "range": 19.9
+   }
+  },
+  {
+   "name": "Vanity1",
+   "owner": "LIGHT_Vanity",
+   "room": "MasterBath",
+   "type": "POINT",
+   "position": [
+    -12.8,
+    9.0,
+    21.8
+   ],
+   "color": [
+    255,
+    237,
+    217
+   ],
+   "blender_watts": 55,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.06,
+    "range": 19.9
+   }
+  },
+  {
+   "name": "Vanity2",
+   "owner": "LIGHT_Vanity",
+   "room": "MasterBath",
+   "type": "POINT",
+   "position": [
+    -12.8,
+    7.467,
+    21.8
+   ],
+   "color": [
+    255,
+    237,
+    217
+   ],
+   "blender_watts": 55,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.06,
+    "range": 19.9
+   }
+  },
+  {
+   "name": "Flush",
+   "owner": "LIGHT_Flush_5",
+   "room": "MasterBath",
+   "type": "POINT",
+   "position": [
+    -17.7,
+    10.0,
+    21.9
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 260,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 2.77,
+    "range": 33.8
+   }
+  },
+  {
+   "name": "Vanity0",
+   "owner": "LIGHT_Vanity_2",
+   "room": "HallBath",
+   "type": "POINT",
+   "position": [
+    -7.4,
+    4.8,
+    21.6
+   ],
+   "color": [
+    255,
+    237,
+    217
+   ],
+   "blender_watts": 55,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.06,
+    "range": 19.9
+   }
+  },
+  {
+   "name": "Vanity1",
+   "owner": "LIGHT_Vanity_2",
+   "room": "HallBath",
+   "type": "POINT",
+   "position": [
+    -8.6,
+    4.8,
+    21.6
+   ],
+   "color": [
+    255,
+    237,
+    217
+   ],
+   "blender_watts": 55,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.06,
+    "range": 19.9
+   }
+  },
+  {
+   "name": "Flush",
+   "owner": "LIGHT_Flush_6",
+   "room": "HallBath",
+   "type": "POINT",
+   "position": [
+    -8.0,
+    9.0,
+    21.9
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 120,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.6,
+    "range": 25.5
+   }
+  },
+  {
+   "name": "Flush",
+   "owner": "LIGHT_Flush_7",
+   "room": "Landing",
+   "type": "POINT",
+   "position": [
+    -1.0,
+    -11.0,
+    21.9
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 120,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.6,
+    "range": 25.5
+   }
+  },
+  {
+   "name": "Flush",
+   "owner": "LIGHT_Flush_8",
+   "room": "Landing",
+   "type": "POINT",
+   "position": [
+    -1.0,
+    13.0,
+    21.9
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 120,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.6,
+    "range": 25.5
+   }
+  },
+  {
+   "name": "DeskLamp",
+   "owner": "LIGHT_DeskLamp_2",
+   "room": "KidsRoom",
+   "type": "SPOT",
+   "position": [
+    8.4,
+    -3.0,
+    16.55
+   ],
+   "color": [
+    255,
+    237,
+    217
+   ],
+   "blender_watts": 70,
+   "roblox": {
+    "class": "SpotLight",
+    "brightness": 1.18,
+    "range": 21.4
+   }
+  },
+  {
+   "name": "Flush",
+   "owner": "LIGHT_Flush_9",
+   "room": "KidsRoom",
+   "type": "POINT",
+   "position": [
+    14.7,
+    -8.7,
+    21.9
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 260,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 2.77,
+    "range": 33.8
+   }
+  },
+  {
+   "name": "Lamp",
+   "owner": "LIGHT_TableLamp_6",
+   "room": "GuestRoom",
+   "type": "POINT",
+   "position": [
+    10.5,
+    0.1,
+    16.834
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 50,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.02,
+    "range": 19.3
+   }
+  },
+  {
+   "name": "Lamp",
+   "owner": "LIGHT_TableLamp_7",
+   "room": "GuestRoom",
+   "type": "POINT",
+   "position": [
+    20.7,
+    0.1,
+    16.834
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 50,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.02,
+    "range": 19.3
+   }
+  },
+  {
+   "name": "FloorLamp",
+   "owner": "LIGHT_FloorLamp_4",
+   "room": "GuestRoom",
+   "type": "POINT",
+   "position": [
+    7.3,
+    1.0,
+    18.0
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 110,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 1.52,
+    "range": 24.8
+   }
+  },
+  {
+   "name": "Fan",
+   "owner": "LIGHT_Fan_2",
+   "room": "GuestRoom",
+   "type": "POINT",
+   "position": [
+    15.6,
+    7.5,
+    20.05
+   ],
+   "color": [
+    255,
+    214,
+    168
+   ],
+   "blender_watts": 220,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 2.43,
+    "range": 31.7
+   }
+  },
+  {
+   "name": "Path",
+   "owner": "LIGHT_PathLight",
+   "room": "Yard",
+   "type": "POINT",
+   "position": [
+    -2.0,
+    -30.0,
+    1.8
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 12,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 0.7,
+    "range": 13.5
+   }
+  },
+  {
+   "name": "Path",
+   "owner": "LIGHT_PathLight_2",
+   "room": "Yard",
+   "type": "POINT",
+   "position": [
+    4.0,
+    -30.0,
+    1.8
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 12,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 0.7,
+    "range": 13.5
+   }
+  },
+  {
+   "name": "Path",
+   "owner": "LIGHT_PathLight_3",
+   "room": "Yard",
+   "type": "POINT",
+   "position": [
+    -2.0,
+    -36.0,
+    1.8
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 12,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 0.7,
+    "range": 13.5
+   }
+  },
+  {
+   "name": "Path",
+   "owner": "LIGHT_PathLight_4",
+   "room": "Yard",
+   "type": "POINT",
+   "position": [
+    4.0,
+    -36.0,
+    1.8
+   ],
+   "color": [
+    255,
+    199,
+    140
+   ],
+   "blender_watts": 12,
+   "roblox": {
+    "class": "PointLight",
+    "brightness": 0.7,
+    "range": 13.5
+   }
+  }
+ ],
+ "materials": {
+  "Trim": {
+   "material": "SmoothPlastic",
+   "color": [
+    241,
+    239,
+    236
+   ]
+  },
+  "Glass": {
+   "material": "Glass",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Stone": {
+   "material": "Slate",
+   "color": [
+    177,
+    174,
+    168
+   ]
+  },
+  "Brick": {
+   "material": "Brick",
+   "color": [
+    172,
+    111,
+    90
+   ]
+  },
+  "Wood_Deck": {
+   "material": "WoodPlanks",
+   "color": [
+    177,
+    152,
+    128
+   ]
+  },
+  "Shingle_X": {
+   "material": "RoofShingles",
+   "color": [
+    101,
+    101,
+    104
+   ]
+  },
+  "Paint_White": {
+   "material": "SmoothPlastic",
+   "color": [
+    238,
+    237,
+    233
+   ]
+  },
+  "Gutter": {
+   "material": "SmoothPlastic",
+   "color": [
+    241,
+    239,
+    236
+   ]
+  },
+  "Siding": {
+   "material": "WoodPlanks",
+   "color": [
+    186,
+    202,
+    211
+   ]
+  },
+  "Shutter": {
+   "material": "SmoothPlastic",
+   "color": [
+    81,
+    97,
+    117
+   ]
+  },
+  "Pot_Terracotta": {
+   "material": "Brick",
+   "color": [
+    194,
+    136,
+    101
+   ]
+  },
+  "Metal_Black": {
+   "material": "Metal",
+   "color": [
+    52,
+    52,
+    52
+   ]
+  },
+  "Concrete_Plain": {
+   "material": "Concrete",
+   "color": [
+    199,
+    198,
+    193
+   ]
+  },
+  "Shingle_Y": {
+   "material": "RoofShingles",
+   "color": [
+    101,
+    101,
+    104
+   ]
+  },
+  "Brass": {
+   "material": "Metal",
+   "color": [
+    228,
+    199,
+    148
+   ]
+  },
+  "Glass_Frosted": {
+   "material": "Glass",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Door_Front": {
+   "material": "SmoothPlastic",
+   "color": [
+    148,
+    65,
+    65
+   ]
+  },
+  "Bulb": {
+   "material": "Neon",
+   "color": [
+    255,
+    233,
+    202
+   ]
+  },
+  "Paint_Greige": {
+   "material": "SmoothPlastic",
+   "color": [
+    220,
+    213,
+    199
+   ]
+  },
+  "Paint_Navy": {
+   "material": "SmoothPlastic",
+   "color": [
+    93,
+    111,
+    136
+   ]
+  },
+  "Paint_Mist": {
+   "material": "SmoothPlastic",
+   "color": [
+    205,
+    211,
+    213
+   ]
+  },
+  "Paint_Sky": {
+   "material": "SmoothPlastic",
+   "color": [
+    189,
+    208,
+    225
+   ]
+  },
+  "Paint_Sage": {
+   "material": "SmoothPlastic",
+   "color": [
+    186,
+    196,
+    177
+   ]
+  },
+  "Paint_Aqua": {
+   "material": "SmoothPlastic",
+   "color": [
+    186,
+    211,
+    211
+   ]
+  },
+  "Paint_Blush": {
+   "material": "SmoothPlastic",
+   "color": [
+    225,
+    202,
+    194
+   ]
+  },
+  "Frosted_Globe": {
+   "material": "Neon",
+   "color": [
+    255,
+    243,
+    224
+   ]
+  },
+  "Wood_Oak": {
+   "material": "WoodPlanks",
+   "color": [
+    189,
+    154,
+    114
+   ]
+  },
+  "Tile_Floor": {
+   "material": "CeramicTiles",
+   "color": [
+    205,
+    202,
+    198
+   ]
+  },
+  "Carpet_Grey": {
+   "material": "Carpet",
+   "color": [
+    172,
+    172,
+    172
+   ]
+  },
+  "Tile_Bath": {
+   "material": "CeramicTiles",
+   "color": [
+    241,
+    241,
+    239
+   ]
+  },
+  "Carpet_Beige": {
+   "material": "Carpet",
+   "color": [
+    205,
+    196,
+    179
+   ]
+  },
+  "Wood_Stair": {
+   "material": "Wood",
+   "color": [
+    172,
+    136,
+    97
+   ]
+  },
+  "Firebrick": {
+   "material": "Brick",
+   "color": [
+    136,
+    97,
+    76
+   ]
+  },
+  "Soot": {
+   "material": "Brick",
+   "color": [
+    65,
+    59,
+    56
+   ]
+  },
+  "Marble": {
+   "material": "Marble",
+   "color": [
+    237,
+    236,
+    233
+   ]
+  },
+  "Bark": {
+   "material": "Wood",
+   "color": [
+    123,
+    108,
+    93
+   ]
+  },
+  "Log_End": {
+   "material": "Wood",
+   "color": [
+    194,
+    168,
+    136
+   ]
+  },
+  "Ember": {
+   "material": "CrackedLava",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Flame": {
+   "material": "Neon",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Black_Plastic": {
+   "material": "SmoothPlastic",
+   "color": [
+    38,
+    38,
+    40
+   ]
+  },
+  "Screen": {
+   "material": "Glass",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Rug_Persian": {
+   "material": "Carpet",
+   "color": [
+    158,
+    65,
+    65
+   ]
+  },
+  "Paper": {
+   "material": "SmoothPlastic",
+   "color": [
+    241,
+    238,
+    230
+   ]
+  },
+  "Wood_Walnut": {
+   "material": "Wood",
+   "color": [
+    133,
+    101,
+    76
+   ]
+  },
+  "Fabric_Linen": {
+   "material": "Fabric",
+   "color": [
+    194,
+    191,
+    186
+   ]
+  },
+  "Fabric_Mustard": {
+   "material": "Fabric",
+   "color": [
+    205,
+    164,
+    71
+   ]
+  },
+  "Fabric_Navy": {
+   "material": "Fabric",
+   "color": [
+    76,
+    90,
+    123
+   ]
+  },
+  "Wood_Light": {
+   "material": "Wood",
+   "color": [
+    205,
+    176,
+    138
+   ]
+  },
+  "Pot_Ceramic": {
+   "material": "SmoothPlastic",
+   "color": [
+    237,
+    236,
+    230
+   ]
+  },
+  "Book_2": {
+   "material": "SmoothPlastic",
+   "color": [
+    65,
+    97,
+    143
+   ]
+  },
+  "Book_5": {
+   "material": "SmoothPlastic",
+   "color": [
+    224,
+    220,
+    210
+   ]
+  },
+  "Book_1": {
+   "material": "SmoothPlastic",
+   "color": [
+    158,
+    65,
+    65
+   ]
+  },
+  "Book_6": {
+   "material": "SmoothPlastic",
+   "color": [
+    90,
+    90,
+    90
+   ]
+  },
+  "Lampshade": {
+   "material": "Fabric",
+   "color": [
+    246,
+    241,
+    228
+   ]
+  },
+  "Soil": {
+   "material": "Ground",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Leaf_Plant": {
+   "material": "LeafyGrass",
+   "color": [
+    65,
+    123,
+    59
+   ]
+  },
+  "Leaf_Light": {
+   "material": "LeafyGrass",
+   "color": [
+    97,
+    148,
+    71
+   ]
+  },
+  "Book_4": {
+   "material": "SmoothPlastic",
+   "color": [
+    81,
+    128,
+    97
+   ]
+  },
+  "Book_3": {
+   "material": "SmoothPlastic",
+   "color": [
+    202,
+    177,
+    97
+   ]
+  },
+  "Art_Sea": {
+   "material": "Fabric",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Bulb_Cool": {
+   "material": "Neon",
+   "color": [
+    255,
+    246,
+    233
+   ]
+  },
+  "Rug_Blue": {
+   "material": "Carpet",
+   "color": [
+    81,
+    104,
+    143
+   ]
+  },
+  "Fabric_Cream": {
+   "material": "Fabric",
+   "color": [
+    233,
+    228,
+    214
+   ]
+  },
+  "Fruit_Yellow": {
+   "material": "SmoothPlastic",
+   "color": [
+    237,
+    202,
+    81
+   ]
+  },
+  "Fruit_Red": {
+   "material": "SmoothPlastic",
+   "color": [
+    186,
+    52,
+    43
+   ]
+  },
+  "Fruit_Green": {
+   "material": "SmoothPlastic",
+   "color": [
+    136,
+    177,
+    65
+   ]
+  },
+  "Water": {
+   "material": "Glass",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Flower_Pink": {
+   "material": "Fabric",
+   "color": [
+    249,
+    186,
+    210
+   ]
+  },
+  "Hydrangea": {
+   "material": "Fabric",
+   "color": [
+    217,
+    220,
+    249
+   ]
+  },
+  "Art_Abstract": {
+   "material": "Fabric",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Art_Warm": {
+   "material": "Fabric",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Rug_Jute": {
+   "material": "Fabric",
+   "color": [
+    194,
+    177,
+    148
+   ]
+  },
+  "Mirror": {
+   "material": "Glass",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Fabric_Rust": {
+   "material": "Fabric",
+   "color": [
+    177,
+    108,
+    76
+   ]
+  },
+  "Chrome": {
+   "material": "Metal",
+   "color": [
+    237,
+    237,
+    238
+   ]
+  },
+  "Rug_Grey": {
+   "material": "Carpet",
+   "color": [
+    158,
+    158,
+    160
+   ]
+  },
+  "Leather": {
+   "material": "Leather",
+   "color": [
+    143,
+    101,
+    71
+   ]
+  },
+  "Art_Landscape": {
+   "material": "Fabric",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Stainless": {
+   "material": "Metal",
+   "color": [
+    205,
+    205,
+    207
+   ]
+  },
+  "Cabinet": {
+   "material": "SmoothPlastic",
+   "color": [
+    148,
+    168,
+    156
+   ]
+  },
+  "Porcelain": {
+   "material": "Marble",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Tile_Subway": {
+   "material": "CeramicTiles",
+   "color": [
+    243,
+    243,
+    241
+   ]
+  },
+  "Glow_Strip": {
+   "material": "Neon",
+   "color": [
+    255,
+    237,
+    210
+   ]
+  },
+  "Linen_White": {
+   "material": "Fabric",
+   "color": [
+    243,
+    242,
+    238
+   ]
+  },
+  "Duvet_Grey": {
+   "material": "Fabric",
+   "color": [
+    202,
+    202,
+    202
+   ]
+  },
+  "Knit": {
+   "material": "Fabric",
+   "color": [
+    224,
+    217,
+    202
+   ]
+  },
+  "Towel_White": {
+   "material": "Fabric",
+   "color": [
+    243,
+    243,
+    241
+   ]
+  },
+  "Cabinet_White": {
+   "material": "SmoothPlastic",
+   "color": [
+    237,
+    236,
+    230
+   ]
+  },
+  "Towel_Blue": {
+   "material": "Fabric",
+   "color": [
+    136,
+    168,
+    194
+   ]
+  },
+  "Tile_Shower": {
+   "material": "CeramicTiles",
+   "color": [
+    228,
+    233,
+    233
+   ]
+  },
+  "Shower_Curtain": {
+   "material": "Fabric",
+   "color": [
+    237,
+    237,
+    234
+   ]
+  },
+  "Rug_Kid": {
+   "material": "Carpet",
+   "color": [
+    243,
+    194,
+    123
+   ]
+  },
+  "Toy_Yellow": {
+   "material": "Plastic",
+   "color": [
+    243,
+    210,
+    65
+   ]
+  },
+  "Duvet_Kid": {
+   "material": "Fabric",
+   "color": [
+    108,
+    177,
+    194
+   ]
+  },
+  "Plush": {
+   "material": "Fabric",
+   "color": [
+    177,
+    143,
+    108
+   ]
+  },
+  "Toy_Red": {
+   "material": "Plastic",
+   "color": [
+    202,
+    59,
+    52
+   ]
+  },
+  "Toy_Blue": {
+   "material": "Plastic",
+   "color": [
+    65,
+    123,
+    202
+   ]
+  },
+  "Duvet_Blue": {
+   "material": "Fabric",
+   "color": [
+    136,
+    158,
+    186
+   ]
+  },
+  "Curtain_Linen": {
+   "material": "Fabric",
+   "color": [
+    233,
+    229,
+    220
+   ]
+  },
+  "Curtain_Navy": {
+   "material": "Fabric",
+   "color": [
+    81,
+    97,
+    128
+   ]
+  },
+  "Curtain_Sage": {
+   "material": "Fabric",
+   "color": [
+    168,
+    183,
+    164
+   ]
+  },
+  "Mulch": {
+   "material": "Ground",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Bush": {
+   "material": "LeafyGrass",
+   "color": [
+    90,
+    136,
+    65
+   ]
+  },
+  "Bush_Light": {
+   "material": "LeafyGrass",
+   "color": [
+    123,
+    154,
+    76
+   ]
+  },
+  "Pavers": {
+   "material": "Cobblestone",
+   "color": [
+    183,
+    172,
+    160
+   ]
+  },
+  "Concrete": {
+   "material": "Concrete",
+   "color": [
+    194,
+    193,
+    188
+   ]
+  },
+  "Tree_Leaf": {
+   "material": "LeafyGrass",
+   "color": [
+    108,
+    148,
+    71
+   ]
+  },
+  "Rubber": {
+   "material": "Rubber",
+   "color": [
+    43,
+    43,
+    43
+   ]
+  },
+  "Grass": {
+   "material": "Grass",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  },
+  "Asphalt": {
+   "material": "Asphalt",
+   "color": [
+    217,
+    217,
+    217
+   ]
+  }
+ }
+}

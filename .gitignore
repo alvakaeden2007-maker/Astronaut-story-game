@@ -1,0 +1,27 @@
+# Unreal project (StoryGame/) - generated / per-machine folders
+StoryGame/Binaries/
+StoryGame/Intermediate/
+StoryGame/Saved/
+StoryGame/DerivedDataCache/
+StoryGame/Build/
+StoryGame/Platforms/
+StoryGame/Plugins/*/Binaries/
+StoryGame/Plugins/*/Intermediate/
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+*.sdf
+.vs/
+.vscode/
+.idea/
+
+# Blender
+*.blend1
+*.blend2
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,3471 @@
+{
+ "metres_per_unit": 1.0,
+ "objects": [
+  {
+   "name": "Walls",
+   "layer": "Shell",
+   "center": [
+    0.0,
+    -0.02,
+    12.25
+   ],
+   "size": [
+    240.3,
+    136.34,
+    24.5
+   ]
+  },
+  {
+   "name": "Openings",
+   "layer": "Shell",
+   "center": [
+    0.0,
+    0.0,
+    11.29
+   ],
+   "size": [
+    240.6,
+    136.6,
+    22.58
+   ]
+  },
+  {
+   "name": "Floors",
+   "layer": "Shell",
+   "center": [
+    0.0,
+    -28.15,
+    -0.15
+   ],
+   "size": [
+    240.0,
+    192.3,
+    0.3
+   ]
+  },
+  {
+   "name": "Roofs",
+   "layer": "Roof",
+   "center": [
+    -0.0238,
+    0.0264,
+    17.925
+   ],
+   "size": [
+    240.8476,
+    136.8528,
+    26.85
+   ]
+  },
+  {
+   "name": "Ceilings",
+   "layer": "Roof",
+   "center": [
+    0.0,
+    0.0,
+    14.2
+   ],
+   "size": [
+    240.0,
+    136.0,
+    19.6
+   ]
+  },
+  {
+   "name": "Rotunda_Dome",
+   "layer": "Dome",
+   "center": [
+    -0.0001,
+    -98.5885,
+    19.819
+   ],
+   "size": [
+    57.646,
+    62.8231,
+    39.738
+   ]
+  },
+  {
+   "name": "Rotunda_Glass",
+   "layer": "Dome",
+   "center": [
+    0.0,
+    -96.0,
+    16.344
+   ],
+   "size": [
+    56.0,
+    56.0,
+    32.688
+   ]
+  },
+  {
+   "name": "Equip_Lobby",
+   "layer": "Equipment",
+   "center": [
+    -2.115,
+    -96.4429,
+    13.2
+   ],
+   "size": [
+    40.23,
+    25.1142,
+    26.4
+   ]
+  },
+  {
+   "name": "Bench",
+   "layer": "Furniture",
+   "center": [
+    12.0104,
+    -91.0251,
+    0.2695
+   ],
+   "size": [
+    1.8796,
+    3.7738,
+    0.539
+   ]
+  },
+  {
+   "name": "Bench_2",
+   "layer": "Furniture",
+   "center": [
+    4.9749,
+    -83.9896,
+    0.2695
+   ],
+   "size": [
+    3.7738,
+    1.8796,
+    0.539
+   ]
+  },
+  {
+   "name": "Bench_3",
+   "layer": "Furniture",
+   "center": [
+    -4.9749,
+    -83.9896,
+    0.2695
+   ],
+   "size": [
+    3.7738,
+    1.8796,
+    0.539
+   ]
+  },
+  {
+   "name": "Bench_4",
+   "layer": "Furniture",
+   "center": [
+    -12.0104,
+    -91.0251,
+    0.2695
+   ],
+   "size": [
+    1.8796,
+    3.7738,
+    0.539
+   ]
+  },
+  {
+   "name": "Bench_5",
+   "layer": "Furniture",
+   "center": [
+    -12.0104,
+    -100.9749,
+    0.2695
+   ],
+   "size": [
+    1.8796,
+    3.7738,
+    0.539
+   ]
+  },
+  {
+   "name": "Bench_6",
+   "layer": "Furniture",
+   "center": [
+    12.0104,
+    -100.9749,
+    0.2695
+   ],
+   "size": [
+    1.8796,
+    3.7738,
+    0.539
+   ]
+  },
+  {
+   "name": "Plant",
+   "layer": "Furniture",
+   "center": [
+    25.009,
+    -95.9958,
+    1.2851
+   ],
+   "size": [
+    1.115,
+    1.0709,
+    2.5702
+   ]
+  },
+  {
+   "name": "Plant_2",
+   "layer": "Furniture",
+   "center": [
+    22.5297,
+    -85.1343,
+    1.3082
+   ],
+   "size": [
+    0.9759,
+    1.2161,
+    2.6164
+   ]
+  },
+  {
+   "name": "Plant_3",
+   "layer": "Furniture",
+   "center": [
+    15.6048,
+    -76.4068,
+    1.2546
+   ],
+   "size": [
+    1.0206,
+    1.0482,
+    2.5093
+   ]
+  },
+  {
+   "name": "Plant_4",
+   "layer": "Furniture",
+   "center": [
+    -15.6008,
+    -76.4767,
+    1.3374
+   ],
+   "size": [
+    1.0148,
+    1.105,
+    2.6747
+   ]
+  },
+  {
+   "name": "Plant_5",
+   "layer": "Furniture",
+   "center": [
+    -22.4409,
+    -85.1066,
+    1.2612
+   ],
+   "size": [
+    0.9897,
+    1.1065,
+    2.5223
+   ]
+  },
+  {
+   "name": "Plant_6",
+   "layer": "Furniture",
+   "center": [
+    -24.9997,
+    -95.9638,
+    1.2644
+   ],
+   "size": [
+    1.0007,
+    1.2046,
+    2.5288
+   ]
+  },
+  {
+   "name": "Plant_7",
+   "layer": "Furniture",
+   "center": [
+    -22.5016,
+    -106.8807,
+    1.3112
+   ],
+   "size": [
+    1.0469,
+    0.9737,
+    2.6224
+   ]
+  },
+  {
+   "name": "Plant_8",
+   "layer": "Furniture",
+   "center": [
+    22.5838,
+    -106.7627,
+    1.2837
+   ],
+   "size": [
+    0.9888,
+    0.9304,
+    2.5674
+   ]
+  },
+  {
+   "name": "Equip_NBL",
+   "layer": "Equipment",
+   "center": [
+    -91.575,
+    39.075,
+    4.35
+   ],
+   "size": [
+    55.15,
+    56.15,
+    33.3
+   ]
+  },
+  {
+   "name": "Equip_SuitLab",
+   "layer": "Equipment",
+   "center": [
+    -106.4,
+    -16.85,
+    1.1
+   ],
+   "size": [
+    22.2,
+    24.3,
+    2.2
+   ]
+  },
+  {
+   "name": "Equip_Vacuum",
+   "layer": "Equipment",
+   "center": [
+    -84.95,
+    -18.1875,
+    4.8
+   ],
+   "size": [
+    17.1,
+    22.425,
+    9.6
+   ]
+  },
+  {
+   "name": "Equip_EVATools",
+   "layer": "Equipment",
+   "center": [
+    -70.475,
+    -17.5,
+    1.2
+   ],
+   "size": [
+    8.95,
+    23.0,
+    2.4
+   ]
+  },
+  {
+   "name": "Equip_WaterSurvival",
+   "layer": "Equipment",
+   "center": [
+    -106.18,
+    -49.4125,
+    1.52
+   ],
+   "size": [
+    24.24,
+    26.425,
+    11.64
+   ]
+  },
+  {
+   "name": "Equip_Altitude",
+   "layer": "Equipment",
+   "center": [
+    -82.5,
+    -54.95,
+    1.6
+   ],
+   "size": [
+    13.215,
+    22.9,
+    3.2
+   ]
+  },
+  {
+   "name": "Equip_Lockers",
+   "layer": "Equipment",
+   "center": [
+    -69.0,
+    -51.78,
+    0.95
+   ],
+   "size": [
+    10.0,
+    26.96,
+    1.9
+   ]
+  },
+  {
+   "name": "Equip_Centrifuge",
+   "layer": "Equipment",
+   "center": [
+    -31.09,
+    44.0,
+    2.65
+   ],
+   "size": [
+    42.82,
+    36.0,
+    5.3
+   ]
+  },
+  {
+   "name": "Equip_TestControl",
+   "layer": "Equipment",
+   "center": [
+    -10.085,
+    39.5,
+    0.615
+   ],
+   "size": [
+    1.83,
+    33.0,
+    1.23
+   ]
+  },
+  {
+   "name": "Equip_MAT",
+   "layer": "Equipment",
+   "center": [
+    -43.5,
+    11.5,
+    4.0647
+   ],
+   "size": [
+    13.05,
+    11.05,
+    8.3107
+   ]
+  },
+  {
+   "name": "Equip_Vestibular",
+   "layer": "Equipment",
+   "center": [
+    -15.3,
+    11.55,
+    1.2
+   ],
+   "size": [
+    22.6,
+    14.9,
+    2.4
+   ]
+  },
+  {
+   "name": "Equip_Mockup",
+   "layer": "Equipment",
+   "center": [
+    30.0,
+    47.375,
+    11.25
+   ],
+   "size": [
+    52.05,
+    37.75,
+    22.5
+   ]
+  },
+  {
+   "name": "Equip_FlightSim",
+   "layer": "Equipment",
+   "center": [
+    17.275,
+    15.5,
+    2.2
+   ],
+   "size": [
+    23.45,
+    21.8,
+    4.4
+   ]
+  },
+  {
+   "name": "Equip_Robotics",
+   "layer": "Equipment",
+   "center": [
+    43.5,
+    18.9375,
+    3.475
+   ],
+   "size": [
+    24.05,
+    14.925,
+    6.95
+   ]
+  },
+  {
+   "name": "Equip_Lunar",
+   "layer": "Equipment",
+   "center": [
+    91.5,
+    46.2732,
+    8.1846
+   ],
+   "size": [
+    56.0,
+    42.4535,
+    17.1108
+   ]
+  },
+  {
+   "name": "Equip_VRLab",
+   "layer": "Equipment",
+   "center": [
+    76.5,
+    12.3875,
+    2.79
+   ],
+   "size": [
+    23.2,
+    16.375,
+    5.58
+   ]
+  },
+  {
+   "name": "Equip_AirBearing",
+   "layer": "Equipment",
+   "center": [
+    105.0,
+    15.45,
+    0.615
+   ],
+   "size": [
+    27.05,
+    20.9,
+    1.23
+   ]
+  },
+  {
+   "name": "Equip_MissionControl",
+   "layer": "Equipment",
+   "center": [
+    -41.4,
+    -17.0,
+    3.5
+   ],
+   "size": [
+    30.8,
+    26.0,
+    7.0
+   ]
+  },
+  {
+   "name": "Equip_Analytics",
+   "layer": "Equipment",
+   "center": [
+    -13.2,
+    -19.55,
+    1.5
+   ],
+   "size": [
+    19.6,
+    18.9,
+    3.0
+   ]
+  },
+  {
+   "name": "Equip_Auditorium",
+   "layer": "Equipment",
+   "center": [
+    -44.5,
+    -51.8,
+    3.75
+   ],
+   "size": [
+    23.0,
+    31.6,
+    7.5
+   ]
+  },
+  {
+   "name": "Equip_ClassA",
+   "layer": "Equipment",
+   "center": [
+    -26.2,
+    -48.42,
+    1.1
+   ],
+   "size": [
+    10.0,
+    26.14,
+    2.2
+   ]
+  },
+  {
+   "name": "Equip_ClassB",
+   "layer": "Equipment",
+   "center": [
+    -14.7,
+    -48.42,
+    1.1
+   ],
+   "size": [
+    8.0,
+    26.14,
+    2.2
+   ]
+  },
+  {
+   "name": "Equip_Server",
+   "layer": "Equipment",
+   "center": [
+    -6.705,
+    -51.725,
+    1.05
+   ],
+   "size": [
+    4.21,
+    28.55,
+    2.1
+   ]
+  },
+  {
+   "name": "Equip_Gym",
+   "layer": "Equipment",
+   "center": [
+    15.775,
+    -17.0,
+    1.2
+   ],
+   "size": [
+    25.15,
+    24.0,
+    2.4
+   ]
+  },
+  {
+   "name": "Equip_Recovery",
+   "layer": "Equipment",
+   "center": [
+    43.5125,
+    -16.1,
+    1.15
+   ],
+   "size": [
+    22.975,
+    25.8,
+    2.3
+   ]
+  },
+  {
+   "name": "Equip_Medical",
+   "layer": "Equipment",
+   "center": [
+    12.5,
+    -50.6,
+    0.8
+   ],
+   "size": [
+    17.0,
+    30.8,
+    3.2
+   ]
+  },
+  {
+   "name": "Equip_Isolation",
+   "layer": "Equipment",
+   "center": [
+    30.24,
+    -55.65,
+    4.8
+   ],
+   "size": [
+    12.72,
+    21.5,
+    9.6
+   ]
+  },
+  {
+   "name": "Equip_CrewQuarters",
+   "layer": "Equipment",
+   "center": [
+    49.5,
+    -53.25,
+    1.4
+   ],
+   "size": [
+    15.0,
+    27.5,
+    2.8
+   ]
+  },
+  {
+   "name": "Equip_Cafeteria",
+   "layer": "Equipment",
+   "center": [
+    78.7284,
+    -17.2716,
+    0.75
+   ],
+   "size": [
+    27.5432,
+    22.5432,
+    1.5
+   ]
+  },
+  {
+   "name": "Plant_9",
+   "layer": "Furniture",
+   "center": [
+    63.9917,
+    -28.9537,
+    0.8822
+   ],
+   "size": [
+    0.7812,
+    0.6358,
+    1.7645
+   ]
+  },
+  {
+   "name": "Plant_10",
+   "layer": "Furniture",
+   "center": [
+    64.0406,
+    -21.0504,
+    0.9387
+   ],
+   "size": [
+    0.6708,
+    0.6383,
+    1.8774
+   ]
+  },
+  {
+   "name": "Plant_11",
+   "layer": "Furniture",
+   "center": [
+    64.0573,
+    -12.9917,
+    0.906
+   ],
+   "size": [
+    0.6709,
+    0.7712,
+    1.8119
+   ]
+  },
+  {
+   "name": "Plant_12",
+   "layer": "Furniture",
+   "center": [
+    63.9886,
+    -4.9971,
+    0.8684
+   ],
+   "size": [
+    0.7227,
+    0.7892,
+    1.7368
+   ]
+  },
+  {
+   "name": "Equip_Kitchen",
+   "layer": "Equipment",
+   "center": [
+    108.85,
+    -17.0,
+    1.4
+   ],
+   "size": [
+    21.7,
+    24.0,
+    2.8
+   ]
+  },
+  {
+   "name": "Equip_Lounge",
+   "layer": "Equipment",
+   "center": [
+    84.625,
+    -52.0,
+    2.1
+   ],
+   "size": [
+    0.05,
+    4.0,
+    2.2
+   ]
+  },
+  {
+   "name": "Sofa",
+   "layer": "Furniture",
+   "center": [
+    68.0,
+    -61.6,
+    0.5584
+   ],
+   "size": [
+    2.254,
+    1.008,
+    1.1168
+   ]
+  },
+  {
+   "name": "CoffeeTable",
+   "layer": "Furniture",
+   "center": [
+    68.0,
+    -60.0,
+    0.3682
+   ],
+   "size": [
+    1.4,
+    0.7,
+    0.7364
+   ]
+  },
+  {
+   "name": "Armchair",
+   "layer": "Furniture",
+   "center": [
+    65.8,
+    -59.0,
+    0.5584
+   ],
+   "size": [
+    1.6214,
+    1.6214,
+    1.1168
+   ]
+  },
+  {
+   "name": "Sofa_2",
+   "layer": "Furniture",
+   "center": [
+    74.0,
+    -61.6,
+    0.5584
+   ],
+   "size": [
+    2.254,
+    1.008,
+    1.1168
+   ]
+  },
+  {
+   "name": "CoffeeTable_2",
+   "layer": "Furniture",
+   "center": [
+    74.0,
+    -60.0,
+    0.3682
+   ],
+   "size": [
+    1.4,
+    0.7,
+    0.7364
+   ]
+  },
+  {
+   "name": "Armchair_2",
+   "layer": "Furniture",
+   "center": [
+    71.8,
+    -59.0,
+    0.5584
+   ],
+   "size": [
+    1.6214,
+    1.6214,
+    1.1168
+   ]
+  },
+  {
+   "name": "Sofa_3",
+   "layer": "Furniture",
+   "center": [
+    80.0,
+    -61.6,
+    0.5584
+   ],
+   "size": [
+    2.254,
+    1.008,
+    1.1168
+   ]
+  },
+  {
+   "name": "CoffeeTable_3",
+   "layer": "Furniture",
+   "center": [
+    80.0,
+    -60.0,
+    0.3682
+   ],
+   "size": [
+    1.4,
+    0.7,
+    0.7364
+   ]
+  },
+  {
+   "name": "Armchair_3",
+   "layer": "Furniture",
+   "center": [
+    77.8,
+    -59.0,
+    0.5584
+   ],
+   "size": [
+    1.6214,
+    1.6214,
+    1.1168
+   ]
+  },
+  {
+   "name": "Bookshelf",
+   "layer": "Furniture",
+   "center": [
+    65.0,
+    -35.5056,
+    1.12
+   ],
+   "size": [
+    2.562,
+    0.392,
+    2.24
+   ]
+  },
+  {
+   "name": "Bookshelf_2",
+   "layer": "Furniture",
+   "center": [
+    67.8,
+    -35.5056,
+    1.12
+   ],
+   "size": [
+    2.562,
+    0.392,
+    2.24
+   ]
+  },
+  {
+   "name": "Bookshelf_3",
+   "layer": "Furniture",
+   "center": [
+    70.6,
+    -35.5056,
+    1.12
+   ],
+   "size": [
+    2.562,
+    0.392,
+    2.24
+   ]
+  },
+  {
+   "name": "Bookshelf_4",
+   "layer": "Furniture",
+   "center": [
+    73.4,
+    -35.5056,
+    1.12
+   ],
+   "size": [
+    2.562,
+    0.392,
+    2.24
+   ]
+  },
+  {
+   "name": "Bookshelf_5",
+   "layer": "Furniture",
+   "center": [
+    76.2,
+    -35.5056,
+    1.12
+   ],
+   "size": [
+    2.562,
+    0.392,
+    2.24
+   ]
+  },
+  {
+   "name": "Bookshelf_6",
+   "layer": "Furniture",
+   "center": [
+    79.0,
+    -35.5056,
+    1.12
+   ],
+   "size": [
+    2.562,
+    0.392,
+    2.24
+   ]
+  },
+  {
+   "name": "Bookshelf_7",
+   "layer": "Furniture",
+   "center": [
+    81.8,
+    -35.5056,
+    1.12
+   ],
+   "size": [
+    2.562,
+    0.392,
+    2.24
+   ]
+  },
+  {
+   "name": "Plant_13",
+   "layer": "Furniture",
+   "center": [
+    83.8636,
+    -65.019,
+    0.9458
+   ],
+   "size": [
+    0.6728,
+    0.7259,
+    1.8915
+   ]
+  },
+  {
+   "name": "Plant_14",
+   "layer": "Furniture",
+   "center": [
+    83.7984,
+    -56.9327,
+    0.887
+   ],
+   "size": [
+    0.7476,
+    0.6722,
+    1.7741
+   ]
+  },
+  {
+   "name": "Plant_15",
+   "layer": "Furniture",
+   "center": [
+    83.8311,
+    -48.9916,
+    0.8633
+   ],
+   "size": [
+    0.7928,
+    0.7191,
+    1.7266
+   ]
+  },
+  {
+   "name": "Desk",
+   "layer": "Furniture",
+   "center": [
+    86.9,
+    -64.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "Desk_2",
+   "layer": "Furniture",
+   "center": [
+    90.1,
+    -64.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "OfficeChair",
+   "layer": "Furniture",
+   "center": [
+    86.8989,
+    -63.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "OfficeChair_2",
+   "layer": "Furniture",
+   "center": [
+    90.0989,
+    -63.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "Desk_3",
+   "layer": "Furniture",
+   "center": [
+    95.9,
+    -64.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "Desk_4",
+   "layer": "Furniture",
+   "center": [
+    99.1,
+    -64.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "OfficeChair_3",
+   "layer": "Furniture",
+   "center": [
+    95.8989,
+    -63.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "OfficeChair_4",
+   "layer": "Furniture",
+   "center": [
+    99.0989,
+    -63.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "Desk_5",
+   "layer": "Furniture",
+   "center": [
+    86.9,
+    -57.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "Desk_6",
+   "layer": "Furniture",
+   "center": [
+    90.1,
+    -57.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "OfficeChair_5",
+   "layer": "Furniture",
+   "center": [
+    86.8989,
+    -56.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "OfficeChair_6",
+   "layer": "Furniture",
+   "center": [
+    90.0989,
+    -56.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "Desk_7",
+   "layer": "Furniture",
+   "center": [
+    95.9,
+    -57.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "Desk_8",
+   "layer": "Furniture",
+   "center": [
+    99.1,
+    -57.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "OfficeChair_7",
+   "layer": "Furniture",
+   "center": [
+    95.8989,
+    -56.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "OfficeChair_8",
+   "layer": "Furniture",
+   "center": [
+    99.0989,
+    -56.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "Desk_9",
+   "layer": "Furniture",
+   "center": [
+    86.9,
+    -50.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "Desk_10",
+   "layer": "Furniture",
+   "center": [
+    90.1,
+    -50.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "OfficeChair_9",
+   "layer": "Furniture",
+   "center": [
+    86.8989,
+    -49.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "OfficeChair_10",
+   "layer": "Furniture",
+   "center": [
+    90.0989,
+    -49.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "Desk_11",
+   "layer": "Furniture",
+   "center": [
+    95.9,
+    -50.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "Desk_12",
+   "layer": "Furniture",
+   "center": [
+    99.1,
+    -50.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "OfficeChair_11",
+   "layer": "Furniture",
+   "center": [
+    95.8989,
+    -49.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "OfficeChair_12",
+   "layer": "Furniture",
+   "center": [
+    99.0989,
+    -49.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "Desk_13",
+   "layer": "Furniture",
+   "center": [
+    86.9,
+    -43.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "Desk_14",
+   "layer": "Furniture",
+   "center": [
+    90.1,
+    -43.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "OfficeChair_13",
+   "layer": "Furniture",
+   "center": [
+    86.8989,
+    -42.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "OfficeChair_14",
+   "layer": "Furniture",
+   "center": [
+    90.0989,
+    -42.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "Desk_15",
+   "layer": "Furniture",
+   "center": [
+    95.9,
+    -43.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "Desk_16",
+   "layer": "Furniture",
+   "center": [
+    99.1,
+    -43.0328,
+    0.7315
+   ],
+   "size": [
+    1.68,
+    0.8496,
+    1.463
+   ]
+  },
+  {
+   "name": "OfficeChair_15",
+   "layer": "Furniture",
+   "center": [
+    95.8989,
+    -42.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "OfficeChair_16",
+   "layer": "Furniture",
+   "center": [
+    99.0989,
+    -42.1161,
+    0.6638
+   ],
+   "size": [
+    0.6603,
+    0.6698,
+    1.3277
+   ]
+  },
+  {
+   "name": "Plant_16",
+   "layer": "Furniture",
+   "center": [
+    104.0242,
+    -64.9267,
+    0.827
+   ],
+   "size": [
+    0.5861,
+    0.6842,
+    1.6539
+   ]
+  },
+  {
+   "name": "Plant_17",
+   "layer": "Furniture",
+   "center": [
+    103.9986,
+    -58.021,
+    0.7952
+   ],
+   "size": [
+    0.6439,
+    0.6362,
+    1.5904
+   ]
+  },
+  {
+   "name": "Plant_18",
+   "layer": "Furniture",
+   "center": [
+    104.0115,
+    -51.0173,
+    0.8256
+   ],
+   "size": [
+    0.6925,
+    0.6503,
+    1.6511
+   ]
+  },
+  {
+   "name": "Plant_19",
+   "layer": "Furniture",
+   "center": [
+    103.9873,
+    -43.9451,
+    0.8148
+   ],
+   "size": [
+    0.5954,
+    0.6509,
+    1.6296
+   ]
+  },
+  {
+   "name": "Equip_Workshop",
+   "layer": "Equipment",
+   "center": [
+    111.775,
+    -50.9,
+    2.6
+   ],
+   "size": [
+    13.45,
+    30.2,
+    5.2
+   ]
+  },
+  {
+   "name": "Sign_LockerRooms",
+   "layer": "Signs",
+   "center": [
+    -62.82,
+    -51.4954,
+    3.459
+   ],
+   "size": [
+    0.008,
+    1.6372,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_LockerRooms_Plate",
+   "layer": "Signs",
+   "center": [
+    -62.845,
+    -51.5,
+    3.45
+   ],
+   "size": [
+    0.04,
+    1.9465,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_EvaToolLab",
+   "layer": "Signs",
+   "center": [
+    -62.82,
+    -16.9939,
+    3.459
+   ],
+   "size": [
+    0.008,
+    1.4722,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_EvaToolLab_Plate",
+   "layer": "Signs",
+   "center": [
+    -62.845,
+    -17.0,
+    3.45
+   ],
+   "size": [
+    0.04,
+    1.7843,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_NeutralBuoyancyLab",
+   "layer": "Signs",
+   "center": [
+    -62.82,
+    35.5059,
+    3.459
+   ],
+   "size": [
+    0.008,
+    2.6387,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_NeutralBuoyancyLab_Plate",
+   "layer": "Signs",
+   "center": [
+    -62.845,
+    35.5,
+    3.45
+   ],
+   "size": [
+    0.04,
+    2.9506,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_BriefingAuditorium",
+   "layer": "Signs",
+   "center": [
+    -57.18,
+    -51.5003,
+    3.459
+   ],
+   "size": [
+    0.008,
+    2.2953,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_BriefingAuditorium_Plate",
+   "layer": "Signs",
+   "center": [
+    -57.155,
+    -51.5,
+    3.45
+   ],
+   "size": [
+    0.04,
+    2.5959,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_MissionControl",
+   "layer": "Signs",
+   "center": [
+    -40.9931,
+    -31.18,
+    3.459
+   ],
+   "size": [
+    1.9424,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_MissionControl_Plate",
+   "layer": "Signs",
+   "center": [
+    -41.0,
+    -31.155,
+    3.45
+   ],
+   "size": [
+    2.2562,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_Multi-AxisTrainer",
+   "layer": "Signs",
+   "center": [
+    -43.492,
+    2.82,
+    3.459
+   ],
+   "size": [
+    2.0799,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_Multi-AxisTrainer_Plate",
+   "layer": "Signs",
+   "center": [
+    -43.5,
+    2.845,
+    3.45
+   ],
+   "size": [
+    2.3959,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_HumanCentrifuge",
+   "layer": "Signs",
+   "center": [
+    -57.18,
+    43.9949,
+    3.459
+   ],
+   "size": [
+    0.008,
+    2.1349,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_HumanCentrifuge_Plate",
+   "layer": "Signs",
+   "center": [
+    -57.155,
+    44.0,
+    3.45
+   ],
+   "size": [
+    0.04,
+    2.445,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_ServerRoom",
+   "layer": "Signs",
+   "center": [
+    -2.82,
+    -51.5035,
+    3.459
+   ],
+   "size": [
+    0.008,
+    1.4227,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_ServerRoom_Plate",
+   "layer": "Signs",
+   "center": [
+    -2.845,
+    -51.5,
+    3.45
+   ],
+   "size": [
+    0.04,
+    1.7157,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_Analytics&DataLab",
+   "layer": "Signs",
+   "center": [
+    -2.82,
+    -17.0022,
+    3.459
+   ],
+   "size": [
+    0.008,
+    2.4367,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_Analytics&DataLab_Plate",
+   "layer": "Signs",
+   "center": [
+    -2.845,
+    -17.0,
+    3.45
+   ],
+   "size": [
+    0.04,
+    2.7323,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_VestibularLab",
+   "layer": "Signs",
+   "center": [
+    -16.5022,
+    2.82,
+    3.459
+   ],
+   "size": [
+    1.6337,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_VestibularLab_Plate",
+   "layer": "Signs",
+   "center": [
+    -16.5,
+    2.845,
+    3.45
+   ],
+   "size": [
+    1.9293,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_CentrifugeControl",
+   "layer": "Signs",
+   "center": [
+    -2.82,
+    44.0042,
+    3.459
+   ],
+   "size": [
+    0.008,
+    2.4017,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_CentrifugeControl_Plate",
+   "layer": "Signs",
+   "center": [
+    -2.845,
+    44.0,
+    3.45
+   ],
+   "size": [
+    0.04,
+    2.7101,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_FlightMedicineClinic",
+   "layer": "Signs",
+   "center": [
+    2.82,
+    -51.5034,
+    3.459
+   ],
+   "size": [
+    0.008,
+    2.5133,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_FlightMedicineClinic_Plate",
+   "layer": "Signs",
+   "center": [
+    2.845,
+    -51.5,
+    3.45
+   ],
+   "size": [
+    0.04,
+    2.8201,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_FitnessCenter",
+   "layer": "Signs",
+   "center": [
+    2.82,
+    -17.0084,
+    3.459
+   ],
+   "size": [
+    0.008,
+    1.6322,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_FitnessCenter_Plate",
+   "layer": "Signs",
+   "center": [
+    2.845,
+    -17.0,
+    3.45
+   ],
+   "size": [
+    0.04,
+    1.9489,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_FlightSimulators",
+   "layer": "Signs",
+   "center": [
+    16.5048,
+    2.82,
+    3.459
+   ],
+   "size": [
+    2.0449,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_FlightSimulators_Plate",
+   "layer": "Signs",
+   "center": [
+    16.5,
+    2.845,
+    3.45
+   ],
+   "size": [
+    2.3546,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_SpacecraftMockupHall",
+   "layer": "Signs",
+   "center": [
+    2.82,
+    47.9967,
+    3.459
+   ],
+   "size": [
+    0.008,
+    2.8519,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_SpacecraftMockupHall_Plate",
+   "layer": "Signs",
+   "center": [
+    2.845,
+    48.0,
+    3.45
+   ],
+   "size": [
+    0.04,
+    3.1585,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_CrewQuarters",
+   "layer": "Signs",
+   "center": [
+    57.18,
+    -51.4982,
+    3.4447
+   ],
+   "size": [
+    0.008,
+    1.7644,
+    0.1826
+   ]
+  },
+  {
+   "name": "Sign_CrewQuarters_Plate",
+   "layer": "Signs",
+   "center": [
+    57.155,
+    -51.5,
+    3.45
+   ],
+   "size": [
+    0.04,
+    2.0679,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_Recovery&Rehab",
+   "layer": "Signs",
+   "center": [
+    57.18,
+    -16.9937,
+    3.459
+   ],
+   "size": [
+    0.008,
+    2.0007,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_Recovery&Rehab_Plate",
+   "layer": "Signs",
+   "center": [
+    57.155,
+    -17.0,
+    3.45
+   ],
+   "size": [
+    0.04,
+    2.3132,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_RoboticsLab",
+   "layer": "Signs",
+   "center": [
+    43.5063,
+    2.82,
+    3.459
+   ],
+   "size": [
+    1.4815,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_RoboticsLab_Plate",
+   "layer": "Signs",
+   "center": [
+    43.5,
+    2.845,
+    3.45
+   ],
+   "size": [
+    1.794,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_CrewLounge&Library",
+   "layer": "Signs",
+   "center": [
+    62.82,
+    -51.5053,
+    3.459
+   ],
+   "size": [
+    0.008,
+    2.6596,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_CrewLounge&Library_Plate",
+   "layer": "Signs",
+   "center": [
+    62.845,
+    -51.5,
+    3.45
+   ],
+   "size": [
+    0.04,
+    2.9701,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_Cafeteria",
+   "layer": "Signs",
+   "center": [
+    79.0053,
+    -31.18,
+    3.459
+   ],
+   "size": [
+    1.0826,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_Cafeteria_Plate",
+   "layer": "Signs",
+   "center": [
+    79.0,
+    -31.155,
+    3.45
+   ],
+   "size": [
+    1.3932,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_VrTrainingLab",
+   "layer": "Signs",
+   "center": [
+    76.4978,
+    2.82,
+    3.459
+   ],
+   "size": [
+    1.791,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_VrTrainingLab_Plate",
+   "layer": "Signs",
+   "center": [
+    76.5,
+    2.845,
+    3.45
+   ],
+   "size": [
+    2.0866,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_Lunar&MarsSurfaceYard",
+   "layer": "Signs",
+   "center": [
+    62.82,
+    47.9969,
+    3.459
+   ],
+   "size": [
+    0.008,
+    3.1055,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_Lunar&MarsSurfaceYard_Plate",
+   "layer": "Signs",
+   "center": [
+    62.845,
+    48.0,
+    3.45
+   ],
+   "size": [
+    0.04,
+    3.4117,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_WaterSurvival&Egress",
+   "layer": "Signs",
+   "center": [
+    -104.9965,
+    -34.82,
+    3.459
+   ],
+   "size": [
+    2.7476,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_WaterSurvival&Egress_Plate",
+   "layer": "Signs",
+   "center": [
+    -105.0,
+    -34.845,
+    3.45
+   ],
+   "size": [
+    3.0405,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_AltitudeChamber",
+   "layer": "Signs",
+   "center": [
+    -82.5,
+    -34.82,
+    3.459
+   ],
+   "size": [
+    2.0687,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_AltitudeChamber_Plate",
+   "layer": "Signs",
+   "center": [
+    -82.5,
+    -34.845,
+    3.45
+   ],
+   "size": [
+    2.3687,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_ClassroomA",
+   "layer": "Signs",
+   "center": [
+    -26.0053,
+    -34.82,
+    3.459
+   ],
+   "size": [
+    1.476,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_ClassroomA_Plate",
+   "layer": "Signs",
+   "center": [
+    -26.0,
+    -34.845,
+    3.45
+   ],
+   "size": [
+    1.7865,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_ClassroomB",
+   "layer": "Signs",
+   "center": [
+    -15.0031,
+    -34.82,
+    3.459
+   ],
+   "size": [
+    1.4487,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_ClassroomB_Plate",
+   "layer": "Signs",
+   "center": [
+    -15.0,
+    -34.845,
+    3.45
+   ],
+   "size": [
+    1.7549,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_IsolationHabitat",
+   "layer": "Signs",
+   "center": [
+    31.9935,
+    -34.82,
+    3.459
+   ],
+   "size": [
+    2.0713,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_IsolationHabitat_Plate",
+   "layer": "Signs",
+   "center": [
+    32.0,
+    -34.845,
+    3.45
+   ],
+   "size": [
+    2.3843,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_TrainingOffices",
+   "layer": "Signs",
+   "center": [
+    95.0016,
+    -34.82,
+    3.459
+   ],
+   "size": [
+    1.8883,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_TrainingOffices_Plate",
+   "layer": "Signs",
+   "center": [
+    95.0,
+    -34.845,
+    3.45
+   ],
+   "size": [
+    2.185,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_FabricationWorkshop",
+   "layer": "Signs",
+   "center": [
+    112.4927,
+    -34.82,
+    3.459
+   ],
+   "size": [
+    2.6891,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_FabricationWorkshop_Plate",
+   "layer": "Signs",
+   "center": [
+    112.5,
+    -34.845,
+    3.45
+   ],
+   "size": [
+    3.0036,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_EvaSuitLab",
+   "layer": "Signs",
+   "center": [
+    -107.4939,
+    -31.18,
+    3.459
+   ],
+   "size": [
+    1.3138,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_EvaSuitLab_Plate",
+   "layer": "Signs",
+   "center": [
+    -107.5,
+    -31.155,
+    3.45
+   ],
+   "size": [
+    1.6259,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_ThermalVacuumChamber",
+   "layer": "Signs",
+   "center": [
+    -84.9981,
+    -31.18,
+    3.459
+   ],
+   "size": [
+    3.0012,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_ThermalVacuumChamber_Plate",
+   "layer": "Signs",
+   "center": [
+    -85.0,
+    -31.155,
+    3.45
+   ],
+   "size": [
+    3.305,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_Kitchen",
+   "layer": "Signs",
+   "center": [
+    107.5,
+    -31.18,
+    3.459
+   ],
+   "size": [
+    0.8972,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_Kitchen_Plate",
+   "layer": "Signs",
+   "center": [
+    107.5,
+    -31.155,
+    3.45
+   ],
+   "size": [
+    1.1972,
+    0.04,
+    0.418
+   ]
+  },
+  {
+   "name": "Sign_Air-BearingFloor",
+   "layer": "Signs",
+   "center": [
+    105.0,
+    2.82,
+    3.459
+   ],
+   "size": [
+    2.0759,
+    0.008,
+    0.154
+   ]
+  },
+  {
+   "name": "Sign_Air-BearingFloor_Plate",
+   "layer": "Signs",
+   "center": [
+    105.0,
+    2.845,
+    3.45
+   ],
+   "size": [
+    2.3759,
+    0.04,
+    0.418
+   ]
+  }
+ ],
+ "doors": [],
+ "lights": [
+  {
+   "type": "AREA",
+   "room": "C_spine",
+   "owner": "C_spine",
+   "position": [
+    0.0,
+    0.0,
+    5.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 5760.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    192.0,
+    4.8
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "C_wn",
+   "owner": "C_wn",
+   "position": [
+    -60.0,
+    35.5,
+    4.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1560.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    4.8,
+    52.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "C_ws",
+   "owner": "C_ws",
+   "position": [
+    -60.0,
+    -35.5,
+    4.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1560.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    4.8,
+    52.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "C_cn",
+   "owner": "C_cn",
+   "position": [
+    0.0,
+    35.5,
+    4.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1560.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    4.8,
+    52.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "C_cs",
+   "owner": "C_cs",
+   "position": [
+    0.0,
+    -35.5,
+    4.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1560.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    4.8,
+    52.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "C_en",
+   "owner": "C_en",
+   "position": [
+    60.0,
+    35.5,
+    4.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1560.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    4.8,
+    52.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "C_es",
+   "owner": "C_es",
+   "position": [
+    60.0,
+    -35.5,
+    4.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1560.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    4.8,
+    52.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "C_sw",
+   "owner": "C_sw",
+   "position": [
+    -91.5,
+    -33.0,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 912.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    45.6,
+    3.2
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "C_sc",
+   "owner": "C_sc",
+   "position": [
+    -30.0,
+    -33.0,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 864.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    43.2,
+    3.2
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "C_se",
+   "owner": "C_se",
+   "position": [
+    30.0,
+    -33.0,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 864.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    43.2,
+    3.2
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "C_see",
+   "owner": "C_see",
+   "position": [
+    91.5,
+    -33.0,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 912.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    45.6,
+    3.2
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Lobby",
+   "owner": "Lobby",
+   "position": [
+    0,
+    -96,
+    20.0
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 9000.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    28,
+    28
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "NBL",
+   "owner": "NBL",
+   "position": [
+    -91.5,
+    35.5,
+    21.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 33345.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    45.6,
+    52.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "SuitLab",
+   "owner": "SuitLab",
+   "position": [
+    -107.5,
+    -17.0,
+    6.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 6300.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    20.0,
+    22.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Vacuum",
+   "owner": "Vacuum",
+   "position": [
+    -85.0,
+    -17.0,
+    13.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 5040.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    16.0,
+    22.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "EVATools",
+   "owner": "EVATools",
+   "position": [
+    -69.0,
+    -17.0,
+    5.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1344.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    9.6,
+    22.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "WaterSurvival",
+   "owner": "WaterSurvival",
+   "position": [
+    -105.0,
+    -51.5,
+    11.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 8910.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    24.0,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Altitude",
+   "owner": "Altitude",
+   "position": [
+    -82.5,
+    -51.5,
+    7.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 4455.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    12.0,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Lockers",
+   "owner": "Lockers",
+   "position": [
+    -69.0,
+    -51.5,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1584.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    9.6,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Centrifuge",
+   "owner": "Centrifuge",
+   "position": [
+    -34.5,
+    44.0,
+    15.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 19440.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    36.0,
+    38.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "TestControl",
+   "owner": "TestControl",
+   "position": [
+    -7.5,
+    44.0,
+    5.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1728.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    7.2,
+    38.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "MAT",
+   "owner": "MAT",
+   "position": [
+    -43.5,
+    11.5,
+    13.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 4131.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    21.6,
+    13.6
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Vestibular",
+   "owner": "Vestibular",
+   "position": [
+    -16.5,
+    11.5,
+    5.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1836.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    21.6,
+    13.6
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Mockup",
+   "owner": "Mockup",
+   "position": [
+    30.0,
+    48.0,
+    23.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 19440.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    43.2,
+    32.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "FlightSim",
+   "owner": "FlightSim",
+   "position": [
+    16.5,
+    15.5,
+    9.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 6075.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    21.6,
+    20.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Robotics",
+   "owner": "Robotics",
+   "position": [
+    43.5,
+    15.5,
+    11.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 6075.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    21.6,
+    20.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Lunar",
+   "owner": "Lunar",
+   "position": [
+    91.5,
+    48.0,
+    17.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 20520.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    45.6,
+    32.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "VRLab",
+   "owner": "VRLab",
+   "position": [
+    76.5,
+    15.5,
+    7.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 6075.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    21.6,
+    20.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "AirBearing",
+   "owner": "AirBearing",
+   "position": [
+    105.0,
+    15.5,
+    8.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 6750.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    24.0,
+    20.0
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "MissionControl",
+   "owner": "MissionControl",
+   "position": [
+    -41.0,
+    -17.0,
+    8.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 8064.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    25.6,
+    22.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Analytics",
+   "owner": "Analytics",
+   "position": [
+    -14.0,
+    -17.0,
+    4.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 2464.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    17.6,
+    22.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Auditorium",
+   "owner": "Auditorium",
+   "position": [
+    -44.5,
+    -51.5,
+    9.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 7425.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    20.0,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "ClassA",
+   "owner": "ClassA",
+   "position": [
+    -26.0,
+    -51.5,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1584.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    9.6,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "ClassB",
+   "owner": "ClassB",
+   "position": [
+    -15.0,
+    -51.5,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1320.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    8.0,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Server",
+   "owner": "Server",
+   "position": [
+    -6.5,
+    -51.5,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 924.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    5.6,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Gym",
+   "owner": "Gym",
+   "position": [
+    16.5,
+    -17.0,
+    7.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 6804.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    21.6,
+    22.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Recovery",
+   "owner": "Recovery",
+   "position": [
+    43.5,
+    -17.0,
+    4.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 3024.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    21.6,
+    22.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Medical",
+   "owner": "Medical",
+   "position": [
+    12.5,
+    -51.5,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 2508.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    15.2,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Isolation",
+   "owner": "Isolation",
+   "position": [
+    32.0,
+    -51.5,
+    11.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 5940.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    16.0,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "CrewQuarters",
+   "owner": "CrewQuarters",
+   "position": [
+    49.5,
+    -51.5,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 1980.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    12.0,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Cafeteria",
+   "owner": "Cafeteria",
+   "position": [
+    79.0,
+    -17.0,
+    6.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 8064.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    25.6,
+    22.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Kitchen",
+   "owner": "Kitchen",
+   "position": [
+    107.5,
+    -17.0,
+    4.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 2800.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    20.0,
+    22.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Lounge",
+   "owner": "Lounge",
+   "position": [
+    74.0,
+    -51.5,
+    4.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 2904.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    17.6,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Offices",
+   "owner": "Offices",
+   "position": [
+    95.0,
+    -51.5,
+    4.1
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 2640.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    16.0,
+    26.4
+   ]
+  },
+  {
+   "type": "AREA",
+   "room": "Workshop",
+   "owner": "Workshop",
+   "position": [
+    112.5,
+    -51.5,
+    7.6
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "blender_watts": 4455.0,
+   "spot_deg": 0.0,
+   "size_m": [
+    12.0,
+    26.4
+   ]
+  }
+ ],
+ "player_start": {
+  "position": [
+   0.0,
+   -140.0,
+   0.1
+  ],
+  "look_at": [
+   0.0,
+   -96.0,
+   1.6
+  ]
+ }
+}
