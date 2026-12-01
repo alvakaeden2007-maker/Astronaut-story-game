@@ -11,22 +11,36 @@
 #      when connected to this PC) can run scripts in the open editor
 # Safe to run again.
 
-param([string]$Project = "StoryGame")
+param([string]$Project = "")
 
 $ErrorActionPreference = "Stop"
 $Repo = Split-Path -Parent $PSScriptRoot
-$ProjDir = Join-Path $Repo $Project
-$UProject = Join-Path $ProjDir "$Project.uproject"
 
-if (-not (Test-Path $UProject)) {
-    Write-Error "Couldn't find $UProject. Create the Unreal project first: Games > First Person > C++, location = $Repo, name = $Project."
+# find the Unreal project in the repo (any name: StoryGame, AstronautStory, ...)
+if ($Project -eq "") {
+    $found = Get-ChildItem -Path $Repo -Filter *.uproject -Recurse -Depth 2 -ErrorAction SilentlyContinue |
+        Where-Object { $_.FullName -notmatch "\\(Intermediate|Saved|Binaries)\\" } | Select-Object -First 1
+    if (-not $found) {
+        Write-Error "No .uproject found in $Repo. Create the Unreal project first: Games > First Person > C++, with Project Location = $Repo."
+    }
+    $Project = $found.BaseName
+    $ProjDir = $found.DirectoryName
+} else {
+    $ProjDir = Join-Path $Repo $Project
 }
+$UProject = Join-Path $ProjDir "$Project.uproject"
+Write-Host "Unreal project: $UProject"
 
 # 1. gameplay code
 $Dst = Join-Path $ProjDir "Source\$Project\Story"
 New-Item -ItemType Directory -Force -Path $Dst | Out-Null
-Copy-Item -Path (Join-Path $Repo "GameCode\Story\*") -Destination $Dst -Force
-Write-Host "Copied gameplay code to $Dst"
+$Api = $Project.ToUpper() + "_API"
+Get-ChildItem -Path (Join-Path $Repo "GameCode\Story") -File | ForEach-Object {
+    $code = Get-Content $_.FullName -Raw
+    $code = $code -replace "STORYGAME_API", $Api   # export macro must match the module name
+    Set-Content -Path (Join-Path $Dst $_.Name) -Value $code -Encoding UTF8 -NoNewline
+}
+Write-Host "Copied gameplay code to $Dst (module $Project, $Api)"
 
 # 2. plugins
 $json = Get-Content $UProject -Raw | ConvertFrom-Json
@@ -55,4 +69,4 @@ if ($text -notmatch [regex]::Escape($section)) {
 }
 
 Write-Host ""
-Write-Host "Done. Next: double-click $Project.uproject and click Yes to rebuild the modules."
+Write-Host "Done. Next: double-click $UProject and click Yes to rebuild the modules."

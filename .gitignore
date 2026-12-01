@@ -1,12 +1,12 @@
 # Unreal project (StoryGame/) - generated / per-machine folders
-StoryGame/Binaries/
-StoryGame/Intermediate/
-StoryGame/Saved/
-StoryGame/DerivedDataCache/
-StoryGame/Build/
-StoryGame/Platforms/
-StoryGame/Plugins/*/Binaries/
-StoryGame/Plugins/*/Intermediate/
+*/Binaries/
+*/Intermediate/
+*/Saved/
+*/DerivedDataCache/
+*/Build/
+*/Platforms/
+*/Plugins/*/Binaries/
+*/Plugins/*/Intermediate/
 *.sln
 *.suo
 *.VC.db

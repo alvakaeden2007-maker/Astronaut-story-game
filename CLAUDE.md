@@ -13,8 +13,8 @@ Unreal, so changes to levels happen in Blender here and are imported on the PC.
 - **Unreal import**: `Tools/import_level.py` (via `import_house.py` / `import_training_center.py`)
   solves the axis/unit mapping from `layout.json` centres, so FBX axis settings don't matter.
 - **C++ gameplay**: canonical copy is `GameCode/Story/` until the owner has created `StoryGame/`
-  and run `Tools/setup_project.ps1`. After that, edit `StoryGame/Source/StoryGame/Story/` and
-  delete `GameCode/`. The module/API macro is `StoryGame` / `STORYGAME_API`. Not compiled in the
+  and run `Tools/setup_project.ps1`. After that, edit `<Project>/Source/<Project>/Story/` and
+  delete `GameCode/`. The owner's project is `AstronautStory` (module `AstronautStory`); `GameCode/` uses `STORYGAME_API`, which `setup_project.ps1` rewrites to the project's `<NAME>_API` when copying, so keep `STORYGAME_API` in `GameCode/`. Not compiled in the
   cloud. Ask the owner for build errors (or build it yourself when connected to their PC).
 - **Driving the editor** when connected to the owner's PC: `python Tools/ue_run.py <script.py>`
   or `-c "<statement>"` (Unreal's Python remote execution; must be enabled, see setup script).

@@ -28,7 +28,6 @@ LEVEL = globals().get("LEVEL", "House")  # set by the wrapper scripts
 IMPORT_DIR = os.path.normpath(os.path.join(HERE, "..", "Imports", LEVEL))
 DEST = "/Game/" + LEVEL
 FOLDER = LEVEL
-DOOR_CLASS = "/Script/StoryGame.StoryDoor"
 
 asset_tools = unreal.AssetToolsHelpers.get_asset_tools()
 actors = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -216,7 +215,9 @@ def main():
     M = mapper(axis, sign, scale)
     log(f"[{LEVEL}] blender->UE: axes {axis} signs {sign} scale {scale:.2f}")
 
-    door_cls = unreal.load_class(None, DOOR_CLASS)
+    door_cls = None
+    for module in (unreal.SystemLibrary.get_game_name(), "StoryGame", "AstronautStory"):
+        door_cls = door_cls or unreal.load_class(None, f"/Script/{module}.StoryDoor")
     if door_cls is None:
         unreal.log_warning(f"[{LEVEL}] StoryDoor class not found (C++ not compiled yet?) - doors placed as static meshes")
     doors = {d["name"]: d for d in layout.get("doors", [])}
